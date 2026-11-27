@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-11-21T15:30Z",
+ "generated": "2026-11-27T19:46Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -15930,6 +15930,682 @@
     "promoter": null,
     "file": "PFot-351-ALM",
     "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-A-2026-24579",
+   "kind": "resolution",
+   "date": "2026-11-23",
+   "title": "Resolución de 6 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Nueva instalación de almacenamiento de combustible en el aeropuerto de Lanzarote».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24579",
+   "sites": [
+    {
+     "code": "ES0000100"
+    },
+    {
+     "code": "ES7010046"
+    },
+    {
+     "code": "ES7010021"
+    },
+    {
+     "code": "ES7011002"
+    },
+    {
+     "code": "ESZZ15002"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "San Bartolomé",
+    "Tías"
+   ],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "paired_with": "BOE-B-2026-35495"
+   }
+  },
+  {
+   "id": "BOE-B-2026-38661",
+   "kind": "resolution",
+   "date": "2026-11-23",
+   "title": "Resolución de la Dirección General de Energía por la que se rectifican los errores materiales advertidos en la resolución número 1.537/2026, de 20 de octubre, por la que se concede la autorización administrativa y declaración, en concreto, de utilidad pública, del proyecto denominado \"Línea aérea-subterránea de transporte de energía eléctrica a 66 kV, simple circuito, Santa Águeda - El Tablero 2\", con número de expediente AT23/015.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38661",
+   "sites": [
+    {
+     "code": "ES0000182"
+    },
+    {
+     "code": "ES2410030"
+    },
+    {
+     "code": "ES2410084"
+    },
+    {
+     "code": "ES0000183"
+    },
+    {
+     "code": "ES0000181"
+    },
+    {
+     "code": "ES2430082"
+    },
+    {
+     "code": "ES5130040"
+    },
+    {
+     "code": "ES0000021"
+    },
+    {
+     "code": "ES2410073"
+    },
+    {
+     "code": "ES5130017"
+    },
+    {
+     "code": "ES5130013"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "San Bartolomé de Tirajana",
+    "Gran Canaria"
+   ],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal, en los términos que figuran en el anexo de la presente resolución",
+    "file": "AT23/015",
+    "paired_with": "BOE-B-2026-29329"
+   }
+  },
+  {
+   "id": "BOE-B-2026-38662",
+   "kind": "resolution",
+   "date": "2026-11-23",
+   "title": "Resolución de la Dirección General de Energía del Gobierno de Canarias por la que se concede la autorización administrativa y la declaración, en concreto, de utilidad pública de las actividades \"subestación Arinaga, proyecto de industria para la construcción de la nueva subestación Arinaga\" y \"proyecto de las nuevas salidas de MT Arinaga, vecindario, MT_Arina y Atlántico desde la nueva SE Arinaga\", en el término municipal de Agüimes, isla de Gran Canaria. Provincia de las Palmas de Gran Canaria. Expedientes MT202400026 y MT202400030.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38662",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Agüimes",
+    "Gran Canaria"
+   ],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "MT202400026",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-24684",
+   "kind": "resolution",
+   "date": "2026-11-24",
+   "title": "Resolución de 26 de octubre de 2026, de la Secretaría General de Coordinación Territorial, por la que se publica el Acuerdo de 19 de octubre de 2026, de la Comisión Bilateral de Cooperación Administración General del Estado-Comunidad Autónoma de Castilla-La Mancha, en relación con la Ley 5/2026, de 16 de julio, de modificación de la Ley 2/2020, de 7 de febrero, de Evaluación Ambiental de Castilla-La Mancha.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24684",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-38770",
+   "kind": "notice",
+   "date": "2026-11-24",
+   "title": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación el Proyecto de Construcción de la Autopista Ferroviaria Manzanares - Badajoz. Tramo: PK 296+400 Línea 520 - Badajoz.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38770",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Badajoz",
+    "Cabeza del Buey",
+    "Castuera",
+    "Don Benito",
+    "Guareña",
+    "La Garrovilla",
+    "Magacela",
+    "Mengabril",
+    "Mérida",
+    "Villanueva de la Serena",
+    "Zarza-Capilla"
+   ],
+   "provinces": [
+    "Badajoz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-11",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-38776",
+   "kind": "notice",
+   "date": "2026-11-24",
+   "title": "Anuncio de corrección de errores del Anuncio del Área Funcional de Industria y Energía de la Subdelegación del Gobierno en A Coruña, por el que se somete, al trámite de Información Pública (IP), la solicitud de autorización administrativa previa (AAP) y el estudio de impacto ambiental (EsIA) del parque eólico «Bátega», de 36 MW de potencia instalada, para su hibridación con la central hidroeléctrica «Belesar-Grupo 3», y de una parte de su infraestructura de evacuación asociada, en los términos municipales de Carballedo y Chantada, en la provincia de Lugo. Referencia del expediente: CHidr-070-Eol.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38776",
+   "sites": [
+    {
+     "code": "ES1120008"
+    },
+    {
+     "code": "ES1130004"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Carballedo",
+    "Chantada"
+   ],
+   "provinces": [
+    "A Coruña",
+    "Lugo"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-11",
+   "status": null,
+   "value": {
+    "amount": 36.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "la mercantil «Naturgy Generación, S.L.U.»",
+    "file": "CHidr-070-Eol",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-38779",
+   "kind": "resolution",
+   "date": "2026-11-24",
+   "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,007 l/s de agua de un manantial en Sosas de Laciana, T.M. de Villablino (León), con destino a uso ganadero, en Monte de utilidad publica en Sosas de Laciana. Expediente: A/24/15977.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38779",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Villablino"
+   ],
+   "provinces": [
+    "León"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sentido no determinado",
+   "value": null,
+   "details": {
+    "category": "agua_concesion",
+    "promoter": null,
+    "file": "A/24/15977",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-38895",
+   "kind": "notice",
+   "date": "2026-11-25",
+   "title": "Anuncio de la Demarcación de Costas en Murcia de información pública sobre solicitud de otorgamiento de concesión administrativa para ocupación de dominio público marítimo-terrestre, con destino a vivienda en residencial Martinique de la Manga del Mar Menor, en aplicación de la legislación transitoria de costas en el término municipal de San Javier (Murcia). Referencia CNC12.26.30.0002.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38895",
+   "sites": [
+    {
+     "code": "ES0000260"
+    },
+    {
+     "code": "ES6200006"
+    },
+    {
+     "code": "ES0000175"
+    },
+    {
+     "code": "ES6200030"
+    },
+    {
+     "code": "ES6200029"
+    },
+    {
+     "code": "ES6200007"
+    },
+    {
+     "code": "ES0000508"
+    },
+    {
+     "code": "ES0000200"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "San Javier"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-24",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39041",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Teruel por el que se somete a información pública la solicitud de Autorización Administrativa Previa y la solicitud de Autorización Administrativa de Construcción del proyecto CCC-002-ALM Módulo de almacenamiento BESS Castelnou, de 100 MW de potencia instalada, para su hibridación con la CTCC Castelnou, de 790,68 MW y la planta fotovoltaica Saurus, de 152,25 MW de potencia instalada y su infraestructura de evacuación, en el término municipal de Castelnou, en la provincia de Teruel.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39041",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Castelnou"
+   ],
+   "provinces": [
+    "Teruel"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-18",
+   "status": null,
+   "value": {
+    "amount": 790.68,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "ENGIE CASTELNOU, S.L.U., (CIF B-82.459.702)",
+    "file": "CCC-002-ALM",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39042",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de la Dependencia de Industria y Energía de la Subdelegación del Gobierno en Albacete, por el que se somete al trámite de Información Pública el Estudio de Impacto Ambiental, la Solicitud de Autorización Administrativa Previa y la Solicitud de Autorización Administrativa de Construcción del proyecto denominado \"LAMT 20 KV S/C CIERRE L/18 NAVA CAMPANA HASTA LAMT EXISTENTE desde APOYO Nº28608 hasta APOYO Nº44\" en los términos municipales de Hellín (Albacete) y Cieza (Murcia), y cuyo titular es I-DE REDES ELÉCTRICAS INTELIGENTES S.A.U.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39042",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Hellín",
+    "Cieza"
+   ],
+   "provinces": [
+    "Albacete",
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-13",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "I-DE REDES ELECTRICAS INTELIGENTES SAU A-95075578 Avda San Adrian 48 48003 BILBAO",
+    "file": "LAMT20KV",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39043",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Murcia, por el que se somete al trámite de Información Pública la solicitud de Autorización Administrativa Previa (AAP) y Autorización Administrativa de Construcción (AAC), del proyecto \"Ampliación Subestación Carril 400 kV Nueva Reactancia\" en el término municipal de Lorca (Murcia), Expediente 2026-011.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39043",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Lorca"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-13",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": "2026-011",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39044",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de la Dependencia del Área Funcional de Industria y Energía de la Subdelegación del Gobierno en Guadalajara por el que se somete a información pública la solicitud de Autorización Administrativa Previa de modificaciones y Autorización Administrativa de Construcción de modificaciones para la instalación fotovoltaica Aluvión Solar, de 47,52 MW de potencia instalada, y su infraestructura de evacuación, en los términos municipales de Lupiana, Centenera, Horche y Guadalajara, en la provincia de Guadalajara. Expte. PFot-603.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39044",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Lupiana",
+    "Centenera",
+    "Horche",
+    "Guadalajara",
+    "Yebes",
+    "Valderachas",
+    "Pozo de Guadalajara",
+    "Santorcaz",
+    "Anchuelo",
+    "Villalbilla",
+    "Torres de la Alameda",
+    "Loeches",
+    "Mejorada del Campo",
+    "San Fernando de Henares",
+    "Torrejón de Ardoz"
+   ],
+   "provinces": [
+    "Guadalajara"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-13",
+   "status": null,
+   "value": {
+    "amount": 47.52,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Aluvión Solar, S.L.U",
+    "file": "PFot-603",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39062",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de la Demarcación de Costas en Murcia de información pública sobre la solicitud de autorización formulada por la Base Aérea de San Javier para ocupación del dominio público marítimo-terrestre para la instalación de boyas de balizamiento en el entorno del Mar Menor, término municipal de San Javier (Murcia). Referencia AUT02.26.30.0044.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39062",
+   "sites": [
+    {
+     "code": "ES0000260"
+    },
+    {
+     "code": "ES6200006"
+    },
+    {
+     "code": "ES0000175"
+    },
+    {
+     "code": "ES6200030"
+    },
+    {
+     "code": "ES6200029"
+    },
+    {
+     "code": "ES6200007"
+    },
+    {
+     "code": "ES0000508"
+    },
+    {
+     "code": "ES0000200"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "San Javier"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39063",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de la Demarcación de Costas en Murcia de Información Pública sobre la solicitud de autorización formulada por el Ayuntamiento de San Javier para la obtención de autorización para instalación de pantalán flotante desmontable en playa de Barnuevo, Santiago de la Ribera, término municipal de San Javier (Murcia). Referencia AUT02.26.30.0051.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39063",
+   "sites": [
+    {
+     "code": "ES0000260"
+    },
+    {
+     "code": "ES6200006"
+    },
+    {
+     "code": "ES0000175"
+    },
+    {
+     "code": "ES6200030"
+    },
+    {
+     "code": "ES6200029"
+    },
+    {
+     "code": "ES6200007"
+    },
+    {
+     "code": "ES0000508"
+    },
+    {
+     "code": "ES0000200"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "San Javier"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39076",
+   "kind": "notice",
+   "date": "2026-11-26",
+   "title": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en L’Alt Pirineu i Aran, de información pública sobre la autorización administrativa y la aprobación del proyecto de ejecución para la instalación de vaporización forzada en la planta GLP-499-17 de gas licuado de petróleo de Gas Natural Redes GLP, S.A., en el término municipal de Bolvir (exp. FUE-2025-04426204).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39076",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Bolvir"
+   ],
+   "provinces": [
+    "Lleida"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidrocarburos_gas",
+    "promoter": "Gas Natural Redes GLP, S. A",
+    "file": "FUE-2025-04426204",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39163",
+   "kind": "notice",
+   "date": "2026-11-27",
+   "title": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública la solicitud de autorización administrativa previa y la solicitud de autorización administrativa de construcción para la ampliación de la subestación Morella 400 kV mediante la instalación de una nueva reactancia (REA-1) de 150 MVAr y el equipamiento de su correspondiente posición de 400 kV, 50 kA, ubicada en la calle 4, posición 24 (actualmente ocupada por la línea La Plana-Morella 1), en el término municipal de Morella (Castellón).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39163",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Morella"
+   ],
+   "provinces": [
+    "Castellón"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": null,
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39183",
+   "kind": "notice",
+   "date": "2026-11-27",
+   "title": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà II, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Ribera d'Ondara y Talavera, en la comarca de La Segarra (exp. FUE-2020-01813435).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39183",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Ribera d'Ondara",
+    "Talavera",
+    "Ti Ct"
+   ],
+   "provinces": [
+    "Lleida"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": {
+    "amount": 45.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "FUE-2020-01813435",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39184",
+   "kind": "notice",
+   "date": "2026-11-27",
+   "title": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén de la Junta de Andalucía, por el que se somete a información pública la solicitud de declaración en concreto de utilidad pública realizada por Greenalia Solar Power Guadame II S.L.U., relativa a la instalación de producción de energía eléctrica que se cita. Expediente: PRETOR 2448.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39184",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Titular"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": {
+    "amount": 49.99,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Greenalia Solar Power Guadame II, S.L.U",
+    "file": null,
+    "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39185",
+   "kind": "notice",
+   "date": "2026-11-27",
+   "title": "Anuncio del Servicio de Ordenación Industrial, Energética y Minera de la Dirección General de Industria, Energía y Minas de modificación del contenido del anexo I del anuncio por el que se somete a información pública la petición de autorización administrativa previa y reconocimiento en concreto de la utilidad pública de las instalaciones correspondientes al proyecto denominado \"Proyecto para nueva LAMT por reforma (por cambio de conductor LA-30) de la LAMT 4143-06-\" Alburquerque\" de la STR \"San Vicente de Alcántara\", de 20 kV, entre los apoyos 5105 y 2136 de la misma\". Términos municipales: Alburquerque y San Vicente de Alcántara. Expte.: 06/AT-10177/18614.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39185",
+   "sites": [
+    {
+     "code": "ES0000070"
+    },
+    {
+     "code": "ES0000407"
+    },
+    {
+     "code": "ES4310022"
+    },
+    {
+     "code": "PTZPE0043"
+    },
+    {
+     "code": "ES0000430"
+    },
+    {
+     "code": "ES0000424"
+    },
+    {
+     "code": "PTCON0007"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Alburquerque",
+    "San Vicente de Alcántara"
+   ],
+   "provinces": [
+    "Badajoz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "06/AT-10177/18614",
+    "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
    }
   }
  ]
