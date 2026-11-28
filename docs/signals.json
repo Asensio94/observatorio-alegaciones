@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-11-27T19:46Z",
+ "generated": "2026-11-28T18:14Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -16606,6 +16606,34 @@
     "promoter": null,
     "file": "06/AT-10177/18614",
     "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39470",
+   "kind": "notice",
+   "date": "2026-11-28",
+   "title": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Valencia por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y autorización administrativa de construcción para las modificaciones del proyecto de LAT 132 kV ST La Oliva - ST Cofrentes Renovables, perteneciente a la infraestructura de evacuación de la planta fotovoltaica \"FV Cofrentes I\", en los términos municipales de Ayora, Zarra, Jarafuel y Jalance, en la provincia de Valencia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39470",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Ayora",
+    "Zarra",
+    "Jarafuel",
+    "Jalance"
+   ],
+   "provinces": [
+    "València"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "IBERENOVA PROMOCIONES, S.A.U",
+    "file": null,
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
    }
   }
  ]

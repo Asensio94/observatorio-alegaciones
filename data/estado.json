@@ -28329,8 +28329,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39041": {
    "identificador": "BOE-B-2026-39041",
@@ -28388,8 +28388,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39042": {
    "identificador": "BOE-B-2026-39042",
@@ -28497,8 +28497,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39043": {
    "identificador": "BOE-B-2026-39043",
@@ -28604,8 +28604,8 @@
      "class": "Testudines"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39044": {
    "identificador": "BOE-B-2026-39044",
@@ -28727,8 +28727,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27",
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -28888,8 +28888,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39063": {
    "identificador": "BOE-B-2026-39063",
@@ -29036,8 +29036,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39076": {
    "identificador": "BOE-B-2026-39076",
@@ -29095,8 +29095,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39163": {
    "identificador": "BOE-B-2026-39163",
@@ -29202,8 +29202,8 @@
      "class": "Insecta"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27"
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   },
   "BOE-B-2026-39183": {
    "identificador": "BOE-B-2026-39183",
@@ -29313,8 +29313,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27",
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29366,8 +29366,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27",
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29527,8 +29527,8 @@
      "class": null
     }
    ],
-   "informe": "informes/informe_20261124_20261127.html",
-   "actualizado": "2026-11-27",
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29546,9 +29546,126 @@
     "geojson": "datos/footprints/BOE-B-2026-39185.geojson",
     "natura": []
    }
+  },
+  "BOE-B-2026-39470": {
+   "identificador": "BOE-B-2026-39470",
+   "fecha": "2026-11-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Valencia por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y autorización administrativa de construcción para las modificaciones del proyecto de LAT 132 kV ST La Oliva - ST Cofrentes Renovables, perteneciente a la infraestructura de evacuación de la planta fotovoltaica \"FV Cofrentes I\", en los términos municipales de Ayora, Zarra, Jarafuel y Jalance, en la provincia de Valencia.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39470",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39470",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-B-2026-39470.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Ayora",
+    "Zarra",
+    "Jarafuel",
+    "Jalance"
+   ],
+   "provincias": [
+    "València"
+   ],
+   "plazo_dias": 30,
+   "promotor": "IBERENOVA PROMOCIONES, S.A.U",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 39,
+   "n_aves": 9,
+   "especies_top": [
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Austropotamobius pallipes",
+     "vernacular_es": "Cangrejo de Río Europeo",
+     "categoria_uicn": "EN",
+     "class": "Malacostraca"
+    },
+    {
+     "scientificName": "Onychogomphus cazuma",
+     "vernacular_es": "Candil del Cazuma",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Diegus gasulli",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Coenagrion mercuriale",
+     "vernacular_es": "Agrion de Mercurio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cerambyx cerdo",
+     "vernacular_es": "Gran capricornio de las encinas",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Miniopterus schreibersii",
+     "vernacular_es": "Murciélago de Cueva",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261125_20261128.html",
+   "actualizado": "2026-11-28"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261125_20261128.html",
+   "desde": "2026-11-25",
+   "hasta": "2026-11-28",
+   "generado": "2026-11-28",
+   "n": 13
+  },
   {
    "fichero": "informes/informe_20261124_20261127.html",
    "desde": "2026-11-24",
