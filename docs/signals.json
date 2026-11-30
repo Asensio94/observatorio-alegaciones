@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-11-28T18:14Z",
+ "generated": "2026-11-30T22:01Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -16634,6 +16634,127 @@
     "promoter": "IBERENOVA PROMOCIONES, S.A.U",
     "file": null,
     "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39593",
+   "kind": "notice",
+   "date": "2026-11-30",
+   "title": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Autorización Administrativa Previa y de Autorización Administrativa de Construcción del proyecto PFot-ALM-159 AC módulos por baterías SAN MIGUEL A HIBRIDACIÓN, SAN MIGUEL B HIBRIDACIÓN, VALDOMPERE I HIBRIDACIÓN, VALDOMPERE II HIBRIDACIÓN y VALDOMPERE III HIBRIDACIÓN, de 44 MW de potencia instalada cada uno, y sus infraestructuras de evacuación, en el término municipal de Fuentes de Ebro, en la provincia de Zaragoza, para su hibridación con las plantas fotovoltaicas San Miguel A, San Miguel B, Valdompere I, Valdompere II y Valdompere III, en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39593",
+   "sites": [
+    {
+     "code": "ES2430091"
+    },
+    {
+     "code": "ES0000136"
+    },
+    {
+     "code": "ES2430032"
+    },
+    {
+     "code": "ES2430081"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Fuentes de Ebro"
+   ],
+   "provinces": [
+    "Zaragoza"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-22",
+   "status": null,
+   "value": {
+    "amount": 44.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "PFot-ALM-159",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39617",
+   "kind": "notice",
+   "date": "2026-11-30",
+   "title": "Anuncio de la Dirección General de Energía de la Generalitat de Cataluña por el cual se somete a información pública la solicitud de autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta de almacenamiento denominada FRV RUBÍ de 49 MW, y su infraestructura de evacuación, líneas subterráneas de interconexión a 30 kV, centro de reparto y medida, línea subterránea 30 kV, subestación SET PROMOTORES RUBÍ 400 kV, 30/400kV y línea enterrada de alta tensión 400 kV hasta la subestación SE RUBÍ 400 kV en el término municipal de Rubí, en la comarca del Vallès Occidental (exp. FUE-2024-04125425, referencia 03168).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39617",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Rubí",
+    "Finca"
+   ],
+   "provinces": [
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-15",
+   "status": null,
+   "value": {
+    "amount": 49.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "FUE-2024-04125425",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39618",
+   "kind": "notice",
+   "date": "2026-11-30",
+   "title": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se somete a información pública la solicitud de autorización administrativa previa y declaración en concreto de utilidad pública del proyecto de ejecución \"línea aéreo-subterránea alta tensión 66 kV doble circuito Jerez-Mirabal / Mirabal-Abiertas\", en el término municipal de Jerez de la Frontera.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39618",
+   "sites": [
+    {
+     "code": "ES0000027"
+    },
+    {
+     "code": "ES6120014"
+    },
+    {
+     "code": "ES6120021"
+    },
+    {
+     "code": "ES6120011"
+    },
+    {
+     "code": "ES6180014"
+    },
+    {
+     "code": "ES6120027"
+    },
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES6120025"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Jerez de la Frontera",
+    "Referencia catastral parcela"
+   ],
+   "provinces": [
+    "Cádiz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-15",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "EDISTRIBUCIÓN REDES DIGITALES, S.L.U",
+    "file": null,
+    "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
    }
   }
  ]

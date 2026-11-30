@@ -3903,6 +3903,93 @@
    "n_especies": 40,
    "n_aves": 23,
    "geolocalizado": true
+  },
+  "BOE-B-2026-39603": {
+   "identificador": "BOE-B-2026-39603",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Cantabria sobre solicitud de prórroga de la concesión de dominio público marítimo-terrestre con destino a saneamiento y depuración de Guriezo y para el abastecimiento de Castro Urdiales, en los términos municipales de Guriezo y de Castro Urdiales (Cantabria). Referencia: CNC10/04/39/0002-CNC13/01.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39603",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39603",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39603.pdf",
+   "fuente": "BOE",
+   "categoria": "dpmt",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Guriezo",
+    "Castro Urdiales"
+   ],
+   "provincias": [
+    "Cantabria"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2026-12-30",
+   "plazo_estimado": false,
+   "senales": [
+    {
+     "clave": "municipio_costero",
+     "etiqueta": "Frente costero",
+     "puntos": 2,
+     "apoyo": "El municipio tiene frente marítimo, así que la actuación puede caer en la zona de influencia de los 500 metros del artículo 30 de la Ley 22/1988 y en el ámbito del Plan de Ordenación del Litoral. Merece localizar la parcela antes que nada: la distancia a la ribera del mar decide qué régimen se aplica."
+    }
+   ],
+   "puntos": 2,
+   "natura": [],
+   "natura_nombres": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "geolocalizado": false
+  },
+  "BOE-B-2026-39609": {
+   "identificador": "BOE-B-2026-39609",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas del País Vasco sobre otorgamiento de concesión para ocupación y aprovechamiento del dominio público marítimo-terrestre en el término municipal de Murueta (Bizkaia).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39609",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39609",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39609.pdf",
+   "fuente": "BOE",
+   "categoria": "dpmt",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Murueta"
+   ],
+   "provincias": [
+    "Bizkaia"
+   ],
+   "plazo_dias": null,
+   "promotor": "Astilleros de Murueta, S.A",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2026-12-30",
+   "plazo_estimado": true,
+   "senales": [
+    {
+     "clave": "playa_duna",
+     "etiqueta": "Afecta a playa, duna o acantilado",
+     "puntos": 3,
+     "apoyo": "En la playa y la zona marítimo-terrestre solo se permiten las instalaciones que por su naturaleza no puedan ubicarse fuera (artículo 32 de la Ley 22/1988), y los paseos marítimos no pueden ocupar la playa (artículo 44.5). Los sistemas dunares y los acantilados suelen ser además hábitat de interés comunitario."
+    },
+    {
+     "clave": "municipio_costero",
+     "etiqueta": "Frente costero",
+     "puntos": 2,
+     "apoyo": "El municipio tiene frente marítimo, así que la actuación puede caer en la zona de influencia de los 500 metros del artículo 30 de la Ley 22/1988 y en el ámbito del Plan de Ordenación del Litoral. Merece localizar la parcela antes que nada: la distancia a la ribera del mar decide qué régimen se aplica."
+    }
+   ],
+   "puntos": 5,
+   "natura": [],
+   "natura_nombres": [],
+   "n_especies": 14,
+   "n_aves": 12,
+   "geolocalizado": true
   }
  }
 }

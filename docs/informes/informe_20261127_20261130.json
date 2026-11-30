@@ -1,0 +1,2324 @@
+[
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39593",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Autorización Administrativa Previa y de Autorización Administrativa de Construcción del proyecto PFot-ALM-159 AC módulos por baterías SAN MIGUEL A HIBRIDACIÓN, SAN MIGUEL B HIBRIDACIÓN, VALDOMPERE I HIBRIDACIÓN, VALDOMPERE II HIBRIDACIÓN y VALDOMPERE III HIBRIDACIÓN, de 44 MW de potencia instalada cada uno, y sus infraestructuras de evacuación, en el término municipal de Fuentes de Ebro, en la provincia de Zaragoza, para su hibridación con las plantas fotovoltaicas San Miguel A, San Miguel B, Valdompere I, Valdompere II y Valdompere III, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39593",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39593",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39593.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fuentes de Ebro"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 15,
+   "promotor": "",
+   "potencia_mw": 44.0,
+   "expediente": "PFot-ALM-159",
+   "fecha_limite": "2026-12-22",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES2430091",
+    "nombre": "Planas y estepas de la margen derecha del Ebro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 42.7
+   },
+   {
+    "sitecode": "ES0000136",
+    "nombre": "Estepas de Belchite - El Planerón - La Lomaza",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 22.4
+   },
+   {
+    "sitecode": "ES2430032",
+    "nombre": "El Planerón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES2430081",
+    "nombre": "Sotos y mejanas del Ebro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 107,
+   "aves_amenazadas_registros": 102,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2490674,
+     "scientificName": "Chersophilus duponti",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alondra de Dupont",
+     "registros": 46,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 16,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481062,
+     "scientificName": "Falco vespertinus",
+     "class": "Aves",
+     "order": "Falconiformes",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9436205,
+     "scientificName": "Iberus alonensis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "Caracol serrano",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 14,
+   "n_aves": 11
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39470",
+   "fecha": "2026-11-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Valencia por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y autorización administrativa de construcción para las modificaciones del proyecto de LAT 132 kV ST La Oliva - ST Cofrentes Renovables, perteneciente a la infraestructura de evacuación de la planta fotovoltaica \"FV Cofrentes I\", en los términos municipales de Ayora, Zarra, Jarafuel y Jalance, en la provincia de Valencia.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39470",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39470",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-B-2026-39470.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Ayora",
+    "Zarra",
+    "Jarafuel",
+    "Jalance"
+   ],
+   "provincias": [
+    "València"
+   ],
+   "plazo_dias": 30,
+   "promotor": "IBERENOVA PROMOCIONES, S.A.U",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 1070,
+   "aves_amenazadas_registros": 686,
+   "especies": [
+    {
+     "key": 5212973,
+     "scientificName": "Anguilla anguilla",
+     "class": null,
+     "order": "Anguilliformes",
+     "vernacular_es": "Anguila",
+     "registros": 2,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 168,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 121,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 4312658,
+     "scientificName": "Austropotamobius pallipes",
+     "class": "Malacostraca",
+     "order": "Decapoda",
+     "vernacular_es": "Cangrejo de Río Europeo",
+     "registros": 14,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 10710954,
+     "scientificName": "Onychogomphus cazuma",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Candil del Cazuma",
+     "registros": 2,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 8806940,
+     "scientificName": "Diegus gasulli",
+     "class": "Gastropoda",
+     "order": "Littorinimorpha",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 41,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 32,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 15,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1422012,
+     "scientificName": "Coenagrion mercuriale",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Agrion de Mercurio",
+     "registros": 11,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5820507,
+     "scientificName": "Cerambyx cerdo",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "Gran capricornio de las encinas",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 9796816,
+     "scientificName": "Miniopterus schreibersii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Cueva",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 4535386,
+     "scientificName": "Carcharodus baeticus",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Piquitos del marrubio",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 4994191,
+     "scientificName": "Thorectes valencianus",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5218525,
+     "scientificName": "Nyctalus lasiopterus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 238,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 113,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 77,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 62,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 36,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2365350,
+     "scientificName": "Luciobarbus guiraonis",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Barbo mediterráneo",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2365753,
+     "scientificName": "Squalius valentinus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho del Mediterráneo",
+     "registros": 17,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 12,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051955,
+     "scientificName": "Gomphus simillimus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil mediterráneo",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432621,
+     "scientificName": "Rhinolophus euryale",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago Mediterráneo de Herradura",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8111395,
+     "scientificName": "Zygaena sarpedon",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051921,
+     "scientificName": "Gomphus graslinii",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil de Graslin",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5739437,
+     "scientificName": "Plecotus austriacus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago orejudo gris",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8181305,
+     "scientificName": "Myotis escalerai",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago ratonero de Escalera",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9436205,
+     "scientificName": "Iberus alonensis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "Caracol serrano",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051947,
+     "scientificName": "Gomphus pulchellus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil de charcas",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5772749,
+     "scientificName": "Polyommatus fabressei",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Rayada Ibérica",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8102790,
+     "scientificName": "Zygaena occitanica",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 9
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39183",
+   "fecha": "2026-11-27",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà II, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Ribera d'Ondara y Talavera, en la comarca de La Segarra (exp. FUE-2020-01813435).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39183",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39183",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-B-2026-39183.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Ribera d'Ondara",
+    "Talavera",
+    "Ti Ct"
+   ],
+   "provincias": [
+    "Lleida"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 45.0,
+   "expediente": "FUE-2020-01813435",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 55,
+   "aves_amenazadas_registros": 40,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 14,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2493114,
+     "scientificName": "Acrocephalus paludicola",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Carricerín Cejudo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5820507,
+     "scientificName": "Cerambyx cerdo",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "Gran capricornio de las encinas",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 12,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432582,
+     "scientificName": "Barbastella barbastellus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Barbastela",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5739437,
+     "scientificName": "Plecotus austriacus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago orejudo gris",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 13,
+   "n_aves": 6
+  },
+  "municipios_no_resueltos": [
+   "Ti Ct"
+  ],
+  "footprint": "Footprint(status='ok', version=6, n_rows=158, n_parcels=124, n_matched=124, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 2579, 'temporary': 55649}, parcels_m2=2861760, catastro_date='2026-08-21', geometry={'type': 'Polygon', 'coordinates': [[[1.325205374512043, 41.57901231040331], [1.3251031913987423, 41.5791508782713], [1.324671548688789, 41.57910171980196], [1.3242703055067855, 41.57911091252041], [1.3245429838559801, 41.58074828642349], [1.3245144870628747, 41.58159109335996], [1.324423199544365, 41.581952919278514], [1.3244356671816402, 41.582273569581936], [1.324537954376855, 41.582497980344456], [1.3242774327296394, 41.58361491048178], [1.3234647515260312, 41.5835754133808], [1.3232097213012926, 41.58372363450016], [1.3229142410709454, 41.58381660226131], [1.3214765050707298, 41.58377436446565], [1.3203640414820343, 41.583938350054225], [1.3198073391744887, 41.58406153827791], [1.3191840281075782, 41.58413952614909], [1.318635977110505, 41.58426202456587], [1.3190143104518892, 41.58490641414528], [1.3191028640376008, 41.58498426289605], [1.3192850960008669, 41.58507168212579], [1.319458505495917, 41.58525921834322], [1.3197996109097674, 41.58576660268562], [1.3201349748739917, 41.586500253255444], [1.3208170702552318, 41.58780314871392], [1.3217675648987472, 41.589828710009556], [1.3220614169818017, 41.5913240789278], [1.3208015602894634, 41.5921614295245], [1.3215023957989722, 41.592053226092865], [1.3216086304353, 41.59226436214837], [1.321670503984474, 41.59247872780727], [1.3217744250925925, 41.592626156043444], [1.322232831426718, 41.5925116161334], [1.3228325622754429, 41.59247154264039], [1.323493231089664, 41.592589713432005], [1.323655082214542, 41.592566309979816], [1.3233583994186853, 41.5929598194209], [1.323241811445033, 41.59302323816147], [1.322874767941831, 41.59312642007401], [1.322800886271391, 41.59319469471021], [1.3227715834323894, 41.593376475543955], [1.3227047158756031, 41.59353573150195], [1.3209731321041909, 41.593685186137996], [1.3209515706988113, 41.594639677739146], [1.3209743726669814, 41.594655696691916], [1.3208639647106875, 41.59494356812407], [1.3205522620799024, 41.59534099377789], [1.320466442959439, 41.59554599637996], [1.3203265758492384, 41.59568462129372], [1.3208354622536598, 41.595946247811256], [1.3212803182050423, 41.596226094453804], [1.3216345608343676, 41.59654821834967], [1.321686547341176, 41.596528441870745], [1.322296509061256, 41.59694760824148], [1.322455438883521, 41.59711177631255], [1.3222922790202085, 41.59715722115361], [1.3216677640649281, 41.59701273992298], [1.3215024926580905, 41.59701464528589], [1.3211867008609295, 41.597152976191914], [1.3201235705470211, 41.59730731637994], [1.3195753122218719, 41.59742891937311], [1.3188813963421118, 41.59773527219794], [1.3185661364369008, 41.59791746690553], [1.3183791807399974, 41.59808919412425], [1.3182143180525914, 41.59816766330749], [1.3175250773160017, 41.598293043428484], [1.3173600374702135, 41.5983507930696], [1.3163789297926292, 41.59889828099626], [1.3152423824524901, 41.59971043999822], [1.3139286567440984, 41.60020565476443], [1.3137670265445411, 41.60028398928078], [1.3134666459960787, 41.60050223077235], [1.313018943232708, 41.600695976804886], [1.3123031227608963, 41.60091919973248], [1.311890904532116, 41.60093908573084], [1.3105705118532014, 41.60118197279162], [1.3098916270807255, 41.601203250127156], [1.3094032255670807, 41.60125929965515], [1.3091731909360247, 41.60133300974107], [1.3089143894752255, 41.60146980322095], [1.308417586525438, 41.601851947534165], [1.308050747312653, 41.60206848052789], [1.3064751776223613, 41.602587680214924], [1.3059609935037706, 41.602803111615074], [1.305291358319986, 41.60286457835469], [1.3046471552299992, 41.60278878763277], [1.304659070553688, 41.60282409448583], [1.305285566084645, 41.60289790824667], [1.3059726650550134, 41.60283859037467], [1.3067113413460227, 41.602541437601516], [1.307734723969516, 41.60223198981527], [1.308075012336232, 41.60209964105736], [1.308450866579261, 41.6018779311438], [1.3089383912953572, 41.601501860381454], [1.3092197101390017, 41.601352878611486], [1.3094158748097775, 41.601294161983276], [1.3098926039603125, 41.60123938185572], [1.3105784625769012, 41.60121757654575], [1.3118962124029343, 41.600974830717824], [1.3123114412982173, 41.60095453856794], [1.313040906156274, 41.60073727572073], [1.3135026214318335, 41.60053995685166], [1.313803773417758, 41.60031974057962], [1.3139581106144154, 41.60024499633167], [1.315275950222932, 41.59974849051052], [1.3164175091980668, 41.59893280185972], [1.3173794367216782, 41.598393859517834], [1.3177602020040844, 41.59828612712301], [1.3182683356833356, 41.598203760473865], [1.3184241357517583, 41.598118493568506], [1.3186278182611286, 41.59793565785374], [1.3187799590091214, 41.597843401665166], [1.3193174434116945, 41.5975823182361], [1.3197625955529415, 41.59742057444108], [1.3211632405831168, 41.59720631426589], [1.321513760679924, 41.5970520981399], [1.321658785378672, 41.59704899643487], [1.322290123355756, 41.59719411771819], [1.3224821688900312, 41.59716378011629], [1.32264045736726, 41.59704674962932], [1.3229574021179038, 41.596910322967986], [1.3235426475638061, 41.59673124373438], [1.323831497122439, 41.59659539560199], [1.3258949295099625, 41.59581880684125], [1.3276116109287215, 41.59537948153442], [1.3283456066918877, 41.5952844186284], [1.3285833200621926, 41.595218338304605], [1.3291791204652936, 41.595173319931654], [1.3296616328273494, 41.59506405011581], [1.329792443458112, 41.5950024482705], [1.3299451938532378, 41.59499268870896], [1.3304639747540947, 41.59457456187045], [1.3317451290480455, 41.593769384225595], [1.3324937095861964, 41.593979815522026], [1.3342164777188015, 41.59362426551208], [1.3340212440986328, 41.593724479203146], [1.3339716169908153, 41.59380202939144], [1.3339399999836252, 41.593911724855666], [1.3339713588538706, 41.59413392798511], [1.3337437499422058, 41.59417161428513], [1.3331717658169306, 41.594182145273244], [1.3329356656984832, 41.59424743170732], [1.3334042830191204, 41.59478420202636], [1.3336302705728964, 41.59493554660749], [1.33380280348834, 41.59500119031334], [1.3340208317632924, 41.59526635534763], [1.334813996439543, 41.59608540281886], [1.335576645644506, 41.59664036805533], [1.33627537922965, 41.59698418332971], [1.3364869079079433, 41.59686772415189], [1.3369844229954868, 41.59673026917611], [1.3371035481930966, 41.596632732756966], [1.3373496609658468, 41.59685183147654], [1.3371894917379286, 41.597061625639846], [1.3370922076142413, 41.59712605823466], [1.336363136822367, 41.59729087566759], [1.336155709034843, 41.59736884467555], [1.335839176204218, 41.597630779140886], [1.335631191885872, 41.59768388024561], [1.3353068257947862, 41.59764333556815], [1.3352543723670673, 41.59766716453763], [1.335494958160136, 41.5977183896499], [1.3357561165614393, 41.59770190146771], [1.3358689613540276, 41.597662374065045], [1.3361804728035616, 41.59739973635211], [1.3363803878744327, 41.59732463082012], [1.3368462596522046, 41.59723274793848], [1.3377427514619742, 41.59775846724401], [1.3386204525137564, 41.59810071325024], [1.3382347879316365, 41.59878911980963], [1.3384494972749057, 41.5988483364884], [1.3388168529065545, 41.59907034654942], [1.3391753914222895, 41.59947741322195], [1.3393230260877884, 41.599751733190296], [1.3397394610357194, 41.60033481765985], [1.3398622775715479, 41.600458719934885], [1.3394872774816498, 41.60077305024633], [1.3390010617364485, 41.60107712557244], [1.3387211449045842, 41.60136616261778], [1.3385978607019648, 41.60143355765454], [1.3381732962687198, 41.601448410273576], [1.3381411431543049, 41.60138273136105], [1.3379747692286226, 41.601300705202966], [1.3378210184367634, 41.60136783447682], [1.3376644025732232, 41.60158371958575], [1.3372967917179799, 41.60166567849454], [1.3372038017656354, 41.60174485887977], [1.3372697106932605, 41.601888746386585], [1.3372215817736453, 41.60202000029569], [1.3370974740923678, 41.602133136525865], [1.3364686051292372, 41.60230958167717], [1.3360307225846655, 41.6025342685153], [1.3359365115484751, 41.602618829772844], [1.3357569250811527, 41.6028459038734], [1.3355194683408502, 41.603307312599995], [1.3350735149626438, 41.60308478405726], [1.3343053448484339, 41.60255513503467], [1.3335188383726053, 41.60177328931379], [1.3331599149345192, 41.60179231756704], [1.3329834219048742, 41.601847671838264], [1.3325361118206458, 41.60211192874238], [1.332492263608445, 41.60231422109192], [1.3321553942490927, 41.60207344426027], [1.3322232790073367, 41.60252665798298], [1.33227408337953, 41.60266466382413], [1.3323331884886351, 41.60277414384491], [1.3325448166381235, 41.60287385760102], [1.3326122676792012, 41.602943283574135], [1.3326335690708322, 41.603029427720635], [1.3325864306304918, 41.60310341052976], [1.3324512182333028, 41.60319071110404], [1.3332729094258209, 41.603930017043986], [1.3334865317588027, 41.60420422033613], [1.3334891605668786, 41.60431189010169], [1.3329193451204189, 41.60473830083658], [1.3332969602319924, 41.604958770413724], [1.3340092401997592, 41.605114638549026], [1.3340560152650287, 41.60514828605389], [1.334715824937911, 41.606042854611076], [1.3349145039211827, 41.60637645940486], [1.3339776387305935, 41.60655797992041], [1.3345013765067428, 41.60698105106539], [1.334596160489548, 41.607098707197736], [1.3348981505496447, 41.60720386457125], [1.3352635259584889, 41.607172855319774], [1.3353766307379593, 41.60707253619353], [1.3354554492406085, 41.606947492032376], [1.335567019116605, 41.60690218221381], [1.335928903144161, 41.60685752446528], [1.336014818698019, 41.606656835220846], [1.3359858762279326, 41.60639152080396], [1.3360114767761089, 41.606324610417005], [1.3361061174916966, 41.60619529143841], [1.336252830733933, 41.60609923632772], [1.3364002477213224, 41.60629826401699], [1.3364651800575533, 41.60653139995482], [1.3364322137024924, 41.606651704404086], [1.3362527149544177, 41.60689319129436], [1.3360987271228, 41.607263124332604], [1.3359160412922857, 41.60740017987408], [1.3357910549108474, 41.607411610218286], [1.3354602507761668, 41.607349090532274], [1.3348356787464906, 41.607332747902966], [1.3343169206940642, 41.60727542770952], [1.33391246190111, 41.60739349933426], [1.3331590252689103, 41.607492827599486], [1.3328436584962564, 41.60759029638067], [1.3327281321322557, 41.60765887382511], [1.332333123391672, 41.608173922227905], [1.3321096565199313, 41.60841197241284], [1.3320700120147846, 41.60856730974937], [1.331881559540665, 41.60883919735177], [1.3318371187588887, 41.60911100879063], [1.3318339892659314, 41.60942340560482], [1.3316243557271978, 41.61018639758693], [1.3311251880727277, 41.610532668308785], [1.3309171549259766, 41.61080931370258], [1.3307850421349379, 41.611083093848194], [1.3308083055056072, 41.611256277111885], [1.3309534471122895, 41.611496790999226], [1.3310813843439864, 41.612213790368635], [1.3311801972509398, 41.6125709044899], [1.33108918898108, 41.61280970930326], [1.3309530475042788, 41.61304875478982], [1.3310133606334174, 41.613269667222184], [1.3309730065328034, 41.61339643761646], [1.330742778726341, 41.613574851605826], [1.3306380384353715, 41.61387154603424], [1.3306345506841546, 41.613978856634425], [1.3307424235675507, 41.614207579858125], [1.3307012586488196, 41.61460796543719], [1.3307404316706508, 41.61477857857883], [1.3308309628780688, 41.61493075759116], [1.3310069007643033, 41.61508481179929], [1.3318144721985634, 41.6154873330635], [1.3322644167706068, 41.61577694723661], [1.3322748643672881, 41.61575809445956], [1.3318270963857535, 41.615463197898166], [1.3310233822084037, 41.61506469573466], [1.330856007495239, 41.61491833164059], [1.3307780001312026, 41.614792454307604], [1.3307313034097195, 41.614606420316186], [1.33077184485089, 41.61420251301174], [1.3306646508824023, 41.61397515069872], [1.3306679737196268, 41.613874232542216], [1.3307666672734921, 41.61358861871865], [1.3309982650901266, 41.61341292662209], [1.331044548890855, 41.61327029575483], [1.330983466955221, 41.613051268109245], [1.3311173049197313, 41.61281777336549], [1.3312110344306585, 41.61257117210903], [1.3311125842041966, 41.61220929416892], [1.3309793015383988, 41.611490141135015], [1.330834974844331, 41.61124594631813], [1.330815099785569, 41.61108587215938], [1.330956489563855, 41.610801148308575], [1.331141862183676, 41.61055623809325], [1.3316523940361726, 41.61019743264204], [1.3317210014061767, 41.60988228451752], [1.331845226270493, 41.609522913971276], [1.3319114461687347, 41.60884368418768], [1.3320992175284696, 41.6085749390407], [1.3321375158971638, 41.60842084311511], [1.3323567750447716, 41.608187505441535], [1.3327481013562137, 41.607675645997965], [1.332859119587103, 41.60760970519053], [1.3331926322638292, 41.60751150427193], [1.3339167042873132, 41.607415177219785], [1.334321144678489, 41.60729782586062], [1.3344851509097067, 41.60729479850182], [1.3348185960778778, 41.60735303597786], [1.3354552358043146, 41.60737144490716], [1.3358584737884915, 41.60743591409022], [1.3360003547503734, 41.60738815604066], [1.3361434946409492, 41.60724891115397], [1.3362846519297464, 41.60689725632992], [1.3364658300166294, 41.60665579369584], [1.3364944658810836, 41.60647517086029], [1.3364354904142992, 41.60629976487677], [1.33649406148186, 41.606257379829614], [1.337237186764483, 41.6069375162388], [1.3376195780173308, 41.60718803347817], [1.338115616155089, 41.60757420990634], [1.3383356122119876, 41.607699523337956], [1.3383168206679794, 41.60778175422129], [1.338366653417028, 41.6082483979845], [1.3385040490971227, 41.608515455262086], [1.3389330074913952, 41.60833115659031], [1.3393915736403372, 41.60823230856576], [1.3395829584449126, 41.608111499896495], [1.3397138666446358, 41.60808420888426], [1.3399557745366966, 41.60785126931634], [1.3400306167367266, 41.60775930970708], [1.3399883018813927, 41.60743895604337], [1.3400543734018924, 41.60729120751388], [1.3404604070722916, 41.60705974093422], [1.3407337438680287, 41.60663036409309], [1.3408404499267699, 41.60657308989612], [1.3410866190281703, 41.60653893839305], [1.34141618935933, 41.606265620048305], [1.3410669940499078, 41.60577763395629], [1.3418832482739267, 41.605782652959384], [1.3421882890474837, 41.605707968724246], [1.3424473772915884, 41.60560479435588], [1.3426833346834774, 41.60541580648785], [1.3429951751253848, 41.6050893915014], [1.3433093457397824, 41.60520217043341], [1.3435769049478243, 41.60500662663814], [1.3439741754522563, 41.60463212587341], [1.3439731541176567, 41.604579464389474], [1.343908735786948, 41.604545751324004], [1.3439650968734227, 41.604420377608555], [1.3441014546929932, 41.604367584317934], [1.344271823669152, 41.60448223458339], [1.3443187929276461, 41.604466995214224], [1.3441517457996814, 41.60434812986569], [1.344185559037215, 41.60433510674108], [1.3441303349061522, 41.60427972970547], [1.3440241468716891, 41.60425108923261], [1.3434631197378375, 41.60416293389211], [1.3429861896848194, 41.60417866621425], [1.3419840840769104, 41.604440643470795], [1.3411244434627656, 41.604579378645745], [1.340560881575645, 41.60481515294322], [1.3399656261185415, 41.604882309087365], [1.3396346401071173, 41.60508927880414], [1.3393345585722256, 41.6052277062385], [1.3381032211032113, 41.60442775942217], [1.338514096667665, 41.604203570549224], [1.3387483755968774, 41.60402411823338], [1.339164388169544, 41.60380531528311], [1.3396325284225286, 41.60365004601266], [1.3400195217059627, 41.60335065986168], [1.340183394480022, 41.60314622950616], [1.3406982995258656, 41.6032074305159], [1.3411794810156266, 41.603184743690534], [1.3414775744048224, 41.60321218861559], [1.3408643625369525, 41.60220556527125], [1.3410359059246368, 41.60219354039642], [1.3413226170193568, 41.60210769551179], [1.3415796063157923, 41.60196882561249], [1.3418479630516356, 41.6018874026313], [1.3423746194560768, 41.60182672294417], [1.3433057100111507, 41.6017967299191], [1.343246670651358, 41.601665459849016], [1.3432051048711844, 41.60090729069713], [1.3429376765339927, 41.60062440798562], [1.3426257137943214, 41.60043581010381], [1.342134293936667, 41.60032314770452], [1.3425971222857436, 41.60014618808023], [1.3427121634365256, 41.59992392867669], [1.3427565243361537, 41.59994539303128], [1.3427901984720423, 41.59977077470525], [1.3427401299057855, 41.59954695325858], [1.3426412092627704, 41.59942690226156], [1.3427850045522935, 41.599406372962875], [1.3429331648276683, 41.599552888809875], [1.3430210985302597, 41.60012602717458], [1.3435003993588048, 41.60049011132103], [1.3440113405691838, 41.600748134409265], [1.344756057771085, 41.60124919513637], [1.3449830481945855, 41.60134964049575], [1.3455061926573295, 41.60145426509182], [1.3459007084909898, 41.60169502288311], [1.3462596082806906, 41.601859963363566], [1.3466977974664818, 41.602185829180684], [1.3467020719568477, 41.60234260792743], [1.3466317034525357, 41.602485706076145], [1.3461966523647244, 41.603019219399016], [1.3458024912939637, 41.60341725136992], [1.3466115506950598, 41.60378772077036], [1.3471046749928042, 41.60406798640726], [1.3472178604365985, 41.60416572155987], [1.3467309139504982, 41.6051525373722], [1.3467057866994645, 41.60514497046041], [1.3461954195730852, 41.606113158507725], [1.345931046866672, 41.60667228590766], [1.3450498090778957, 41.60810646269068], [1.3443371849073456, 41.6093746380659], [1.3442731409102304, 41.609649864903666], [1.3444235343048194, 41.61079454774542], [1.3444078600641245, 41.61109794216295], [1.3443571667358412, 41.61106226992857], [1.3443111691881875, 41.61118884677723], [1.3445276463711808, 41.6111867348194], [1.3445303601310037, 41.611057014328225], [1.3445978999904955, 41.61100646807875], [1.3446058473561866, 41.610906876949336], [1.3445728121983884, 41.610621605193856], [1.3444943669993754, 41.61032873957352], [1.3444646148036365, 41.60991066430441], [1.3444674112779207, 41.60959952309066], [1.3445073035269546, 41.60933457632269], [1.3466854073642562, 41.605548539432746], [1.3471743029386718, 41.604471417820626], [1.3480533130379153, 41.602720866696075], [1.3481033315895095, 41.60253351820186], [1.3480877104459144, 41.60238360446111], [1.3478327529723724, 41.60168118441257], [1.347827465912585, 41.60153096882393], [1.3478710572483674, 41.601492050871556], [1.3479074195518645, 41.60135080581117], [1.3483177740080816, 41.600565812356386], [1.3483816801996442, 41.60028103352341], [1.3483075644225986, 41.59978053882908], [1.3482571173464184, 41.59958021764178], [1.3481098517967394, 41.59940238214833], [1.347995537821345, 41.59899547110456], [1.3478214099248813, 41.59901130663459], [1.3480415576193419, 41.59984552824061], [1.3481390478949755, 41.6000599413134], [1.3481637465889995, 41.60027240750877], [1.3481460674597197, 41.60039158421171], [1.3473471617027475, 41.600424327902545], [1.3470666437795533, 41.60048415712229], [1.3467603129721266, 41.6006528628976], [1.3466286399727831, 41.60076274831276], [1.3460753184640852, 41.60052403211939], [1.345991231059814, 41.6004289707686], [1.345936067133869, 41.60029613657283], [1.3459601387845033, 41.6000910323411], [1.3462795095979523, 41.599491538715796], [1.3462650022832712, 41.59930759031547], [1.3468317451516947, 41.59886721664585], [1.3467949685732903, 41.59884832361829], [1.3460079915658065, 41.59944341270519], [1.3458178600730586, 41.59950255353698], [1.3453342565994497, 41.59938165592903], [1.3452877664014726, 41.599327395906315], [1.3453715248167424, 41.5992379928339], [1.3454429309531026, 41.59907293451192], [1.345535344321491, 41.59867760324362], [1.3455031685677608, 41.59856536511594], [1.3453824796649736, 41.59846121992774], [1.344980504482062, 41.598198647306766], [1.34448690352793, 41.59829584711218], [1.3430562036467557, 41.59828901617043], [1.3428181682985665, 41.59819875843089], [1.3425739383419817, 41.59806950129622], [1.3421753025165841, 41.59777076402962], [1.342211415151651, 41.59741442911717], [1.3422493778596873, 41.59733760783681], [1.3421623016674114, 41.59724718412654], [1.3417471179914857, 41.59701837002357], [1.3414110889231319, 41.596763221273264], [1.3410659769989495, 41.59632852403417], [1.3406602931091711, 41.596464800598326], [1.3403480457345989, 41.596644667037054], [1.3398112967886775, 41.5968900123594], [1.3396167512491046, 41.5966201491604], [1.3395904444656874, 41.596508984918444], [1.3396693971876548, 41.59622785084534], [1.3399976758083314, 41.595890868134134], [1.340094752802973, 41.59563278281396], [1.3397415728718989, 41.59557472154471], [1.339697893697636, 41.59535936733722], [1.3397214907488049, 41.594981780806926], [1.3395272283390331, 41.594728948936904], [1.3389097361724585, 41.59471750481188], [1.3388173555290341, 41.59465177073693], [1.3387503158174734, 41.59448661145894], [1.338756638585533, 41.59431493771674], [1.3389038186794038, 41.5940822562511], [1.3388586008428418, 41.59372610237724], [1.33888349186179, 41.59365846038095], [1.3390621698778686, 41.59364806812005], [1.3400473775208275, 41.593299860325175], [1.3403479055312488, 41.5932630387842], [1.3403401790766232, 41.593227440222684], [1.3400341134180596, 41.59326499238684], [1.339050361641112, 41.59361259063015], [1.3381529775282355, 41.593656547274136], [1.3380362527854524, 41.59368395620166], [1.33786442294814, 41.59379216571624], [1.3379846781987939, 41.5936409683282], [1.338413973648098, 41.593533233879604], [1.3382448492796977, 41.59348458374346], [1.3378612339699776, 41.59326161611204], [1.337790432630925, 41.59315926517226], [1.3382064884582956, 41.59304837225729], [1.3387918348641306, 41.592773469030696], [1.3391406009920954, 41.59236221239223], [1.33930035038389, 41.59209296398269], [1.3392890208540102, 41.59200138072923], [1.3389395121009877, 41.591725854572886], [1.338368708479283, 41.59146181413411], [1.3379509257654159, 41.59130842165494], [1.3376585062419541, 41.59111793568563], [1.3374903588183786, 41.59084916656326], [1.337659868494062, 41.59059708450887], [1.337347617066894, 41.59048809316295], [1.3370853271587433, 41.59032523775342], [1.336803523050903, 41.58990847085071], [1.3366104648583579, 41.5896894180729], [1.3362783574038675, 41.589526725828826], [1.3360338489373447, 41.58934935415039], [1.3358641621319531, 41.58905687680429], [1.3358421762227355, 41.58865152467888], [1.3359684067778756, 41.58849635818057], [1.3367477912367125, 41.587765379073275], [1.3369058395810003, 41.587693174734895], [1.337182196154736, 41.58767213388982], [1.3374299981695619, 41.58760861282881], [1.3375903338227604, 41.58747574340416], [1.3381054761263576, 41.58676930446719], [1.3381968963510553, 41.58653058887849], [1.3382016498771978, 41.58634502620144], [1.33814820488701, 41.58617429404248], [1.338135013445622, 41.585977663676296], [1.3381706042963948, 41.58582461125447], [1.3385017328103304, 41.5850376048598], [1.338634090549384, 41.58486307353493], [1.338824703311563, 41.58469037021436], [1.3388555917289868, 41.584697481686916], [1.3393521964288926, 41.584425975999174], [1.3396817876834373, 41.584232045807184], [1.339849526743206, 41.58409166654086], [1.3397672940370535, 41.58405527954663], [1.3390176764418251, 41.584561028195814], [1.3388833201857224, 41.58452837322936], [1.3388718938955309, 41.58444039117881], [1.3389099009998413, 41.584356996459114], [1.3393009029181242, 41.58385897244808], [1.3393252321125297, 41.58364049585051], [1.3389759936727748, 41.58343374679311], [1.3388694511621155, 41.58349053695751], [1.3390027027015066, 41.583519289060796], [1.339190649035498, 41.58362209358486], [1.3392027148972352, 41.583786675186055], [1.3391697402213234, 41.58388437357291], [1.3388397349827132, 41.5843377840869], [1.338684800354929, 41.5847332069438], [1.3384365643751697, 41.58506674576858], [1.338169911759019, 41.58571129492117], [1.338084636231329, 41.585996029856595], [1.338147896272442, 41.58652798900797], [1.338060842083468, 41.58675550460566], [1.3375509173971047, 41.58745472325028], [1.3374028435068583, 41.58757750666553], [1.3371718267275994, 41.587636767064254], [1.3368901819229766, 41.58765818621638], [1.3367156251347663, 41.58773789304455], [1.3359291152678703, 41.58847560948733], [1.335580506195567, 41.58890415657327], [1.335216972338568, 41.58917099347758], [1.3348964450885172, 41.58933306752388], [1.33455757133896, 41.58943381286781], [1.3346010005042208, 41.58882692525126], [1.334696146774658, 41.58822872189019], [1.333814805700999, 41.58814615093347], [1.3333451309397044, 41.5881504201158], [1.3332645088407757, 41.58843494853343], [1.3330541135297977, 41.588429195434], [1.332646883873166, 41.58858487638571], [1.332554272801479, 41.58869647889277], [1.3323562521765413, 41.589137198148194], [1.3321273508850702, 41.58945407053999], [1.3313978165411744, 41.5899565171142], [1.3307178991685555, 41.58964996361284], [1.329985259812273, 41.58956006550905], [1.3296745299995574, 41.589378565804594], [1.3293326846965365, 41.58924507437367], [1.3295678908004565, 41.588912172448985], [1.3298344645987765, 41.58864241800643], [1.3299804794779295, 41.58836280520185], [1.3299090670736187, 41.5883406870779], [1.3293579813736214, 41.5878030801232], [1.329267145717689, 41.58758514499329], [1.3294751160078855, 41.586768003507856], [1.3296260084244569, 41.586471258851766], [1.3298176059642737, 41.58622400817571], [1.3293420124939423, 41.585993100595466], [1.3292383311786342, 41.58591053187704], [1.3282827150330208, 41.586002112369606], [1.3278883249520206, 41.58626009649912], [1.327779550247463, 41.58630985315174], [1.3276791338700225, 41.58623075764332], [1.3271769841781837, 41.58653175988738], [1.3264661242831868, 41.586059810935566], [1.3260095710315323, 41.58582610448939], [1.3253243860887136, 41.58539622864161], [1.3266086983863172, 41.58447775631746], [1.3266534692207046, 41.58445823273421], [1.3267826717597067, 41.58461611684677], [1.3270288139472823, 41.58425464267392], [1.3284948631789422, 41.58533949633959], [1.328534485116685, 41.585240546739755], [1.3288425061161728, 41.584940143299995], [1.328891398762778, 41.58462102060295], [1.3291193832207024, 41.58440032983105], [1.32929322786572, 41.58408770677802], [1.329571737371692, 41.58399195403469], [1.329618015673844, 41.583941827873964], [1.32967897204929, 41.58394100237489], [1.3300060867740255, 41.58371850779752], [1.3301510586204723, 41.58355336105688], [1.3302811511553798, 41.58365369587182], [1.3308028873247257, 41.58393696905417], [1.3309590157491205, 41.58406073874781], [1.3315421663935956, 41.583584901419265], [1.3319399909855638, 41.583369372168214], [1.3323222984108556, 41.583108766721466], [1.3317500908251603, 41.582823777146636], [1.3313697488661367, 41.58275205601896], [1.3311524230011407, 41.582509027943466], [1.3316036291853113, 41.582263767665815], [1.3315687694252616, 41.582253078073286], [1.331633516303896, 41.582272932265994], [1.331714490942862, 41.58216080119511], [1.3319300886651768, 41.582029367568076], [1.3320686611889563, 41.58198642966751], [1.3320180217611575, 41.58172143796219], [1.3332303374493863, 41.581576350511405], [1.3354180953995214, 41.58112041240482], [1.3355967507100326, 41.58110957470687], [1.3357066511375917, 41.58117421406307], [1.3358591142290814, 41.581426975380424], [1.335989009236999, 41.58154338493566], [1.3362347538949668, 41.58173593641544], [1.336324985049876, 41.581786118625324], [1.3363540414879755, 41.58175733575727], [1.336148415417755, 41.581643197644986], [1.335895129499425, 41.58139770117219], [1.335745504620008, 41.58115135875693], [1.335611617986271, 41.581072501551844], [1.335409653417441, 41.581084803097156], [1.333504834856721, 41.581481795414696], [1.3330865433920347, 41.58103376335103], [1.3338356104716824, 41.58076577105384], [1.3337729225823631, 41.58061921683017], [1.334003156953001, 41.58044511421916], [1.3337891292824582, 41.57991844727788], [1.333813302757475, 41.579547440009215], [1.333183116718635, 41.57936781256373], [1.3327497337723913, 41.57907826137022], [1.332592648057744, 41.579057523237836], [1.3324050274773327, 41.57916990475883], [1.3312216693368002, 41.57950112572962], [1.3306490540316258, 41.57958774805528], [1.330460459795873, 41.579425767582926], [1.3303062489637019, 41.579204750861464], [1.33016877510621, 41.5789070584223], [1.330151756773774, 41.578603640039304], [1.3307389626831205, 41.57861153844372], [1.3314010664262865, 41.57877624535119], [1.3318382342321509, 41.57791162181054], [1.3321033824760913, 41.57788151353154], [1.3322500198273892, 41.57820094866557], [1.3323524309103862, 41.57834654889343], [1.3326983358013322, 41.57847414571651], [1.3337339087190947, 41.5787299110554], [1.334054851223656, 41.578890827641125], [1.334225487938509, 41.57912171928183], [1.3342851778544582, 41.579370899146404], [1.3342472143999267, 41.579891396344564], [1.3343676136682878, 41.58014948101265], [1.3347135979437699, 41.58047990759328], [1.3351365841966087, 41.580712823239935], [1.3357639369987462, 41.580759762050015], [1.3359220295654095, 41.5807986930507], [1.336069255264, 41.580880703547194], [1.3364355365719822, 41.58118240539359], [1.3361440649036243, 41.58089646538748], [1.3359687409390795, 41.580783949973636], [1.3356511445009815, 41.58070551262582], [1.335154158727297, 41.5806777708646], [1.3347472562025482, 41.58045382495256], [1.3344101759158609, 41.58013190387889], [1.3342956865015227, 41.57988633437244], [1.3343333403198392, 41.57936853473008], [1.3342713868025784, 41.57910941002778], [1.3340911214285065, 41.578865773794654], [1.3337551404024677, 41.57869725368361], [1.332716468838022, 41.578440723041965], [1.3323875556530531, 41.5783194073859], [1.33229417294415, 41.578186547793436], [1.3321237933000873, 41.577815519129906], [1.332348608110412, 41.57709615521869], [1.3325039349664904, 41.57681675920564], [1.332906535083788, 41.576800622050676], [1.332950535381204, 41.57641927873437], [1.333139284214855, 41.576075881808514], [1.3333727634343417, 41.576064221254015], [1.3335069633896444, 41.576018430498166], [1.3342909723520613, 41.57606401578123], [1.3348310077172767, 41.57605823972961], [1.3348764191431186, 41.57572375177219], [1.3353046049680521, 41.575678339685304], [1.3351787105062183, 41.576054624991805], [1.335034314110719, 41.57668905384088], [1.3348621371395677, 41.57693866219099], [1.335418031639374, 41.577044253451014], [1.3354112588907079, 41.577144491935734], [1.3354569826441822, 41.577297730483075], [1.3356777139629443, 41.577712810910626], [1.3358714326139867, 41.577853060451304], [1.3360560337664498, 41.57793265150549], [1.3360524504546445, 41.57807688972031], [1.3362629262228523, 41.57834968760836], [1.336168373484361, 41.57875291217616], [1.336181614454262, 41.57899430782881], [1.3362273313540298, 41.57908251633415], [1.3361776417132292, 41.57932192026163], [1.3360468199236146, 41.579324710157614], [1.3360908171035084, 41.579405147910464], [1.3364043545066495, 41.57959297587112], [1.3366239112357234, 41.57981132285415], [1.3366616284414785, 41.58003388797564], [1.3368039204131636, 41.58018249318738], [1.3370226512686967, 41.58071443806], [1.3370676854557408, 41.5806740268149], [1.3369324489674934, 41.58017377426158], [1.3370745035486018, 41.58017420054803], [1.3369003653731903, 41.5798129812511], [1.336751159328523, 41.57964401515452], [1.3367780024672378, 41.579499933370116], [1.3367370800744198, 41.579341721011495], [1.3364775034855125, 41.57898615634224], [1.3365140968133762, 41.57885968903964], [1.3364716520293982, 41.57880755548217], [1.336558309255128, 41.57868406439662], [1.336610951734687, 41.57851180419448], [1.336541408066405, 41.57829103015398], [1.336594109721433, 41.578102198159684], [1.336501964660061, 41.577953507765336], [1.3368321141342239, 41.57786281679282], [1.337237532249937, 41.57780274721401], [1.3373683150269369, 41.57773496133992], [1.337131193576332, 41.57743822880779], [1.337305335621759, 41.577424627357416], [1.3375147064343897, 41.57733698256499], [1.3374980725830954, 41.57732378425126], [1.3376902930185315, 41.57719673370318], [1.3378290619419742, 41.577211530169734], [1.3378983389189607, 41.57730719414975], [1.3380206919171362, 41.57722754111629], [1.3385252440648185, 41.57702452005573], [1.3391002593751185, 41.57692276142893], [1.339573775266638, 41.57694797184697], [1.3398825339977152, 41.5770413293008], [1.3400870055495322, 41.57703833761721], [1.3405289875897737, 41.57669299620436], [1.3406879572283594, 41.57669601613471], [1.3410459527708367, 41.5767780074847], [1.3408836192087021, 41.576559409447995], [1.3406999538056228, 41.57623188031853], [1.3406863642697457, 41.575849072010044], [1.340792984325344, 41.575465386882605], [1.3411396510635227, 41.57511758630638], [1.3415919400161707, 41.57488902845229], [1.3424311954273715, 41.57470640031125], [1.3424497488410791, 41.57538822292793], [1.342556956156044, 41.575722478392336], [1.3427478981403276, 41.576131175926896], [1.3429022722126787, 41.57633758290146], [1.3430711940284865, 41.57649601707236], [1.3432854392136238, 41.57665024051851], [1.343587148163061, 41.57679455092177], [1.3436769370825776, 41.57689051153439], [1.3437277002368078, 41.57700220771293], [1.343731768433227, 41.577096478267975], [1.343371574718484, 41.57758855741627], [1.3432675188568772, 41.57780692007268], [1.3431767936574672, 41.57824046438366], [1.3431256158363494, 41.578318356732595], [1.342418699354136, 41.579042499937586], [1.3417626197460577, 41.57926487860424], [1.3415405358466042, 41.57945919531758], [1.3411911493356243, 41.57959817823314], [1.3409107413150625, 41.57984938606225], [1.3403475377306162, 41.58025296426911], [1.3403476069846754, 41.58029709893623], [1.3409451261760619, 41.57987446660748], [1.3412228176743175, 41.57962628633389], [1.3415706247028252, 41.57948809115316], [1.3417919684219801, 41.57929457432345], [1.3424497500018957, 41.57907131934619], [1.3431671408844787, 41.57833651867919], [1.343222557576953, 41.57825211238896], [1.3433149449695476, 41.577814534400105], [1.3434153368582555, 41.57760341897021], [1.3437801463205028, 41.577104380826036], [1.3437754869372354, 41.57699569075055], [1.3437200546746626, 41.576874019750875], [1.3436210462925446, 41.5767680187565], [1.343413921427245, 41.57613806967947], [1.3432891800115991, 41.57522234387991], [1.3433763704920727, 41.57505382079513], [1.343222478907398, 41.57412893348914], [1.3443266398494624, 41.57398532611594], [1.3443365670865834, 41.573347331471346], [1.3437099476335712, 41.57307647879454], [1.3438292618610475, 41.57294146890864], [1.3439537097927448, 41.57287309822618], [1.344457846836888, 41.57276903043373], [1.3447019025532185, 41.57267590124877], [1.3449701621538126, 41.572522863967365], [1.3454674009319025, 41.5723364550378], [1.3457049795836853, 41.57228574747831], [1.3465655412668307, 41.57170780854889], [1.3466365562471951, 41.57163686496732], [1.3467362277387667, 41.571448703546416], [1.3467509734623209, 41.571171503494135], [1.3466883236081986, 41.57106026806484], [1.3464690024175112, 41.570879497602206], [1.346806827042158, 41.57069305027168], [1.3470843375077795, 41.570496543150306], [1.3471634043600202, 41.570377618214685], [1.3474144013249, 41.570134253499944], [1.3475824800847318, 41.57007596329553], [1.3477241399187603, 41.569948124701256], [1.3481105140272118, 41.569517559510345], [1.3483009073647083, 41.56916235699603], [1.3486499736548145, 41.568764493773784], [1.3488142204769071, 41.568498353178704], [1.349664254254241, 41.56759865475847], [1.3495430513054751, 41.56761055827726], [1.3483045598420518, 41.56898110075335], [1.3479736712763468, 41.56919710480647], [1.3476192361409067, 41.56952301826504], [1.3474105236718497, 41.569839402258], [1.3473378868212584, 41.57003029930425], [1.3470769564200946, 41.57012724463923], [1.3469390541520907, 41.570215605225194], [1.3462536086305696, 41.57077543183751], [1.346104636156232, 41.57080868562313], [1.3459729429950136, 41.57092622661012], [1.3457746272984479, 41.570932920192604], [1.3454994546894425, 41.57109892441557], [1.3444604938661056, 41.57139668499753], [1.3437216158297187, 41.57148782353286], [1.3431641528509675, 41.571599770667795], [1.342943724042946, 41.57166018193429], [1.342887546504816, 41.57170395618223], [1.3425950359522334, 41.571693884557654], [1.341481235192846, 41.57189687639943], [1.3410172890225838, 41.57199592242634], [1.3408963050892515, 41.57205073953485], [1.340675075163978, 41.57205304497576], [1.340252027618743, 41.572170786605774], [1.3399925113080249, 41.57228178239017], [1.3397657556717042, 41.57242487391299], [1.3396842610720239, 41.5725302482661], [1.3395130253581315, 41.57253309341729], [1.339233501324938, 41.57260588398499], [1.338947113625843, 41.572726040951096], [1.3386088120412774, 41.57293939315804], [1.3383489288738337, 41.573008322263036], [1.3381911102851618, 41.57309620419759], [1.3376121064754405, 41.57324275054047], [1.3374595122691126, 41.573150029013675], [1.3371314827205025, 41.57305620166555], [1.3368645902288774, 41.57308035638827], [1.3366037048757622, 41.57301974811169], [1.3362085676069864, 41.572764543513394], [1.3359005936703903, 41.57295463857419], [1.3352484680770846, 41.573730055447086], [1.3351584182965344, 41.574093444232275], [1.3347606572524162, 41.574029047911395], [1.3341794151687871, 41.57399603739517], [1.333610619015867, 41.57409921720211], [1.3332519581070947, 41.57395098805146], [1.3327413507897898, 41.574762763006156], [1.3323733609847022, 41.57527099693627], [1.3322641642547373, 41.57551539042149], [1.3320775311099926, 41.57581351656102], [1.3314518994927649, 41.57640952301039], [1.3311010313283194, 41.57666176021397], [1.3310579244247553, 41.57693368225821], [1.3306864012697626, 41.57699106536506], [1.3303805443939576, 41.57694879434952], [1.3291820668134882, 41.57697876086305], [1.3286035426895915, 41.577048989288095], [1.3286391354640372, 41.577338627307306], [1.3282251022388916, 41.577900129200145], [1.3287479312673034, 41.5779249350524], [1.3292024030968705, 41.57778166304625], [1.3294832317214584, 41.57775286955936], [1.3294527251891588, 41.57802893706462], [1.3296267242270503, 41.57818007900623], [1.329760929210761, 41.57857652995119], [1.3294607447470466, 41.57855568516816], [1.3290870527496645, 41.57867374231163], [1.3288674620224359, 41.57864857329913], [1.3282050080496763, 41.578028094745264], [1.327642753853196, 41.578494492262855], [1.3266770402742896, 41.578637526869436], [1.3263154713680971, 41.578559757556775], [1.3261565989232997, 41.57839469012824], [1.3259657550481756, 41.57850170912589], [1.325674635536674, 41.578348040634786], [1.3253512899791622, 41.5782438990266], [1.3252446444747863, 41.57846724670145], [1.325205374512043, 41.57901231040331]], [[1.3427121634365256, 41.59992392867669], [1.3424977301350245, 41.59982508345686], [1.3421896149701673, 41.59971988154963], [1.3426072741473394, 41.59945415400739], [1.3426943218629113, 41.59955989309078], [1.3427415919004249, 41.59977115469191], [1.3427121634365256, 41.59992392867669]], [[1.341890893519756, 41.59990993482342], [1.3412785622146732, 41.59928232946238], [1.3410287507566903, 41.59906170189476], [1.341580972251799, 41.599417197942074], [1.3421896149701673, 41.59971988154963], [1.341890893519756, 41.59990993482342]], [[1.3410287507566903, 41.59906170189476], [1.3405188029719117, 41.598850387153945], [1.340120308120397, 41.598766277044284], [1.3397989087090216, 41.59860500248844], [1.3397685548572107, 41.59853027649479], [1.340166601542585, 41.59865949032682], [1.3403486729008711, 41.59868554178807], [1.3405106981658232, 41.598656177144385], [1.3407535559044905, 41.59885296566652], [1.3407986257292026, 41.59876111599269], [1.3408042792717705, 41.598868288984654], [1.3410287507566903, 41.59906170189476]], [[1.3352915187642682, 41.575356334528514], [1.3359460227643556, 41.575138558807176], [1.3353688971022764, 41.575486613695844], [1.3352915187642682, 41.575356334528514]], [[1.3298318659357706, 41.59344305680349], [1.3298588573777193, 41.59347760199514], [1.32983186592287, 41.593443056810855], [1.3298318659357706, 41.59344305680349]], [[1.3272339864841998, 41.58118980207759], [1.3274976693802496, 41.5808496624648], [1.3278631688886207, 41.58005949381358], [1.3293158288239737, 41.58073936966581], [1.329799565000469, 41.58090419976295], [1.3303624204371127, 41.58086165917708], [1.3305591412437083, 41.58090856452381], [1.3308583202244817, 41.58111348768072], [1.330602176846185, 41.58131503435144], [1.330400898038256, 41.581342558642454], [1.3290475195113143, 41.58101252074532], [1.3286329828732344, 41.58143459465133], [1.3281905112713157, 41.58134880959728], [1.328137334531387, 41.58164310097683], [1.328030599657545, 41.58171639551423], [1.3271077268109455, 41.58167577623759], [1.327136562239597, 41.58138104103794], [1.3272339864841998, 41.58118980207759]], [[1.3247345616838775, 41.58914484656919], [1.3257197244492116, 41.5881993363701], [1.3266239437910994, 41.58869652757108], [1.3269086414817994, 41.588887023707365], [1.32703731560619, 41.58899139006652], [1.32690182931797, 41.589708705081875], [1.3269084223644623, 41.590061964126946], [1.3261684684428923, 41.58969776222069], [1.325729425035536, 41.58953276173918], [1.3253402794657347, 41.589419550919295], [1.3246217304548376, 41.589295507836525], [1.3247345616838775, 41.58914484656919]], [[1.3222371282093641, 41.583846351092625], [1.3221675707599594, 41.58411401479368], [1.3219865561501014, 41.584526142569224], [1.3219358519131954, 41.58471472643208], [1.3219332460909787, 41.584819974012106], [1.32200077788298, 41.58492219692805], [1.322150539008091, 41.585045525290454], [1.3221378086729179, 41.58508776174553], [1.3219789186570206, 41.58512237038338], [1.3213857552699089, 41.58512479692999], [1.3212929971542242, 41.58509335938412], [1.3211012576345387, 41.584608151869205], [1.32091751264946, 41.5838934760635], [1.3214796446507622, 41.58381061787114], [1.3222371282093641, 41.583846351092625]], [[1.3237505386109178, 41.58363424851379], [1.3238251048273093, 41.584554845848565], [1.3238871180629923, 41.584912241474576], [1.3238353623044925, 41.5853457117323], [1.3236783279129058, 41.585800339382125], [1.3235694060378789, 41.5863056565322], [1.3235075646686845, 41.58639113028813], [1.3229458369728841, 41.58645319385814], [1.3231414877884833, 41.58595760905458], [1.3232553078716767, 41.585555397651056], [1.3232914751670894, 41.58530724599724], [1.3232430025806483, 41.58482052903841], [1.3231026251618767, 41.58408379199686], [1.323019536574056, 41.58382245730273], [1.3232341022836915, 41.583754978252195], [1.3234789013876376, 41.58361272351029], [1.3237505386109178, 41.58363424851379]], [[1.327717069257704, 41.57883179976232], [1.3278550475517437, 41.57931405310535], [1.3280143625541951, 41.57952731135277], [1.3272068466448328, 41.57940577342249], [1.3270542953781432, 41.5793302373997], [1.3269273751066892, 41.578921459956234], [1.3272994496200137, 41.57878285517661], [1.327445798680165, 41.57863853310181], [1.3276257550968196, 41.57864655105709], [1.327717069257704, 41.57883179976232]], [[1.3282798998121663, 41.59307849295311], [1.3280816230889385, 41.59307633405149], [1.328175061610108, 41.593077328388546], [1.3282798998121663, 41.59307849295311]], [[1.3295802483041006, 41.59328752817992], [1.3296039528715173, 41.59329417746638], [1.3297699994237027, 41.59334116983886], [1.3295802483041006, 41.59328752817992]], [[1.3254552926002907, 41.593219242699355], [1.325241167440028, 41.59324557532762], [1.325395715399364, 41.593226480873774], [1.3254552926002907, 41.593219242699355]], [[1.3411620484464146, 41.57309793200222], [1.3391058745571054, 41.57389841877106], [1.3389867852141883, 41.57382293166238], [1.338934926143487, 41.57369356405397], [1.338847190164986, 41.573077756786866], [1.338896341077075, 41.57310683873251], [1.3390248425365916, 41.573077085941435], [1.3406088555685844, 41.572306533506016], [1.3414217485247457, 41.572220175835994], [1.3414993278482799, 41.5721835563307], [1.3415828133660055, 41.57219736595611], [1.3417657822256777, 41.572091922938306], [1.342495314917053, 41.57196769708209], [1.343027370184041, 41.571813153695885], [1.3432637469858102, 41.571795390047896], [1.3434651154299126, 41.57172074282444], [1.343674947149608, 41.57171854247963], [1.3439913679940008, 41.57162861460945], [1.3446870750700823, 41.57149965875106], [1.3458675486043554, 41.57113673217628], [1.346428210118786, 41.57089882053977], [1.346689364542751, 41.57113702171836], [1.3467108227693845, 41.57124090954898], [1.3466886736556312, 41.57144180484751], [1.34659517179095, 41.57161825594641], [1.3458272903597586, 41.57217879451965], [1.3456843543651786, 41.57225266558967], [1.3454494296480266, 41.572302780824806], [1.344945045859747, 41.57249187893934], [1.3446762975440127, 41.57264526940086], [1.3444424168242124, 41.57273449197861], [1.3441281281948856, 41.57278302010611], [1.3437940448745633, 41.5729161925787], [1.3437045581284928, 41.5728977946445], [1.3434376456279782, 41.57314343460925], [1.3432683147118698, 41.57315640051106], [1.3431584279287598, 41.57302106449706], [1.3430165628743176, 41.57295408000774], [1.3425632596940442, 41.5730119485694], [1.342269371643951, 41.57300861139451], [1.3419009833472164, 41.573305753776765], [1.3415237915553193, 41.57334210428704], [1.3412683823626295, 41.57310946859074], [1.3411620484464146, 41.57309793200222]], [[1.3393546834125354, 41.60524312849635], [1.3396472974884854, 41.60511044757793], [1.3399055542506657, 41.604936563273164], [1.3399678463219804, 41.60509994628888], [1.3399495371377905, 41.60520560222179], [1.339569727529074, 41.60526208289191], [1.339503102753116, 41.605281480316236], [1.3394952028715112, 41.605327481176275], [1.3393546834125354, 41.60524312849635]], [[1.3368726228334356, 41.603562600630916], [1.3369710756672497, 41.603191412411], [1.3374375653814328, 41.602618841444794], [1.3374986873103258, 41.60264052685162], [1.3375198573285136, 41.60280214551443], [1.3374148453505088, 41.60311604595219], [1.3377945611757955, 41.60362420955342], [1.3380501714559159, 41.60420371290607], [1.3365707971217045, 41.60420384722517], [1.3368726228334356, 41.603562600630916]], [[1.347246140072452, 41.60291183102191], [1.3474455874062212, 41.60270429900567], [1.3475889080230878, 41.602674385281844], [1.3478726712057563, 41.60268971855931], [1.3477977336508864, 41.602993252775676], [1.3473282765228154, 41.603949073548925], [1.3468662583203976, 41.60379444685236], [1.3471216642744857, 41.60327058490293], [1.347246140072452, 41.60291183102191]]]})"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39184",
+   "fecha": "2026-11-27",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén de la Junta de Andalucía, por el que se somete a información pública la solicitud de declaración en concreto de utilidad pública realizada por Greenalia Solar Power Guadame II S.L.U., relativa a la instalación de producción de energía eléctrica que se cita. Expediente: PRETOR 2448.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39184",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39184",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-B-2026-39184.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Titular"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Greenalia Solar Power Guadame II, S.L.U",
+   "potencia_mw": 49.99,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": [
+   "Titular"
+  ],
+  "footprint": "Footprint(status='ok', version=6, n_rows=45, n_parcels=44, n_matched=44, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 0, 'temporary': 0}, parcels_m2=4260726, catastro_date='2026-08-21', geometry={'type': 'MultiPolygon', 'coordinates': [[[[-4.235142292980814, 38.026511024885785], [-4.234860558031806, 38.02651199730946], [-4.234567741547017, 38.02645721336635], [-4.233284815364597, 38.02592417888294], [-4.232851817121498, 38.02577812401062], [-4.231744041302872, 38.02557965776522], [-4.230827157357366, 38.025105031323584], [-4.230128077356328, 38.024866310901764], [-4.228180669347251, 38.02480519968561], [-4.2278134418382125, 38.024762171234485], [-4.228126135445217, 38.0235439625706], [-4.228835468130919, 38.02364019264883], [-4.229918557558185, 38.02421818037697], [-4.229890813506951, 38.0237645271896], [-4.229984217570356, 38.02348407680193], [-4.230219331069756, 38.02329767906098], [-4.23051796366151, 38.023156218571245], [-4.230972337098976, 38.023131003884124], [-4.231068744362276, 38.02277806633998], [-4.2311156419246485, 38.02276883326573], [-4.231173017747918, 38.02243910560742], [-4.231143061352254, 38.02224205315885], [-4.230392957306664, 38.02227513585242], [-4.229820439365904, 38.02244370910733], [-4.229906976641961, 38.022045273148436], [-4.231165109615077, 38.02159140930254], [-4.231253706288821, 38.02093529190278], [-4.232458452501801, 38.02096241330599], [-4.232310409957753, 38.02216376246354], [-4.233758692076827, 38.02204466498508], [-4.233044673722629, 38.020994298678666], [-4.233332975609864, 38.02099181537659], [-4.233700288253861, 38.020931819063605], [-4.233845718773939, 38.02087441627408], [-4.2339719002148275, 38.020878409257165], [-4.234373748520271, 38.02076514131066], [-4.234696706925598, 38.02063513092831], [-4.234471250755757, 38.02088668564597], [-4.234345970377134, 38.021187657431064], [-4.234381667188503, 38.0214007808917], [-4.234567891224547, 38.0216290011176], [-4.235281672945853, 38.022208649549775], [-4.236429633219129, 38.02295037103508], [-4.236660627293326, 38.02321875817208], [-4.238176180407853, 38.02573659708731], [-4.235419213820594, 38.02646728921149], [-4.235142292980814, 38.026511024885785]]], [[[-4.227719083812954, 38.02344250357707], [-4.228073981444504, 38.02356595679165], [-4.227769035802272, 38.0247569572064], [-4.2248859360121775, 38.024217449950434], [-4.224261429496565, 38.024008289080456], [-4.222870181930608, 38.023833328682656], [-4.222255373430575, 38.0235764754265], [-4.221504488111102, 38.02338519635892], [-4.220445876999823, 38.02301479167703], [-4.219473442322011, 38.02252253754386], [-4.2187269311408775, 38.022319479125315], [-4.218570065337025, 38.02223729459979], [-4.218468577324843, 38.022128485684156], [-4.2186406004407075, 38.02213499408835], [-4.219776992492007, 38.02174172479307], [-4.219739227406501, 38.02186206672869], [-4.2198873313754035, 38.02180709124551], [-4.219975465355028, 38.02188683292315], [-4.220050490870426, 38.02185622343341], [-4.220153159016306, 38.02190589758995], [-4.220229396442764, 38.02188654086941], [-4.2206071485803704, 38.022193906770795], [-4.220751308741371, 38.022231163161116], [-4.220771837731538, 38.02233548895352], [-4.221262123084792, 38.022380145255596], [-4.22160817745723, 38.02245225388028], [-4.221574027645806, 38.02251605577754], [-4.221238995849084, 38.022455638757584], [-4.221125179411091, 38.02277152832058], [-4.221475250927789, 38.02283845854722], [-4.22146021272831, 38.022865922257054], [-4.221559766813756, 38.02291968307906], [-4.221548894353062, 38.02297846654898], [-4.222056248629056, 38.02301510139127], [-4.22219298856796, 38.02298925644278], [-4.2224408909364834, 38.02304381743734], [-4.22250305037705, 38.02286283366973], [-4.222486528934401, 38.02279415550115], [-4.22244530629195, 38.02277439643931], [-4.222492434174844, 38.022223255360856], [-4.222479424688658, 38.022057387356355], [-4.222560044963448, 38.021979583419856], [-4.222630181996827, 38.02184682288882], [-4.222559107563547, 38.0218340434486], [-4.222563845844321, 38.021590935150016], [-4.222716873017071, 38.021565010359545], [-4.2231194614101994, 38.02161832160546], [-4.223537396456372, 38.02169048784706], [-4.223505214139323, 38.021947494947035], [-4.224672247848229, 38.021987255229305], [-4.224849996701486, 38.02268051814718], [-4.2248303282889825, 38.02299092409622], [-4.224709254167, 38.023287425914155], [-4.2248152299598045, 38.02340510483228], [-4.225515087675055, 38.023117531587395], [-4.22568933219044, 38.022976834621126], [-4.22603329641381, 38.02257409959216], [-4.227059575770474, 38.0228626886677], [-4.227719083812954, 38.02344250357707]]], [[[-4.23191293584696, 38.02566413631118], [-4.232837564474741, 38.025825047582], [-4.233256400949385, 38.0259625947005], [-4.234539366652881, 38.02649761629582], [-4.234854504580927, 38.02655216584984], [-4.235153057121529, 38.02655497767657], [-4.235442340248103, 38.02650787212414], [-4.236997703648666, 38.02607785901859], [-4.237690857047766, 38.02633444063596], [-4.238369570672294, 38.026484558671655], [-4.2386126016409325, 38.026573203344306], [-4.239538032921285, 38.027030735136535], [-4.240074208000979, 38.02740287359946], [-4.24054070691326, 38.02787911639721], [-4.241791574499319, 38.028823282168794], [-4.243232057873622, 38.03011132267342], [-4.243669022632985, 38.03044240581072], [-4.243272076669514, 38.03104339241353], [-4.2431086284999795, 38.0311343430321], [-4.24267698032193, 38.031199284840035], [-4.242406199664388, 38.03128352829697], [-4.2421889565631705, 38.03127924502682], [-4.2412872218251225, 38.03110960011986], [-4.240722897637747, 38.031421611936565], [-4.240274288783932, 38.03160938186377], [-4.239884790430283, 38.03172821313785], [-4.239702843060689, 38.03200636016711], [-4.239151167317772, 38.03212311398384], [-4.237819562470269, 38.032104513567575], [-4.237843839472516, 38.03206433327711], [-4.237579936655663, 38.03204998836966], [-4.237421364368799, 38.03281796779515], [-4.236964424081625, 38.033812768571124], [-4.237741531737636, 38.03459910746714], [-4.238060950364287, 38.034857998278085], [-4.238255904928435, 38.03518948687135], [-4.238717822830763, 38.03561468437474], [-4.239166263985081, 38.03592277612507], [-4.239750943924634, 38.036214554525394], [-4.240512273430675, 38.036474008774114], [-4.240712304269576, 38.03647027548615], [-4.240800815072813, 38.03650917575882], [-4.240860453281667, 38.036606600393206], [-4.240957732994536, 38.03668569309552], [-4.242075567372668, 38.036935334819034], [-4.242385954269008, 38.037049665677706], [-4.242878753074584, 38.037115473463665], [-4.24326741137935, 38.03723537313398], [-4.243466366474566, 38.03741757082197], [-4.244268143169959, 38.037601139484835], [-4.244672902526974, 38.03776349233187], [-4.244974837329066, 38.03799028946626], [-4.244729632039104, 38.037870138310716], [-4.2443860328705325, 38.03778004795633], [-4.243701764000661, 38.03769274579325], [-4.2431511071641195, 38.03766261133381], [-4.242233072497025, 38.03736896141589], [-4.241619846297274, 38.037250619392076], [-4.240136159416664, 38.03671905258746], [-4.2399594392987465, 38.036746962431344], [-4.239792633662761, 38.03666679972415], [-4.239578797058228, 38.03635146477072], [-4.239326070053381, 38.03610160394759], [-4.239171278106617, 38.03617299122595], [-4.2390581220464725, 38.03614561490515], [-4.2391084611011145, 38.036002063092816], [-4.238812719135716, 38.035945157965564], [-4.238496453995562, 38.035765359848554], [-4.238278076533912, 38.03534904200531], [-4.237893587996402, 38.035144095449574], [-4.237764162595694, 38.03497558028404], [-4.2376736281550205, 38.03468760255925], [-4.237406705311946, 38.034561716412966], [-4.236615287629797, 38.03385925042099], [-4.235390566308888, 38.0330758918112], [-4.234782890705973, 38.03287139203314], [-4.234632037684383, 38.03279006293099], [-4.23442774110048, 38.03278346640686], [-4.2343087147990195, 38.032718205136554], [-4.233569579879876, 38.03258275742569], [-4.23350535641028, 38.03242211041149], [-4.233162020872832, 38.0324340939655], [-4.233063248501889, 38.03231950168702], [-4.2328315057091235, 38.03234049765905], [-4.231415393012769, 38.0321405759326], [-4.230587613269653, 38.031984498398344], [-4.230587330087625, 38.03186508778833], [-4.2303005560298645, 38.03191378197988], [-4.230083106056593, 38.03182908837819], [-4.229864268634488, 38.03183173851786], [-4.229597442957076, 38.031724218584316], [-4.229248188919533, 38.031722463700994], [-4.228813426851815, 38.0316633818547], [-4.228630965181622, 38.03172909638162], [-4.227980207397962, 38.031631262511574], [-4.227767182678222, 38.03164763691641], [-4.227278600378784, 38.03151061390921], [-4.226939479873343, 38.031495047593964], [-4.2276942000866455, 38.03077646340248], [-4.22782991128779, 38.030565062820585], [-4.2278888618147725, 38.030362935471246], [-4.227838597005882, 38.02994520181], [-4.227854158460138, 38.02975803751128], [-4.228102404701837, 38.029346738828096], [-4.228245620581792, 38.029230515389536], [-4.228668474833208, 38.029130119687444], [-4.229416825158922, 38.0288512089819], [-4.23009282298704, 38.028551691347275], [-4.230347644146579, 38.02848711441079], [-4.230817102271917, 38.02848986078455], [-4.230543066775256, 38.02842711960993], [-4.230217204948357, 38.02846775106354], [-4.22816864854178, 38.02916525902102], [-4.227944528076209, 38.02934919911176], [-4.227677231296301, 38.02969058032481], [-4.227557653296753, 38.029967422202816], [-4.227736959986478, 38.03045725454569], [-4.22766203236305, 38.03061692476181], [-4.227503055309587, 38.030799728570244], [-4.227267212161699, 38.030978021864954], [-4.226738086469398, 38.03096455419616], [-4.226965987167615, 38.029591552727844], [-4.2279697739845945, 38.028997908826824], [-4.229375723170022, 38.02788426652409], [-4.23191293584696, 38.02566413631118]], [[-4.237416180383111, 38.02950738405958], [-4.237054843187348, 38.03047441257343], [-4.2366126970028555, 38.0303958804827], [-4.23645496683968, 38.030447828433374], [-4.236366976282529, 38.03063620608506], [-4.2366221148039855, 38.031275192215354], [-4.236759923703232, 38.03134620170434], [-4.237433610893983, 38.031337129551055], [-4.238123955957175, 38.03160014087796], [-4.238360852338666, 38.03126221085035], [-4.23837196967709, 38.03109690205445], [-4.238306333628746, 38.03092023060184], [-4.237416180383111, 38.02950738405958]], [[-4.232153205896226, 38.02958257380298], [-4.23224287476155, 38.02972883846389], [-4.232432057618332, 38.02964379031763], [-4.232332443836348, 38.02950200509422], [-4.232153205896226, 38.02958257380298]]], [[[-4.23148140497271, 38.034376536063974], [-4.231392523977317, 38.03475093402499], [-4.231262866022715, 38.035064745466435], [-4.22970865125452, 38.03580198782815], [-4.229689469804362, 38.03609986156754], [-4.229627802975939, 38.03609861404029], [-4.229624796290946, 38.03619138246775], [-4.229553099166694, 38.03618996945001], [-4.229530538948104, 38.03687188975427], [-4.229508952482885, 38.036909787111206], [-4.22939946621411, 38.03691093220671], [-4.229393690162069, 38.03712467066001], [-4.229780812310151, 38.03716081640805], [-4.229981559851946, 38.038113289349326], [-4.229891143965129, 38.03901690194049], [-4.230355067232945, 38.0391952633921], [-4.230835587133153, 38.03905793640031], [-4.230805013747989, 38.03898102081467], [-4.230879610055632, 38.038678961882944], [-4.231102016871264, 38.038445561064876], [-4.231205640459301, 38.03818943118871], [-4.231201433002441, 38.03763837541967], [-4.231063090623591, 38.03736540315475], [-4.231035258538191, 38.037220780751255], [-4.231063896724553, 38.03709331676298], [-4.230990095065416, 38.0365711126842], [-4.231108634434786, 38.03646415657304], [-4.23151942059253, 38.036239686845455], [-4.231711564298415, 38.03603039445866], [-4.232129326501196, 38.035739338460175], [-4.232219972588842, 38.035491179876956], [-4.232191735194619, 38.03520651021424], [-4.232695734887708, 38.03406460799854], [-4.2314693033700825, 38.03475652848932], [-4.23163943888297, 38.033865421788676], [-4.231824365896909, 38.033681439347], [-4.231983038783315, 38.03342634950817], [-4.231954877700409, 38.03316006406002], [-4.23179588810623, 38.0325176269887], [-4.232910827117995, 38.03282479566107], [-4.2336559280184325, 38.03294188984134], [-4.234637285314214, 38.03315049692625], [-4.235217494776484, 38.033415939083056], [-4.235793428644758, 38.033725047506124], [-4.236437902723759, 38.03417293864806], [-4.236838693498636, 38.03453506942636], [-4.237302247702017, 38.0350853421123], [-4.2378366852086025, 38.03559539697612], [-4.239214947134054, 38.03685142079597], [-4.239478944649206, 38.03698526440666], [-4.239757226617134, 38.036999813760175], [-4.240203746626305, 38.037085136869415], [-4.240560624601928, 38.03726711526719], [-4.240724782877837, 38.03743336803819], [-4.240933478210135, 38.03743648690397], [-4.241224570500122, 38.03736600140071], [-4.241476948720615, 38.03745282868572], [-4.241737836455798, 38.037469629870216], [-4.242326629426486, 38.03767303548199], [-4.242997671737417, 38.03775354603453], [-4.2433385816022104, 38.03786665033782], [-4.244711300328564, 38.038052737367714], [-4.24540730818312, 38.038247872378655], [-4.246084658696623, 38.03851890452514], [-4.247005138990009, 38.03863216609892], [-4.247299335907799, 38.03863057689286], [-4.247508309547287, 38.0387576861375], [-4.248231646472355, 38.038957561163556], [-4.249877421648752, 38.0392776749788], [-4.250182967117033, 38.03928659690978], [-4.249660554251356, 38.039679402133444], [-4.248997092409798, 38.04031523395209], [-4.248198198174458, 38.04070024545689], [-4.246867362060629, 38.04205420838027], [-4.246536547863689, 38.042363590541484], [-4.246059488802039, 38.0427180471366], [-4.245317544163613, 38.04315083160883], [-4.243946200260545, 38.04382017357059], [-4.241817101718361, 38.04495451310308], [-4.241279173590201, 38.04533077240325], [-4.2408137807423145, 38.04572410796251], [-4.240458840042045, 38.046220643234484], [-4.240228975721719, 38.046653307788254], [-4.2398082183155745, 38.046538063044046], [-4.239712711494667, 38.04617254398162], [-4.239227937239632, 38.04583582316793], [-4.239027189727771, 38.04550782272591], [-4.239132478838102, 38.045337731851845], [-4.238858556335476, 38.04526590707893], [-4.2377937143918025, 38.0446235607956], [-4.237846502223099, 38.04376477056098], [-4.236886215220126, 38.04379506235858], [-4.2368516209919385, 38.04276776465474], [-4.239575445974673, 38.04244988034159], [-4.240316229376554, 38.04270351357689], [-4.240541188849741, 38.04231857110171], [-4.24161907515129, 38.04133072351343], [-4.2418784526954925, 38.04133825754185], [-4.242097783965941, 38.04047924225269], [-4.241739282909103, 38.04021581448804], [-4.2408604929774985, 38.040379110545025], [-4.2404304303271205, 38.04040627051173], [-4.240030547412844, 38.04038507034202], [-4.239510367886096, 38.04027799267957], [-4.23921644302548, 38.04031641997329], [-4.237975771782684, 38.040022262579065], [-4.237728929432465, 38.03979072619829], [-4.237554331693748, 38.039505161346135], [-4.23731957820621, 38.03942977057524], [-4.237064166130687, 38.03925113069538], [-4.236013918951876, 38.0391999889812], [-4.235826152151559, 38.03882840657299], [-4.235613092359969, 38.038782790842234], [-4.23555048867577, 38.0386784597248], [-4.234927201383025, 38.03848998248269], [-4.234492716098522, 38.038490760993355], [-4.233841902068274, 38.03825065599728], [-4.2336651034400425, 38.03821312769181], [-4.233481250350141, 38.038230558254824], [-4.233314803115448, 38.03828025031494], [-4.233116654894597, 38.03840336021134], [-4.232206238234713, 38.03864478990397], [-4.231501537577707, 38.03891569088266], [-4.231232488499852, 38.03906531566232], [-4.231147215195017, 38.039158404974295], [-4.231156366978584, 38.03933746981789], [-4.231312959469673, 38.03936593083584], [-4.23222250152294, 38.03935072674395], [-4.23231867096503, 38.03958827054248], [-4.23236410529058, 38.03981778894871], [-4.232303891394284, 38.040039398081994], [-4.2321898812701475, 38.0402060551404], [-4.2322682261181965, 38.04025065602557], [-4.232063106841189, 38.04048180496305], [-4.2321559917648, 38.040550496690614], [-4.231776119278125, 38.0409689505566], [-4.23173741148179, 38.04114121681052], [-4.230755447422623, 38.04117493439075], [-4.2307161349134565, 38.04108657452976], [-4.23080815985434, 38.04080407026015], [-4.2306393816742816, 38.04050356823805], [-4.230412923408871, 38.040317941594274], [-4.230234596138363, 38.040229774848726], [-4.229752967713167, 38.04050608119399], [-4.229512591135044, 38.040537435155414], [-4.2290558632764155, 38.04034646357582], [-4.228462029715553, 38.03977913053819], [-4.22808152076941, 38.039975970458165], [-4.227898026738605, 38.040124423419435], [-4.227374141412211, 38.040306531952574], [-4.228177112929981, 38.04230976547743], [-4.227886074510431, 38.042330826166626], [-4.226876300118026, 38.04228306008065], [-4.226553130385926, 38.0421951377334], [-4.22553528770364, 38.0418064220561], [-4.225184997774998, 38.04190334678129], [-4.224872513954782, 38.0420461999255], [-4.224321242886131, 38.041672798567376], [-4.223890576439234, 38.041479377001195], [-4.223494415144208, 38.0412090754438], [-4.222758436161621, 38.04049963079055], [-4.222539896149547, 38.04000055192612], [-4.222711190860794, 38.039562942537], [-4.222728114400902, 38.03937458883104], [-4.222593565287658, 38.038814077839966], [-4.222484427949422, 38.03797897115181], [-4.223358595329696, 38.03770104324788], [-4.223535231818695, 38.03768811967708], [-4.223800490618547, 38.03776232383298], [-4.224659487201588, 38.037812679084844], [-4.224962272460142, 38.037868464963694], [-4.225684566163991, 38.03767456526361], [-4.226306385606078, 38.03726370532352], [-4.227731367948244, 38.037157090084705], [-4.227832518863787, 38.03531096403198], [-4.227930249957334, 38.03441421543433], [-4.228130955310857, 38.03421982194325], [-4.22844147081191, 38.03420067565337], [-4.228439130237612, 38.03463961475136], [-4.228521809630161, 38.03411135740581], [-4.228595458769828, 38.0340183013037], [-4.229439886988293, 38.033471625300535], [-4.229696005237475, 38.03334728430561], [-4.229883808956045, 38.03319201965779], [-4.230226195235925, 38.03282299102912], [-4.230324143320243, 38.03260927914168], [-4.230821089565025, 38.03269347959207], [-4.231104074738825, 38.03289509657824], [-4.231770431475469, 38.032970939708605], [-4.231864351873232, 38.03343570439624], [-4.231747447165403, 38.03364024781646], [-4.231545300090639, 38.03384378707762], [-4.23148140497271, 38.034376536063974]], [[-4.240997101228431, 38.04368984943726], [-4.241050027570971, 38.04389310514834], [-4.24112725872651, 38.04387733151151], [-4.241147204417876, 38.04393840783122], [-4.241279600385668, 38.04391136749538], [-4.241259654585265, 38.043850290749106], [-4.24112963003894, 38.0438768472957], [-4.241081668852854, 38.0437377276394], [-4.241282392238074, 38.04369673216692], [-4.241296287554379, 38.04373895955264], [-4.241373481268333, 38.043723073496416], [-4.241339454327857, 38.04361966635393], [-4.240997101228431, 38.04368984943726]]], [[[-4.205875822600445, 38.016263528148826], [-4.2082311084732655, 38.017397786436334], [-4.2077171063781, 38.018370353158204], [-4.207529454335125, 38.018313339617656], [-4.202594393449058, 38.01603064144288], [-4.203249832444379, 38.015087201058805], [-4.205875822600445, 38.016263528148826]]], [[[-4.211393517770416, 38.017751786484595], [-4.210729355685206, 38.01931008662829], [-4.210648831543557, 38.01940851990631], [-4.207873943090217, 38.0184238977823], [-4.207829471191192, 38.01835883462885], [-4.208874280146966, 38.01638360850905], [-4.210121822463206, 38.016746226245544], [-4.2098503928781845, 38.017247755947984], [-4.211393517770416, 38.017751786484595]]], [[[-4.213039237223781, 38.01877059768153], [-4.213894216296663, 38.01934432889929], [-4.213446973852644, 38.02013318929542], [-4.211471177568064, 38.019681951844575], [-4.210721368192382, 38.01943426935323], [-4.211089532011955, 38.01855250041841], [-4.213039237223781, 38.01877059768153]]], [[[-4.213501743769152, 38.020145691942176], [-4.2139774696546235, 38.01931526055076], [-4.214713799804469, 38.018758990722574], [-4.217150924256913, 38.020537679953826], [-4.216456966677945, 38.0208519092634], [-4.213501743769152, 38.020145691942176]]], [[[-4.219132119236804, 38.020417484802806], [-4.218614680807928, 38.02120222559938], [-4.21843432165428, 38.02141488976063], [-4.21829412514885, 38.02148645886935], [-4.217352984140857, 38.02106569115985], [-4.216534651251522, 38.020872194404916], [-4.218197211669179, 38.02011841173431], [-4.218266955942824, 38.02003035916508], [-4.218466968393687, 38.01948430862156], [-4.218451635592208, 38.019266642963004], [-4.219468684756824, 38.01927781807622], [-4.2194576455123824, 38.019656898340166], [-4.21940046337568, 38.01987729868371], [-4.219132119236804, 38.020417484802806]]], [[[-4.218131903662232, 38.02156267207846], [-4.217950131606146, 38.02137286216672], [-4.218295620787468, 38.02152862126512], [-4.2184653021162335, 38.0214419662921], [-4.218655372060135, 38.02122406437609], [-4.218951145033024, 38.020757856933606], [-4.219445875658984, 38.020837713182395], [-4.218862074434777, 38.02202500038331], [-4.218633047632226, 38.02209857228049], [-4.2184386560381935, 38.02208283270009], [-4.218131903662232, 38.02156267207846]], [[-4.218741323455514, 38.02123757428062], [-4.218893309009409, 38.02128874536197], [-4.218953532347259, 38.02117680513509], [-4.218885401604937, 38.02115386664308], [-4.2189054756602475, 38.02111655324245], [-4.218821618904275, 38.02108832707152], [-4.218741323455514, 38.02123757428062]]], [[[-4.179103071478217, 37.99722224416915], [-4.179387556139684, 37.99776959609367], [-4.179640095690029, 37.9984265840562], [-4.180512845497967, 38.00011213621157], [-4.181193634187932, 38.00162855818815], [-4.1809042876771825, 38.00167499438344], [-4.18001046174404, 38.001612588913154], [-4.178466426443111, 38.0019568377142], [-4.17830469792858, 38.00183607412174], [-4.177731198747964, 38.00153450006432], [-4.178607087367674, 38.001052490416136], [-4.178023962045283, 38.00044081074071], [-4.177409265981835, 37.9974253225174], [-4.176999128676172, 37.997530723630355], [-4.176790573574436, 37.99753632573914], [-4.176477983085992, 37.99736029071862], [-4.17637109710602, 37.99711424342882], [-4.176055711743232, 37.99681972161969], [-4.1759746872258505, 37.996702468941045], [-4.175818885423378, 37.9962885578579], [-4.175455466798152, 37.99615268299391], [-4.175315088284251, 37.99603413050033], [-4.175309664722616, 37.99578706803506], [-4.17522878261626, 37.9955858174141], [-4.174975626023266, 37.9953649331792], [-4.174550097878907, 37.995111793244924], [-4.173987244373014, 37.99465967610929], [-4.173784649423798, 37.99454570830402], [-4.173512461080884, 37.99445929624259], [-4.173081270423787, 37.994200349304], [-4.172735509944586, 37.99394946664923], [-4.1717842179204, 37.993683173137484], [-4.171491847379836, 37.99355189069903], [-4.173051440033864, 37.99199821172541], [-4.174096522999524, 37.992691645607266], [-4.174338938914086, 37.99281783271966], [-4.174393744987737, 37.99278393935396], [-4.175360453999663, 37.9933884705764], [-4.175435916373382, 37.993293090142366], [-4.175535835191049, 37.99335292087679], [-4.177121681030743, 37.994538042436034], [-4.1788990949023095, 37.993194705277844], [-4.180178210623122, 37.99431021958655], [-4.183645932678002, 37.99245091568792], [-4.184773509920174, 37.99324670160345], [-4.185052714961202, 37.993343656026056], [-4.185277592245044, 37.99346143535487], [-4.185603856010168, 37.99375086592189], [-4.1855203918662705, 37.99392176756418], [-4.185605594783498, 37.994007788478335], [-4.1859288178651, 37.994065723754716], [-4.186162805772255, 37.99419034454412], [-4.186165018214603, 37.994398419385085], [-4.186370369290837, 37.99451972812676], [-4.186679460165546, 37.99477508159415], [-4.186673789001605, 37.99493907051283], [-4.186714218510738, 37.995094577650406], [-4.187095418822819, 37.99530819568521], [-4.18692004356412, 37.995725614876875], [-4.186918146466553, 37.99613821872091], [-4.186823516803724, 37.99649218179636], [-4.186432022724255, 37.996919441774175], [-4.1863275024302755, 37.997126245582734], [-4.186267882255128, 37.99735603318511], [-4.185842650334585, 37.9981074391759], [-4.185493718835909, 37.99798884346399], [-4.184940708184136, 37.997672317445954], [-4.18435931430604, 37.997325973121185], [-4.184331514480628, 37.997247394315224], [-4.184089289325638, 37.99707129730118], [-4.184027619872018, 37.99718114895549], [-4.18360458891274, 37.99705761130095], [-4.183025245321572, 37.99700089479418], [-4.1828786603673285, 37.996957672217164], [-4.183808572503625, 37.99955259658355], [-4.184438642506102, 38.00119072724046], [-4.184592875196986, 38.00146837409721], [-4.184558844157837, 38.00147691822986], [-4.184163982789953, 38.001555603805144], [-4.183735989464633, 38.001578388551515], [-4.183287663911375, 38.00166130899008], [-4.182660978969435, 38.00010497097546], [-4.18142920375173, 37.99686517567103], [-4.179103071478217, 37.99722224416915]], [[-4.178139916941983, 37.99564619861517], [-4.17816533040428, 37.995655937900416], [-4.178103590671819, 37.995762805910466], [-4.178031182732057, 37.99574357053977], [-4.178003135129626, 37.99579104109909], [-4.178126982213137, 37.995828505227976], [-4.1782287855721645, 37.99562957251976], [-4.178036239576406, 37.99556506949661], [-4.17798552224932, 37.9956626852575], [-4.178110399639643, 37.99570740221122], [-4.178139916941983, 37.99564619861517]]], [[[-4.18137475511092, 38.001814823563926], [-4.181605564081852, 38.00183999238656], [-4.181716486455509, 38.00178921923358], [-4.182233041910632, 38.0018558559965], [-4.182691099341456, 38.00171922224447], [-4.18329313989446, 38.00169730359701], [-4.1840896193837604, 38.001584561545926], [-4.18322317096579, 38.00192178174537], [-4.182158227854375, 38.002424652479824], [-4.181825939103132, 38.002620047470266], [-4.181546355462258, 38.00218882307747], [-4.18137475511092, 38.001814823563926]]], [[[-4.189089054271635, 38.00096472084542], [-4.191517147167309, 38.00073881388244], [-4.1920596102136845, 38.00073800239708], [-4.193124614314922, 38.00091303275909], [-4.191340914523154, 38.00439904273838], [-4.189089054271635, 38.00096472084542]]], [[[-4.189357593021071, 38.00860423846867], [-4.189572491040467, 38.00874256805723], [-4.189698727046426, 38.00891378843063], [-4.188953037226011, 38.0089525094606], [-4.188769659765336, 38.0089035335753], [-4.188647119299901, 38.00882736029597], [-4.186358793187853, 38.00620644421852], [-4.18297865783272, 38.002419645998955], [-4.1840048388762225, 38.00192896445027], [-4.186213041999064, 38.00146195503336], [-4.1876594628291155, 38.00124061443037], [-4.187651902508237, 38.00120968804771], [-4.187990505794347, 38.00120230219839], [-4.189043624818781, 38.00097266054094], [-4.1913144157345075, 38.00445077211574], [-4.189268683883375, 38.0082545639048], [-4.18927510947458, 38.008448171169114], [-4.189357593021071, 38.00860423846867]]], [[[-4.195377573728961, 38.00686079075638], [-4.193634442921223, 38.00749574542651], [-4.192301125725725, 38.00738571278905], [-4.192117159922464, 38.007047093630185], [-4.192044328767347, 38.006635883606776], [-4.192042305224355, 38.006342103936944], [-4.193547030775574, 38.00619913831664], [-4.194198373993007, 38.004480914407175], [-4.194345363991116, 38.004505647615396], [-4.194403794835026, 38.00428803515202], [-4.195391361988822, 38.00427773371785], [-4.195475803731814, 38.00434347247878], [-4.195548151542782, 38.005601302392535], [-4.199795840710401, 38.003236120095316], [-4.201849529791672, 38.00428418592061], [-4.19957755055853, 38.005253851282085], [-4.195377573728961, 38.00686079075638]]], [[[-4.191879328951248, 38.006329155933734], [-4.191956240139684, 38.007090903097804], [-4.192163331368214, 38.00742973866622], [-4.191505707504946, 38.00827112052759], [-4.189759671893643, 38.008907043329444], [-4.189616432448047, 38.008712743029335], [-4.189404642956446, 38.00857645943712], [-4.189331793568058, 38.00843858541441], [-4.18932589115419, 38.00826326806117], [-4.190918874353723, 38.005340595808526], [-4.192337979625161, 38.00493355239114], [-4.192044129038332, 38.00558883684896], [-4.19190874289505, 38.00597170030094], [-4.191879328951248, 38.006329155933734]]], [[[-4.196211590731725, 38.01094432928289], [-4.195090819558919, 38.01069716490193], [-4.193848047507446, 38.01008442812453], [-4.193219698639111, 38.00887288752059], [-4.19318226610274, 38.00866435972789], [-4.193222149574484, 38.00837024506352], [-4.19336160614835, 38.00811216083785], [-4.196883179678805, 38.00684880938902], [-4.19878015858267, 38.01009905022333], [-4.19822465475891, 38.01084272468433], [-4.197114432529193, 38.01095100693821], [-4.196211590731725, 38.01094432928289]]], [[[-4.194553811599305, 38.01154463736477], [-4.194120628143679, 38.011229462171706], [-4.193938914720051, 38.01098869804555], [-4.1935663024382634, 38.010102068829646], [-4.1937279569790435, 38.010103221594726], [-4.193918099420947, 38.010154549845154], [-4.19507306443721, 38.01074051478642], [-4.196203093428225, 38.01098920737875], [-4.197121311030723, 38.01099572854926], [-4.198163058353761, 38.01089346134175], [-4.196672132698232, 38.01301282890842], [-4.196113876914893, 38.012769046116816], [-4.195360941393833, 38.0123143760928], [-4.194553811599305, 38.01154463736477]]], [[[-4.202553875164951, 38.01601194960405], [-4.2018769061645305, 38.015700283678086], [-4.1967089754259135, 38.01302984785887], [-4.197270095571566, 38.01223736183229], [-4.200350971357694, 38.01383302978928], [-4.20321018444868, 38.01506597706477], [-4.202553875164951, 38.01601194960405]]]]})"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39618",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se somete a información pública la solicitud de autorización administrativa previa y declaración en concreto de utilidad pública del proyecto de ejecución \"línea aéreo-subterránea alta tensión 66 kV doble circuito Jerez-Mirabal / Mirabal-Abiertas\", en el término municipal de Jerez de la Frontera.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39618",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39618",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39618.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Jerez de la Frontera",
+    "Referencia catastral parcela"
+   ],
+   "provincias": [
+    "Cádiz"
+   ],
+   "plazo_dias": 30,
+   "promotor": "EDISTRIBUCIÓN REDES DIGITALES, S.L.U",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000027",
+    "nombre": "Laguna de Medina",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 3.3
+   },
+   {
+    "sitecode": "ES6120014",
+    "nombre": "Laguna de Las Canteras y El Tejón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 1.8
+   },
+   {
+    "sitecode": "ES6120021",
+    "nombre": "Río Guadalete",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES6120011",
+    "nombre": "Laguna de Los Tollos",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES6180014",
+    "nombre": "Salado de Lebrija-Las Cabezas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES6120027",
+    "nombre": "Salado de San Pedro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.1
+   },
+   {
+    "sitecode": "ES0000049",
+    "nombre": "Los Alcornocales",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": null
+   },
+   {
+    "sitecode": "ES6120025",
+    "nombre": "Río Iro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 8776,
+   "aves_amenazadas_registros": 8086,
+   "especies": [
+    {
+     "key": 2498302,
+     "scientificName": "Oxyura leucocephala",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Malvasía",
+     "registros": 805,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 398,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 20,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 8,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 1013,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 764,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 97,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5218525,
+     "scientificName": "Nyctalus lasiopterus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "registros": 67,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 49,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 12,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 11,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 10,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7406504,
+     "scientificName": "Ichthyaetus audouinii",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gaviota de Audouin",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 3607,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 434,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 402,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498259,
+     "scientificName": "Aythya nyroca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 325,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498390,
+     "scientificName": "Marmaronetta angustirostris",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Cerceta Pardilla",
+     "registros": 189,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 118,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 106,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8049830,
+     "scientificName": "Pararge aegeria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Maculada",
+     "registros": 84,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 68,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 25,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 4564443,
+     "scientificName": "Geomalacus anguiformis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 7,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 11371927,
+     "scientificName": "Apricaphanius baeticus",
+     "class": null,
+     "order": "Cyprinodontiformes",
+     "vernacular_es": "Salinete",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2394622,
+     "scientificName": "Dicentrarchus labrax",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Baieta",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492949,
+     "scientificName": "Sylvia undata",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Curruca Rabilarga",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 26
+  },
+  "municipios_no_resueltos": [
+   "Referencia catastral parcela"
+  ],
+  "footprint": "Footprint(status='ok', version=6, n_rows=17, n_parcels=17, n_matched=17, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 0, 'temporary': 8728}, parcels_m2=1249920, catastro_date='2026-08-21', geometry={'type': 'MultiPolygon', 'coordinates': [(((-6.070925692953676, 36.70445587798289), (-6.070091676166849, 36.70470341146312), (-6.0702240298527865, 36.703877610128025), (-6.068668190740118, 36.70360944570382), (-6.068766998671913, 36.703512754288795), (-6.069087195319228, 36.70180619995889), (-6.069278004182306, 36.70183804922664), (-6.0691003860905575, 36.70180840161289), (-6.069324691207721, 36.700840567032394), (-6.068146016022293, 36.700636978522176), (-6.0683782469190195, 36.69970252996508), (-6.0709112598031725, 36.700116439950826), (-6.071382190525068, 36.69784585561734), (-6.071631620469028, 36.69630876339759), (-6.071938070903571, 36.69486995180801), (-6.073110280677504, 36.693655224123034), (-6.077127765614328, 36.68931137147277), (-6.077312091271439, 36.68917171560417), (-6.078175412779214, 36.68874236348868), (-6.079994396629185, 36.68768990097578), (-6.080284831474226, 36.68742218189806), (-6.080383874287184, 36.68724438191134), (-6.080438414097541, 36.686950592717835), (-6.080334231478615, 36.68636002464424), (-6.080405684128384, 36.68637304253884), (-6.080334649225792, 36.686088873419955), (-6.080609705147357, 36.68604381586594), (-6.081300622827845, 36.685825309987365), (-6.08175112799972, 36.6857208422802), (-6.082471923920258, 36.68575349743111), (-6.083245144310003, 36.68573705897219), (-6.083224634775301, 36.68587398662047), (-6.083113497172828, 36.68607005640933), (-6.082220261284194, 36.686099947135865), (-6.079517872076156, 36.69085254121436), (-6.078449958625983, 36.69316030420153), (-6.077036487770525, 36.69736326546212), (-6.0763242676900315, 36.70055660833899), (-6.076720676829447, 36.70050005301346), (-6.077017730362443, 36.70054910297643), (-6.077282974510929, 36.700682304110366), (-6.077556628502487, 36.700982563858865), (-6.077668524090259, 36.70124762432642), (-6.07770271995196, 36.70159509656898), (-6.077623563521415, 36.70197821363378), (-6.077411339945483, 36.702350595271234), (-6.0774214987324475, 36.702396744973214), (-6.077557654790412, 36.702417054320975), (-6.079670926707488, 36.701862124130514), (-6.07977466740151, 36.70190710615756), (-6.080458721203326, 36.701708269796704), (-6.080364143548651, 36.701871039414144), (-6.081223273905495, 36.70164432451408), (-6.081419289189176, 36.70200924319888), (-6.081892012150636, 36.70311450544295), (-6.081973460644294, 36.703118125572196), (-6.0820111130308385, 36.703054706999865), (-6.083157428955992, 36.70272752442989), (-6.083190694751419, 36.70280359082986), (-6.0841160857266825, 36.702565052630426), (-6.0859564024782955, 36.7019822675002), (-6.0864296234773825, 36.70191519805165), (-6.0864467497112935, 36.701953334827195), (-6.086562064040109, 36.70191957238838), (-6.0865522438399156, 36.701898059707354), (-6.087337557935569, 36.70178633618083), (-6.092169698361988, 36.70087473978226), (-6.096005474684583, 36.70009477263593), (-6.096051326326009, 36.70006989814871), (-6.096827436134242, 36.6988387515992), (-6.094993619656352, 36.69933310302963), (-6.091957206294233, 36.70025719749894), (-6.091866816255373, 36.700129119042444), (-6.093091065683392, 36.69977404638214), (-6.093106571274045, 36.6998083312258), (-6.09557776436855, 36.699061244585245), (-6.096660418965263, 36.69884362240661), (-6.096445685324213, 36.69872955780434), (-6.096710286356213, 36.69837812204654), (-6.096372318736509, 36.69817300224002), (-6.095954792893769, 36.69780393412994), (-6.095721388094876, 36.69755456809303), (-6.095601321420642, 36.69754927569566), (-6.094948975487272, 36.69775664410574), (-6.094925108437299, 36.69770694829958), (-6.095520902051816, 36.697496311341546), (-6.095643797376738, 36.697531392982924), (-6.0958731477799155, 36.69749726033247), (-6.096012590119458, 36.69752977624459), (-6.096384118132638, 36.69788940825082), (-6.096827872094874, 36.6982598133882), (-6.097154197376558, 36.69845883537481), (-6.0978633031873235, 36.6987813809643), (-6.097937160189061, 36.69887068500008), (-6.097956697615131, 36.69896101135963), (-6.097930054823667, 36.69905939840423), (-6.097194399064294, 36.69989906989207), (-6.097140159990899, 36.699993088571205), (-6.097082749538835, 36.70007621596534), (-6.096899276520797, 36.70015491063094), (-6.096891894829206, 36.700190326118516), (-6.096769204515872, 36.70021508289785), (-6.096621967332414, 36.700478411545674), (-6.094980246109549, 36.70096456882608), (-6.095001676969559, 36.70093634535073), (-6.094939826806391, 36.70077803395745), (-6.093663022877433, 36.70105969505879), (-6.09368227501558, 36.70111603700932), (-6.092981310773296, 36.701262725266425), (-6.092392157245575, 36.70131436263774), (-6.0923657815806225, 36.70124514010118), (-6.092327227532698, 36.701249604635635), (-6.086930782302682, 36.70230048129747), (-6.086384011081615, 36.70237935454797), (-6.085488026516334, 36.70257456026508), (-6.084584827429736, 36.70281824902721), (-6.0845479264394235, 36.70273173064403), (-6.083347841245081, 36.70311366002186), (-6.083402964810606, 36.703245052343995), (-6.08274257546219, 36.70350450710008), (-6.082688523319368, 36.703374402383226), (-6.082584447216295, 36.703415555704275), (-6.0825850826310734, 36.70353470354171), (-6.082544917071509, 36.70364681296269), (-6.082366369503765, 36.70381923962532), (-6.082570970869235, 36.70429457796505), (-6.082526698305969, 36.7043022332781), (-6.082611937978809, 36.70456349960856), (-6.082580570814374, 36.7045731836459), (-6.082610223650362, 36.7046560058285), (-6.082681136021449, 36.70466009251932), (-6.082730092330057, 36.704700222941554), (-6.0829440742343275, 36.705223556275705), (-6.08312918432398, 36.705797181924616), (-6.0835697877506005, 36.70687398489705), (-6.083801674473649, 36.70767260698833), (-6.0839417974309296, 36.708012721507494), (-6.083965538553741, 36.70870431548729), (-6.083885645829142, 36.70942220554168), (-6.083746029329934, 36.70937020596684), (-6.083672489385871, 36.70961865260888), (-6.083420023656766, 36.709487553686884), (-6.083454014717921, 36.709367272439934), (-6.083373869405792, 36.70925815584096), (-6.083424167380633, 36.70916539911028), (-6.083431459376947, 36.70897867914346), (-6.083517336145977, 36.70866150243241), (-6.083551541915231, 36.70797683078913), (-6.083522300189452, 36.707749920294205), (-6.083569689641524, 36.70773684404899), (-6.08348605940349, 36.707285200031244), (-6.0833307920099315, 36.70676574497311), (-6.0832787320913635, 36.706680390983784), (-6.083244090984778, 36.70669080142854), (-6.082997204868235, 36.706190997290165), (-6.082904920770452, 36.706216615315086), (-6.082675892574094, 36.7057102258247), (-6.082749180531703, 36.70568881725512), (-6.082302062871612, 36.70489085265281), (-6.082307335528009, 36.70483727335751), (-6.082352795341204, 36.70480135109806), (-6.082329314301131, 36.70476824357441), (-6.082155973075498, 36.70456086307899), (-6.082029207854342, 36.704459343214836), (-6.081911007105618, 36.7044805043094), (-6.081725259117837, 36.70433175415016), (-6.081455808028356, 36.70423303656471), (-6.081032425605712, 36.704230208429784), (-6.080345154196915, 36.70451332089186), (-6.079973411293905, 36.704712893336605), (-6.079910626470368, 36.704801557258705), (-6.079896037700364, 36.70469324123734), (-6.075561768483277, 36.70727985052109), (-6.075365004880333, 36.707424513398124), (-6.074561774405581, 36.708148646182885), (-6.074155970664027, 36.708737383810494), (-6.071423005172985, 36.714025104418745), (-6.070666779291667, 36.7156147598557), (-6.069294120840222, 36.71813605648356), (-6.067995129797392, 36.72025479742741), (-6.0663040383664715, 36.72286992494446), (-6.065629689094713, 36.72379506177502), (-6.064548041512269, 36.72526101153995), (-6.063175354902071, 36.72703019866681), (-6.061965719313496, 36.728728966762276), (-6.061851834562865, 36.72881491123488), (-6.061197366269991, 36.72957416466402), (-6.06071916589363, 36.730337681003014), (-6.060707823519703, 36.73044410056265), (-6.060739879233491, 36.7305633031578), (-6.060858377114237, 36.730737904375225), (-6.060846930027002, 36.73084413662298), (-6.0607117294490775, 36.73107184361197), (-6.060675899153948, 36.73106023436871), (-6.059531352091061, 36.730424986787845), (-6.061850360612856, 36.72772133191643), (-6.062905848768245, 36.72643283349634), (-6.064418508611978, 36.724492102135514), (-6.066514761159092, 36.72147906319082), (-6.067138182683644, 36.72053823720672), (-6.069562524912201, 36.7164629183573), (-6.0698014993895, 36.71589819975073), (-6.06992602788051, 36.71495514398919), (-6.070096611905127, 36.714640430200674), (-6.070553355859255, 36.714103156718956), (-6.070679108919291, 36.71380445958148), (-6.071087803971174, 36.71257318883126), (-6.071360458772652, 36.71158124584465), (-6.071102723143826, 36.70975248030676), (-6.071122333903996, 36.70928084256759), (-6.071335654193239, 36.708615730849246), (-6.071657266386392, 36.70816956041601), (-6.0727590519286245, 36.707247067812354), (-6.07308990526314, 36.7068165302159), (-6.073361541599613, 36.70629198658139), (-6.0736411195966955, 36.705278308970826), (-6.073632126833076, 36.705155621523936), (-6.073547302417445, 36.70496383818722), (-6.073337481477946, 36.70476284708111), (-6.072904379505518, 36.70451787776386), (-6.0724882346268245, 36.704412826662654), (-6.0720048670847735, 36.70442749971096), (-6.071166226472284, 36.70457895464118), (-6.07097882995894, 36.70452720571617), (-6.070925692953676, 36.70445587798289)), ((-6.080405684128384, 36.68637304253884), (-6.080506439040036, 36.686947756267216), (-6.080492988179486, 36.68709612094955), (-6.080448423405516, 36.68725948776665), (-6.080341150838118, 36.68745060313818), (-6.080036040201117, 36.687733732333704), (-6.079536474116772, 36.68799856558135), (-6.078212919766875, 36.688786089372925), (-6.07735105104067, 36.68921548194905), (-6.077179028067077, 36.68934642410469), (-6.073164286016668, 36.69368584022263), (-6.071997837283876, 36.69489620449036), (-6.071698443719127, 36.69631717146786), (-6.071449015230377, 36.697854259382375), (-6.071140001780281, 36.699324550393115), (-6.072939081264421, 36.69978340675662), (-6.075068168796298, 36.701036627282136), (-6.075238968154146, 36.700664596667536), (-6.0770715547541485, 36.69509319896027), (-6.077959007223793, 36.69275397880154), (-6.078894345416311, 36.690661490051376), (-6.080286579225769, 36.68802600626429), (-6.08122038210223, 36.68648767618952), (-6.081206919159306, 36.68643552958416), (-6.081082250268747, 36.68638290302823), (-6.080405684128384, 36.68637304253884)), ((-6.09695500840669, 36.70007535600029), (-6.096833530561259, 36.700099867587475), (-6.097104063010416, 36.70004528575634), (-6.09695500840669, 36.70007535600029)), ((-6.0748609332720545, 36.70233009774438), (-6.074903420367421, 36.702331147037974), (-6.0749047180438644, 36.70229693074093), (-6.074862230796555, 36.702295885950164), (-6.0748609332720545, 36.70233009774438)), ((-6.096574683668683, 36.70006623154951), (-6.0965764368350435, 36.70006722505868), (-6.096621631240413, 36.70009280801373), (-6.096574683668683, 36.70006623154951)), ((-6.0965498720082465, 36.700044763989844), (-6.09696370974514, 36.69999342803703), (-6.097699897092658, 36.6991266327234), (-6.09773886681158, 36.69902661350419), (-6.0977203461433716, 36.69889945465339), (-6.097673854054571, 36.698818545546615), (-6.0975789721104645, 36.69874583681488), (-6.097446846457249, 36.69869144092796), (-6.0972584285304405, 36.698752049164234), (-6.096520029866387, 36.6999386051697), (-6.0965498720082465, 36.700044763989844)), ((-6.08000246040175, 36.70318451533507), (-6.079933130438459, 36.70364664038524), (-6.079933736270219, 36.70406470372836), (-6.080007051197589, 36.703925653578146), (-6.080031552064215, 36.703719260623025), (-6.080143632604106, 36.70349347996739), (-6.080246504784057, 36.703357047586756), (-6.0804100711249, 36.70322850750301), (-6.080159243064405, 36.70322910044017), (-6.08000246040175, 36.70318451533507)), ((-6.079830507932344, 36.70239447685115), (-6.079704647773217, 36.70240814394217), (-6.079711268442231, 36.70259358765949), (-6.079802038772503, 36.70258464177209), (-6.079798766972583, 36.7025203093745), (-6.0798454935695, 36.70251875752531), (-6.079830507932344, 36.70239447685115)), ((-6.079846358868894, 36.70233052378117), (-6.079812984532138, 36.70231934123451), (-6.079820792846259, 36.70224626933059), (-6.0797103803074775, 36.70224211240336), (-6.079704585124392, 36.70232703880069), (-6.079846358868894, 36.70233052378117)), ((-6.079575414210467, 36.70235721016346), (-6.079677712727638, 36.702359901900316), (-6.079681406608724, 36.702283034278125), (-6.079578318882508, 36.70228049889492), (-6.079575414210467, 36.70235721016346))), (((-6.06652065518989, 36.69725659838651), (-6.066603896120182, 36.697368861550125), (-6.066926396468794, 36.69750748027122), (-6.066981265028252, 36.69758308778155), (-6.06884990870232, 36.69786091480439), (-6.068534544003091, 36.69907106729188), (-6.067904117975246, 36.70161029976453), (-6.067890798175682, 36.70166629322161), (-6.067846526192864, 36.70180037420707), (-6.067736339007735, 36.70197563487783), (-6.067487059905365, 36.70204157705103), (-6.066806308857573, 36.7019324068882), (-6.066711871210629, 36.70073829605117), (-6.062252445001394, 36.699945515121826), (-6.061907467819994, 36.69984461829261), (-6.061683254455685, 36.69965244805069), (-6.061122903775211, 36.69901616050764), (-6.061159828891484, 36.69899571557477), (-6.061841895120021, 36.69973576214188), (-6.064693010111612, 36.69852566830853), (-6.065008237140732, 36.6991372290694), (-6.065084871925085, 36.699181928900806), (-6.065257909603736, 36.699192961150004), (-6.065708879088748, 36.698518323096906), (-6.065399552098905, 36.698372414025876), (-6.066147391372528, 36.697246401911094), (-6.065827964612364, 36.69711236267235), (-6.066434436513946, 36.696172102491246), (-6.067053213520375, 36.69642066755277), (-6.06652065518989, 36.69725659838651)),)]})"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39185",
+   "fecha": "2026-11-27",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+   "titulo": "Anuncio del Servicio de Ordenación Industrial, Energética y Minera de la Dirección General de Industria, Energía y Minas de modificación del contenido del anexo I del anuncio por el que se somete a información pública la petición de autorización administrativa previa y reconocimiento en concreto de la utilidad pública de las instalaciones correspondientes al proyecto denominado \"Proyecto para nueva LAMT por reforma (por cambio de conductor LA-30) de la LAMT 4143-06-\" Alburquerque\" de la STR \"San Vicente de Alcántara\", de 20 kV, entre los apoyos 5105 y 2136 de la misma\". Términos municipales: Alburquerque y San Vicente de Alcántara. Expte.: 06/AT-10177/18614.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39185",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39185",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-B-2026-39185.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alburquerque",
+    "San Vicente de Alcántara"
+   ],
+   "provincias": [
+    "Badajoz"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "06/AT-10177/18614",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": true
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000070",
+    "nombre": "Sierra de San Pedro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 319.9
+   },
+   {
+    "sitecode": "ES0000407",
+    "nombre": "Nacimiento del Río Gevora",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 82.3
+   },
+   {
+    "sitecode": "ES4310022",
+    "nombre": "Río Gevora Alto",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 17.3
+   },
+   {
+    "sitecode": "PTZPE0043",
+    "nombre": "Campo Maior",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.3
+   },
+   {
+    "sitecode": "ES0000430",
+    "nombre": "Colonias de Cernícalo Primilla de Alburquerque",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES0000424",
+    "nombre": "Colonias de Cernícalo Primilla de San Vicente de Alcántara",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "PTCON0007",
+    "nombre": "São Mamede",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 1004,
+   "aves_amenazadas_registros": 876,
+   "especies": [
+    {
+     "key": 2480384,
+     "scientificName": "Gyps rueppellii",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre moteado",
+     "registros": 8,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 49,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 16,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 2,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 4559585,
+     "scientificName": "Unio delphinus",
+     "class": "Bivalvia",
+     "order": "Unionida",
+     "vernacular_es": "Náyade delfín",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 110,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 95,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 26,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 13,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 11,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2365755,
+     "scientificName": "Squalius pyrenaicus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2432667,
+     "scientificName": "Rhinolophus mehelyi",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago Mediano de Herradura",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 261,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 134,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 84,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 56,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 35,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 31,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 10,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2360380,
+     "scientificName": "Anaecypris hispanica",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Jarabugo",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051947,
+     "scientificName": "Gomphus pulchellus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil de charcas",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432621,
+     "scientificName": "Rhinolophus euryale",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago Mediterráneo de Herradura",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8049830,
+     "scientificName": "Pararge aegeria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Maculada",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492949,
+     "scientificName": "Sylvia undata",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Curruca Rabilarga",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8909809,
+     "scientificName": "Emys orbicularis",
+     "class": "Testudines",
+     "order": null,
+     "vernacular_es": "Galápago Europeo",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432427,
+     "scientificName": "Myotis bechsteinii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Bechstein",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 34,
+   "n_aves": 15
+  },
+  "municipios_no_resueltos": [],
+  "footprint": "Footprint(status='ok', version=6, n_rows=4, n_parcels=3, n_matched=3, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 0, 'temporary': 8974}, parcels_m2=1590409, catastro_date='2026-08-21', geometry={'type': 'Polygon', 'coordinates': [[[-7.015717026949753, 39.31387972864243], [-7.0173537418370024, 39.31433794240825], [-7.017788701499886, 39.31443175615136], [-7.019531891016721, 39.314672995202145], [-7.021265878535692, 39.315253360718295], [-7.021965127476487, 39.3155307718692], [-7.02157730764735, 39.31645938246635], [-7.020558763844857, 39.31730023072836], [-7.020640704454617, 39.31747533335864], [-7.020757813459624, 39.31791276409684], [-7.020722393827628, 39.31967094964801], [-7.020779396295333, 39.32018763510547], [-7.0210218452254605, 39.32150375514867], [-7.021026127634132, 39.322088198342506], [-7.021162285021653, 39.32338512117349], [-7.021518067087127, 39.32435593436708], [-7.022002361192614, 39.325443265198025], [-7.022141091261091, 39.32679676114176], [-7.020082270046538, 39.327325706596405], [-7.018153885562472, 39.327313321264405], [-7.016814495256122, 39.32724255985132], [-7.015031877499388, 39.32677319864241], [-7.013120310321371, 39.326999235214586], [-7.011792460790921, 39.327025197833414], [-7.009255474024333, 39.32757879033937], [-7.0069637567086005, 39.32814634908327], [-7.0066308981398, 39.328192444377784], [-7.007568136591096, 39.325528474057855], [-7.0079449472900315, 39.324252312745394], [-7.008201170626059, 39.32350096376681], [-7.008464141279896, 39.32240547062652], [-7.008509368593843, 39.32090135548688], [-7.008753120332812, 39.319325315555126], [-7.008977218211991, 39.318384844159674], [-7.009721433076141, 39.316502475781405], [-7.009838688375535, 39.315913538475286], [-7.009932749397921, 39.31517319582337], [-7.010101973635168, 39.31346667636379], [-7.014867939606346, 39.31381686022479], [-7.015081380131125, 39.31378302033278], [-7.015717026949753, 39.31387972864243]]]})"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39163",
+   "fecha": "2026-11-27",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública la solicitud de autorización administrativa previa y la solicitud de autorización administrativa de construcción para la ampliación de la subestación Morella 400 kV mediante la instalación de una nueva reactancia (REA-1) de 150 MVAr y el equipamiento de su correspondiente posición de 400 kV, 50 kA, ubicada en la calle 4, posición 24 (actualmente ocupada por la línea La Plana-Morella 1), en el término municipal de Morella (Castellón).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39163",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39163",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-B-2026-39163.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Morella"
+   ],
+   "provincias": [
+    "Castellón"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 577,
+   "aves_amenazadas_registros": 228,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 48,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 43,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 4312658,
+     "scientificName": "Austropotamobius pallipes",
+     "class": "Malacostraca",
+     "order": "Decapoda",
+     "vernacular_es": "Cangrejo de Río Europeo",
+     "registros": 26,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 5113552,
+     "scientificName": "Omia cymbalariae",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 35,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 17,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5134686,
+     "scientificName": "Erebia epistygne",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "erebia primaveral",
+     "registros": 14,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5106894,
+     "scientificName": "Zygaena hilaris",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 7,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1710971,
+     "scientificName": "Stenobothrus grammicus",
+     "class": "Insecta",
+     "order": "Orthoptera",
+     "vernacular_es": "",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1422012,
+     "scientificName": "Coenagrion mercuriale",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Agrion de Mercurio",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1683952,
+     "scientificName": "Saga pedo",
+     "class": "Insecta",
+     "order": "Orthoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 8894817,
+     "scientificName": "Caretta caretta",
+     "class": "Testudines",
+     "order": null,
+     "vernacular_es": "Caguama",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 115,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 104,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 38,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5772749,
+     "scientificName": "Polyommatus fabressei",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Rayada Ibérica",
+     "registros": 28,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 19,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8111395,
+     "scientificName": "Zygaena sarpedon",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2361439,
+     "scientificName": "Achondrostoma arcasii",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Bermejuela",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051947,
+     "scientificName": "Gomphus pulchellus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil de charcas",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8093359,
+     "scientificName": "Albarracinia zapaterii",
+     "class": "Insecta",
+     "order": "Orthoptera",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9436205,
+     "scientificName": "Iberus alonensis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "Caracol serrano",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 4565400,
+     "scientificName": "Xerocrassa geyeri",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1694870,
+     "scientificName": "Pycnogaster sanchezgomezi",
+     "class": "Insecta",
+     "order": "Orthoptera",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5739437,
+     "scientificName": "Plecotus austriacus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago orejudo gris",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1405747,
+     "scientificName": "Pseudoyersinia paui",
+     "class": "Insecta",
+     "order": "Mantodea",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2394622,
+     "scientificName": "Dicentrarchus labrax",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Baieta",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480649,
+     "scientificName": "Gypaetus barbatus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 4532614,
+     "scientificName": "Artimelia latreillii",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8181305,
+     "scientificName": "Myotis escalerai",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago ratonero de Escalera",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 36,
+   "n_aves": 7
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-39617",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de la Dirección General de Energía de la Generalitat de Cataluña por el cual se somete a información pública la solicitud de autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta de almacenamiento denominada FRV RUBÍ de 49 MW, y su infraestructura de evacuación, líneas subterráneas de interconexión a 30 kV, centro de reparto y medida, línea subterránea 30 kV, subestación SET PROMOTORES RUBÍ 400 kV, 30/400kV y línea enterrada de alta tensión 400 kV hasta la subestación SE RUBÍ 400 kV en el término municipal de Rubí, en la comarca del Vallès Occidental (exp. FUE-2024-04125425, referencia 03168).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39617",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39617",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39617.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Rubí",
+    "Finca"
+   ],
+   "provincias": [
+    "Madrid"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 49.0,
+   "expediente": "FUE-2024-04125425",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 57,
+   "aves_amenazadas_registros": 25,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 27,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2441454,
+     "scientificName": "Testudo hermanni",
+     "class": "Testudines",
+     "order": null,
+     "vernacular_es": "Tortuga Mediterranea",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 9796816,
+     "scientificName": "Miniopterus schreibersii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Cueva",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 11,
+   "n_aves": 7
+  },
+  "municipios_no_resueltos": [
+   "Finca"
+  ],
+  "footprint": "Footprint(status='ok', version=6, n_rows=13, n_parcels=8, n_matched=8, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 0, 'temporary': 786}, parcels_m2=170912, catastro_date='2026-08-21', geometry={'type': 'Polygon', 'coordinates': (((2.0110382908264106, 41.471443961744015), (2.0094574923430786, 41.472263820642624), (2.0091060575082658, 41.472181083191586), (2.008666214350297, 41.47241132152032), (2.0088567903490797, 41.47260074871021), (2.008758484901944, 41.47267853553055), (2.0085956866389947, 41.47290925577085), (2.008108647234746, 41.47318212211683), (2.008025016673141, 41.47327877459503), (2.008024281153708, 41.47332740782103), (2.0081270937194007, 41.47346511578602), (2.007938673624312, 41.473577253317494), (2.0079112620778226, 41.47372554770724), (2.0078743814195867, 41.473772247834646), (2.0079904020186294, 41.474080938827456), (2.0079289588164255, 41.47412049147809), (2.007899485277507, 41.47419193557268), (2.0072752644038196, 41.47461683405458), (2.0072284826895608, 41.47447213291533), (2.007170512041643, 41.47389129051286), (2.007120504370911, 41.47377007059014), (2.006012570924818, 41.47325249245421), (2.005746430261537, 41.47381117296749), (2.0056842716123935, 41.47388962988165), (2.00549257850458, 41.47401182329369), (2.0057126652533097, 41.47504173207353), (2.005915861359845, 41.47499773124477), (2.005995829596657, 41.475580475647114), (2.0057618585540853, 41.47579643060708), (2.0053945555432278, 41.476006462798), (2.005408610345077, 41.47604288384555), (2.005655553718638, 41.475910805367064), (2.0070704965797073, 41.47585546966079), (2.007041953676694, 41.47661949459596), (2.0070767647888843, 41.47663006346744), (2.007104894098385, 41.47585387506696), (2.007825963414468, 41.47583352137803), (2.0077274003496512, 41.47625718625329), (2.007702370565212, 41.476508724988754), (2.007727867268174, 41.47683942361644), (2.007747344255516, 41.47699983190608), (2.007939409707956, 41.4776471335055), (2.0080242847228087, 41.47820794074991), (2.0081308021185484, 41.47861373840761), (2.008186062563553, 41.479098178210805), (2.0081557917032127, 41.479740593844184), (2.008252876962419, 41.480121449756595), (2.008908670744089, 41.48138614083921), (2.0092258205002937, 41.48206451202424), (2.0093693400832566, 41.48254259548761), (2.0095579366600447, 41.4835774486491), (2.009706113984128, 41.483939197223656), (2.009949493623884, 41.484318428669475), (2.0098554189853814, 41.484339096757836), (2.0100389932766975, 41.48463175276313), (2.010260424128562, 41.48469082789099), (2.0097477519889213, 41.48392649512686), (2.009656656493172, 41.483646934455514), (2.010981985189517, 41.483422067943486), (2.011023107594764, 41.48337234089091), (2.0109591107156515, 41.48334305724929), (2.0096687688577264, 41.48356732403444), (2.0096001369896515, 41.483339028189604), (2.0095575324725683, 41.48334443049216), (2.00941339490173, 41.48253630951613), (2.0092694275079697, 41.482056150566656), (2.0089510038681877, 41.481374886182245), (2.0082963740745745, 41.480112362625746), (2.00819984616852, 41.47973421375043), (2.008230880672587, 41.47909667314438), (2.008175304567525, 41.47860934829746), (2.00806856112183, 41.478202647998486), (2.0079467531886412, 41.47747975074519), (2.0077916253453623, 41.47699417900583), (2.0077470053273054, 41.47651127181933), (2.007820255459255, 41.47601145685405), (2.0079616445775414, 41.475527807690575), (2.007959944777355, 41.47545078040661), (2.0081058182327673, 41.475505902289804), (2.008812428473345, 41.4754359674974), (2.009344267925448, 41.47542307529267), (2.0108121424693874, 41.47555621784932), (2.011687088237349, 41.475126789455345), (2.0115908751649125, 41.47503489861781), (2.011744011885541, 41.474958927136825), (2.011679207477418, 41.47483352876136), (2.011677276534651, 41.47470047395407), (2.0117473317879657, 41.474503455147556), (2.011851506383944, 41.47437077152094), (2.0118224677106236, 41.4743823216379), (2.0118522231188485, 41.474221075896125), (2.0121366190721477, 41.473908082231105), (2.0123849113805727, 41.473330678451156), (2.01214994222975, 41.47311698839767), (2.0121278390059616, 41.47299519961231), (2.01229242465573, 41.472613981711866), (2.0123849323996907, 41.47251587558367), (2.011904773885698, 41.472210726701505), (2.0115885126370814, 41.47189760773554), (2.011480876435796, 41.471703038611786), (2.0110382908264106, 41.471443961744015)),)})"
+ }
+]

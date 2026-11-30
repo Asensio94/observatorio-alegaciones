@@ -29202,8 +29202,8 @@
      "class": "Insecta"
     }
    ],
-   "informe": "informes/informe_20261125_20261128.html",
-   "actualizado": "2026-11-28"
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30"
   },
   "BOE-B-2026-39183": {
    "identificador": "BOE-B-2026-39183",
@@ -29313,8 +29313,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261125_20261128.html",
-   "actualizado": "2026-11-28",
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29366,8 +29366,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261125_20261128.html",
-   "actualizado": "2026-11-28",
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29527,8 +29527,8 @@
      "class": null
     }
    ],
-   "informe": "informes/informe_20261125_20261128.html",
-   "actualizado": "2026-11-28",
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -29654,11 +29654,435 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261125_20261128.html",
-   "actualizado": "2026-11-28"
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30"
+  },
+  "BOE-B-2026-39593": {
+   "identificador": "BOE-B-2026-39593",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Autorización Administrativa Previa y de Autorización Administrativa de Construcción del proyecto PFot-ALM-159 AC módulos por baterías SAN MIGUEL A HIBRIDACIÓN, SAN MIGUEL B HIBRIDACIÓN, VALDOMPERE I HIBRIDACIÓN, VALDOMPERE II HIBRIDACIÓN y VALDOMPERE III HIBRIDACIÓN, de 44 MW de potencia instalada cada uno, y sus infraestructuras de evacuación, en el término municipal de Fuentes de Ebro, en la provincia de Zaragoza, para su hibridación con las plantas fotovoltaicas San Miguel A, San Miguel B, Valdompere I, Valdompere II y Valdompere III, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39593",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39593",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39593.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fuentes de Ebro"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 15,
+   "promotor": "",
+   "potencia_mw": 44.0,
+   "expediente": "PFot-ALM-159",
+   "fecha_limite": "2026-12-22",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES2430091",
+     "nombre": "Planas y estepas de la margen derecha del Ebro",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000136",
+     "nombre": "Estepas de Belchite - El Planerón - La Lomaza",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES2430032",
+     "nombre": "El Planerón",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES2430081",
+     "nombre": "Sotos y mejanas del Ebro",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 14,
+   "n_aves": 11,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Chersophilus duponti",
+     "vernacular_es": "Alondra de Dupont",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Falco vespertinus",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Circus macrourus",
+     "vernacular_es": "Aguilucho Papialbo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Limosa lapponica",
+     "vernacular_es": "Aguja Colipinta",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Erinaceus europaeus",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30"
+  },
+  "BOE-B-2026-39617": {
+   "identificador": "BOE-B-2026-39617",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de la Dirección General de Energía de la Generalitat de Cataluña por el cual se somete a información pública la solicitud de autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta de almacenamiento denominada FRV RUBÍ de 49 MW, y su infraestructura de evacuación, líneas subterráneas de interconexión a 30 kV, centro de reparto y medida, línea subterránea 30 kV, subestación SET PROMOTORES RUBÍ 400 kV, 30/400kV y línea enterrada de alta tensión 400 kV hasta la subestación SE RUBÍ 400 kV en el término municipal de Rubí, en la comarca del Vallès Occidental (exp. FUE-2024-04125425, referencia 03168).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39617",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39617",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39617.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Rubí",
+    "Finca"
+   ],
+   "provincias": [
+    "Madrid"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 49.0,
+   "expediente": "FUE-2024-04125425",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Finca"
+   ],
+   "natura": [],
+   "n_especies": 11,
+   "n_aves": 7,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Testudo hermanni",
+     "vernacular_es": "Tortuga Mediterranea",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Miniopterus schreibersii",
+     "vernacular_es": "Murciélago de Cueva",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pyrgus malvoides",
+     "vernacular_es": "Ajedrezada Menor",
+     "categoria_uicn": "NT",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Caprimulgus ruficollis",
+     "vernacular_es": "Chotacabras Pardo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Circus macrourus",
+     "vernacular_es": "Aguilucho Papialbo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aegypius monachus",
+     "vernacular_es": "Buitre Negro",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30",
+   "footprint": {
+    "version": 6,
+    "status": "ok",
+    "public_domain": 0,
+    "n_parcels": 8,
+    "n_matched": 8,
+    "foral": 0,
+    "declared_m2": {
+     "expropriation": 0,
+     "easement": 0,
+     "temporary": 786
+    },
+    "parcels_m2": 170912,
+    "catastro_date": "2026-08-21",
+    "geojson": "datos/footprints/BOE-B-2026-39617.geojson",
+    "natura": []
+   }
+  },
+  "BOE-B-2026-39618": {
+   "identificador": "BOE-B-2026-39618",
+   "fecha": "2026-11-30",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se somete a información pública la solicitud de autorización administrativa previa y declaración en concreto de utilidad pública del proyecto de ejecución \"línea aéreo-subterránea alta tensión 66 kV doble circuito Jerez-Mirabal / Mirabal-Abiertas\", en el término municipal de Jerez de la Frontera.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39618",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39618",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-B-2026-39618.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Jerez de la Frontera",
+    "Referencia catastral parcela"
+   ],
+   "provincias": [
+    "Cádiz"
+   ],
+   "plazo_dias": 30,
+   "promotor": "EDISTRIBUCIÓN REDES DIGITALES, S.L.U",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Referencia catastral parcela"
+   ],
+   "natura": [
+    {
+     "sitecode": "ES0000027",
+     "nombre": "Laguna de Medina",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6120014",
+     "nombre": "Laguna de Las Canteras y El Tejón",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6120021",
+     "nombre": "Río Guadalete",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6120011",
+     "nombre": "Laguna de Los Tollos",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6180014",
+     "nombre": "Salado de Lebrija-Las Cabezas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6120027",
+     "nombre": "Salado de San Pedro",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000049",
+     "nombre": "Los Alcornocales",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6120025",
+     "nombre": "Río Iro",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 26,
+   "especies_top": [
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Geronticus eremita",
+     "vernacular_es": "Ibis eremita",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Nyctalus lasiopterus",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261127_20261130.html",
+   "actualizado": "2026-11-30",
+   "footprint": {
+    "version": 6,
+    "status": "ok",
+    "public_domain": 0,
+    "n_parcels": 17,
+    "n_matched": 17,
+    "foral": 0,
+    "declared_m2": {
+     "expropriation": 0,
+     "easement": 0,
+     "temporary": 8728
+    },
+    "parcels_m2": 1249920,
+    "catastro_date": "2026-08-21",
+    "geojson": "datos/footprints/BOE-B-2026-39618.geojson",
+    "natura": []
+   }
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261127_20261130.html",
+   "desde": "2026-11-27",
+   "hasta": "2026-11-30",
+   "generado": "2026-11-30",
+   "n": 8
+  },
   {
    "fichero": "informes/informe_20261125_20261128.html",
    "desde": "2026-11-25",
