@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-11-30T22:01Z",
+ "generated": "2026-12-02T04:50Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -16755,6 +16755,275 @@
     "promoter": "EDISTRIBUCIÓN REDES DIGITALES, S.L.U",
     "file": null,
     "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39756",
+   "kind": "notice",
+   "date": "2026-12-01",
+   "title": "Anuncio de la Dependencia de Industria y Energía de la Subdelegación del Gobierno en Cuenca, por el que se somete al trámite de Información Pública la Solicitud de Autorización Administrativa Previa, Autorización Administrativa de Construcción y declaración, en concreto, de Utilidad Pública del proyecto de construcción de la nueva línea subterránea de transporte de energía eléctrica a 400 kV, simple circuito, y cuyo titular es Red Eléctrica de España, Sociedad Anónima Unipersonal (REE), que conectará los nuevos terminales exteriores de la subestación eléctrica existente Minglanilla 400 kV, titularidad de REE, con la nueva subestación de Minglanilla i-DE, titularidad de i-DE Redes Eléctricas Inteligentes, Sociedad Anónima Unipersonal; ambas situadas en el término municipal de Minglanilla (Cuenca).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39756",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Minglanilla"
+   ],
+   "provinces": [
+    "Cuenca"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-18",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": "LS-Minglanilla400-Minglanilla_IDE",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39757",
+   "kind": "notice",
+   "date": "2026-12-01",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a información pública la Solicitud de Autorización Administrativa Previa, y la Solicitud de Autorización Administrativa de Construcción, del proyecto de los módulos de almacenamiento con baterías Encinar I, Los Naipes y Los Naipes II, de 21,245 MW de potencia instalada cada uno y su infraestructura de evacuación, en la provincia de Badajoz. Expediente Pfot-ALM-100 AC.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39757",
+   "sites": [
+    {
+     "code": "ES0000398"
+    },
+    {
+     "code": "ES4310003"
+    },
+    {
+     "code": "ES4310027"
+    },
+    {
+     "code": "ES0000393"
+    },
+    {
+     "code": "ES4310059"
+    },
+    {
+     "code": "ES4310032"
+    },
+    {
+     "code": "ES0000070"
+    },
+    {
+     "code": "ES4310062"
+    },
+    {
+     "code": "PTCON0032"
+    },
+    {
+     "code": "PTCON0030"
+    },
+    {
+     "code": "PTCON0007"
+    },
+    {
+     "code": "PTZPE0043"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Badajoz"
+   ],
+   "provinces": [
+    "Badajoz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-18",
+   "status": null,
+   "value": {
+    "amount": 67.645,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "hidrogeno_baterias",
+    "promoter": "Naturgy Renovables, S.L.U",
+    "file": "Pfot-ALM-100",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39780",
+   "kind": "resolution",
+   "date": "2026-12-01",
+   "title": "Anuncio de Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Cádiz por la que se declara, en concreto, de utilidad pública la instalación eléctrica de alta tensión \"reforma de la Línea Subterránea de Media Tensión denominada Palos entre los centros de transformación CD-115951 CDAT-Pre_Mercancías y CD-80679 Secc. Castellar\". Expediente: AT- 15003/22.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39780",
+   "sites": [
+    {
+     "code": "ES0000027"
+    },
+    {
+     "code": "ES6120014"
+    },
+    {
+     "code": "ES6120021"
+    },
+    {
+     "code": "ES6120011"
+    },
+    {
+     "code": "ES6180014"
+    },
+    {
+     "code": "ES6120027"
+    },
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES6120025"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Paraje"
+   ],
+   "provinces": [
+    "Cádiz"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": "EDISTRIBUCIÓN REDES DIGITALES SLU",
+    "file": "AT-15003/22",
+    "paired_with": "BOE-B-2026-39618"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39781",
+   "kind": "resolution",
+   "date": "2026-12-01",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda, Fondos Europeos y de Universidad, Industria, Energía e Innovación en Sevilla de Autorización Administrativa Previa y Autorización Administrativa de Construcción y Declaración, en concreto, de Utilidad Publica del Proyecto Línea Aérea de MT A 15(20) KV D/C desde S.E. \"Salteras\" a entronque Urbanización \"Casagrande\", TM Salteras (Sevilla) P-8168m R.A.T: 113154 EXP.: 287815.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39781",
+   "sites": [
+    {
+     "code": "ES0000027"
+    },
+    {
+     "code": "ES6120014"
+    },
+    {
+     "code": "ES6120021"
+    },
+    {
+     "code": "ES6120011"
+    },
+    {
+     "code": "ES6180014"
+    },
+    {
+     "code": "ES6120027"
+    },
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES6120025"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Salteras",
+    "Salteras y alrededores"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sentido no determinado",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "EDISTRIBUCION REDES DIGITALES S.L.U",
+    "file": "287815",
+    "paired_with": "BOE-B-2026-39618"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39783",
+   "kind": "notice",
+   "date": "2026-12-01",
+   "title": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Sevilla por el que se somete a información pública, la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de Módulo de Almacenamiento de Energía por baterías \"BESS Rey I Solar\" de 26,34 MW de potencia instalada, para su hibridación con la planta solar fotovoltaica existente \"Rey I Solar\", en el término municipal de Carmona. PFOT-137-ALM.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39783",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Carmona"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2026-12-23",
+   "status": null,
+   "value": {
+    "amount": 96.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": null,
+    "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39784",
+   "kind": "resolution",
+   "date": "2026-12-01",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda, Fondos Europeos y de Universidad, Industria, Energía e Innovación en Sevilla, de Autorización Administrativa Previa y Autorización Administrativa de Construcción y Declaración, en concreto, de Utilidad Publica del proyecto Nueva LAMT 15(20)KV para cierre de LMT \"Agua\" de S.E.\"Moron\" y LMT \"Puebla_Ca\" de S.E.\"Moron\" entre los apoyos A274863 y A266813, sito en paraje \"Viña De La Fuente\", \"Benamarqui\" Y \"Los Tres Pozos\" En T.M. de Morón De La Frontera (Sevilla)–SFE0068.P-8168m R.A.T: 112652 Exp.: 289708.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39784",
+   "sites": [
+    {
+     "code": "ES0000027"
+    },
+    {
+     "code": "ES6120014"
+    },
+    {
+     "code": "ES6120021"
+    },
+    {
+     "code": "ES6120011"
+    },
+    {
+     "code": "ES6180014"
+    },
+    {
+     "code": "ES6120027"
+    },
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES6120025"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Morón De La Frontera"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sentido no determinado",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": "EDISTRIBUCIÓN REDES DIGITALES S.L.U",
+    "file": "289708",
+    "paired_with": "BOE-B-2026-39618"
    }
   }
  ]
