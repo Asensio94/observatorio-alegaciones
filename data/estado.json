@@ -29782,8 +29782,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02"
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
   },
   "BOE-B-2026-39617": {
    "identificador": "BOE-B-2026-39617",
@@ -29886,8 +29886,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02",
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -30054,8 +30054,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02",
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -30211,8 +30211,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02",
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -30396,8 +30396,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02"
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
   },
   "BOE-B-2026-39783": {
    "identificador": "BOE-B-2026-39783",
@@ -30503,8 +30503,709 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261129_20261202.html",
-   "actualizado": "2026-12-02",
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03",
+   "footprint": {
+    "version": 6,
+    "status": "no_table",
+    "public_domain": 0,
+    "n_parcels": 0,
+    "n_matched": 0,
+    "foral": 0,
+    "declared_m2": {},
+    "parcels_m2": 0.0,
+    "catastro_date": null,
+    "geojson": null,
+    "natura": []
+   }
+  },
+  "BOE-B-2026-39852": {
+   "identificador": "BOE-B-2026-39852",
+   "fecha": "2026-12-02",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Club Náutico de Sevilla. Expediente Concesión E407.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39852",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39852",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39852.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-04",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39853": {
+   "identificador": "BOE-B-2026-39853",
+   "fecha": "2026-12-02",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Círculo Mercantil e Industrial de Sevilla. Expediente Concesión E408.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39853",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39853",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39853.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Sevilla"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-04",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 33,
+   "n_aves": 17,
+   "especies_top": [
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Triops baeticus",
+     "vernacular_es": "Tortuguita",
+     "categoria_uicn": "EN",
+     "class": "Branchiopoda"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pseudemys alabamensis",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Unio delphinus",
+     "vernacular_es": "Náyade delfín",
+     "categoria_uicn": "EN",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Nyctalus lasiopterus",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    }
+   ],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39951": {
+   "identificador": "BOE-B-2026-39951",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Resolución de la Autoridad Portuaria de Gijón por la que se somete a información pública la solicitud de sucesión procedimental en el expediente de otorgamiento de concesión demanial portuaria instado por la entidad UMICORE NV/SA y se publica el acuerdo de delegación de competencias en la Presidencia.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39951",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39951",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39951.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "UMICORE NV/SA",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-05",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000320",
+     "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES1200047",
+     "nombre": "Yacimientos de Icnitas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1200038",
+     "nombre": "Carbayera de El Tragamón",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Andrena bicolor",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cheilosia morio",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lasioglossum breviventre",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Podiceps auritus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus marmoratus",
+     "vernacular_es": "Tritón Jaspeado",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39954": {
+   "identificador": "BOE-B-2026-39954",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Asturias sobre resolución del Secretario de Estado de Transportes y Movilidad Sostenible, por la que se aprueba el expediente de Información Pública y Definitivamente el Proyecto de Trazado \"Enlace de Robledo. Conexión de las autovías A-66 (Ruta de la Plata) y AS-II (Autovía de la Industria). Provincia de Asturias\" de clave: 15-O-6220.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39954",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39954",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39954.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Asturias"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39955": {
+   "identificador": "BOE-B-2026-39955",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Cádiz por el que se somete a información pública la Modificación Sustancial de la concesión administrativa titularidad de la mercantil Pongar Capital, S.L., con destino a la \"ocupación de una parcela de terrenos de 8.254 m² en el muelle Oeste de Cabezuela - Puerto Real, zona de servicio del Puerto de la Bahía de Cádiz, situada a 55 m del cantil de muelle Oeste (bolardos n.º 5 a 10), (parcela catastral 6758116QA4465N), con destino a la \"Construcción de una planta de almacenamiento de materiales pulverulentos para la carga/descarga de buques mediante cargador neumático y tubería enterrada en el muelle Oeste de Cabezuela Puerto - Real\", como consecuencia de la petición de ampliación del volumen construido de su concesión.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39955",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39955",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39955.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Cádiz"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-05",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39968": {
+   "identificador": "BOE-B-2026-39968",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir por el que se somete a información pública la solicitud de aprovechamiento de pastos en el Dominio Público Hidráulico del Embalse de Siles, en ambas márgenes (parte de la parcela 23082A005006300000ZS), término municipal de Siles (Jaén). Referencia: 23094-1859-2026-04.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39968",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39968",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39968.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Siles"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-05",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 27,
+   "n_aves": 5,
+   "especies_top": [
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Thorectes baraudi",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Coracinotus notarioi",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Deronectes depressicollis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Omocestus femoralis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Coenagrion mercuriale",
+     "vernacular_es": "Agrion de Mercurio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39974": {
+   "identificador": "BOE-B-2026-39974",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas de Canarias en el trámite de información pública sobre el expediente de concesión para la determinación de derechos que pudieran corresponder según la disposición transitoria primera de la Ley de Costas.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39974",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39974",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39974.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Las Palmas"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-05",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39977": {
+   "identificador": "BOE-B-2026-39977",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Denia (Alicante).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39977",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39977",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39977.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Denia"
+   ],
+   "provincias": [
+    "Alicante"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "cnc12/26/03/0001",
+   "fecha_limite": "2027-01-05",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 39,
+   "n_aves": 8,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pinna nobilis",
+     "vernacular_es": "Nacra",
+     "categoria_uicn": "CR",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Myliobatis aquila",
+     "vernacular_es": "Aguila de mar",
+     "categoria_uicn": "CR",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Podarcis pityusensis",
+     "vernacular_es": "Lagartija de las Pitiusas",
+     "categoria_uicn": "EN",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Cladocora caespitosa",
+     "vernacular_es": "madrépora mediterránea",
+     "categoria_uicn": "EN",
+     "class": "Anthozoa"
+    },
+    {
+     "scientificName": "Xerosecta explanata",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Gymnura altavela",
+     "vernacular_es": "Manta",
+     "categoria_uicn": "EN",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Mustelus mustelus",
+     "vernacular_es": "Boca blanca",
+     "categoria_uicn": "EN",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Myotis capaccinii",
+     "vernacular_es": "Murciélago Ratonero Patudo",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03"
+  },
+  "BOE-B-2026-39980": {
+   "identificador": "BOE-B-2026-39980",
+   "fecha": "2026-12-03",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Granada, por el que se somete a información pública la solicitud de autorización administrativa previa y de construcción y la declaración, en concreto, de utilidad pública del proyecto denominado «Nuevo cierre de LAMT perteneciente a Línea Algarinejo Subestación Loja 20kV, entre nuevo apoyo junto CTI Nº 58898 Cjo.La.Martilla y nuevo apoyo junto CTI Nº 57369 Ag.Ventorros para una mejora de la infraestructura eléctrica de la zona sito en paraje La Martilla y paraje Los Ventorros», en el término municipal de Loja (Granada).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39980",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39980",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-B-2026-39980.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Loja"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "plazo_dias": 30,
+   "promotor": "E-Distribución Redes Digitales, S.L.U",
+   "potencia_mw": null,
+   "expediente": "E-9274",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES6140008",
+     "nombre": "Sierra de Loja",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6170012",
+     "nombre": "Sierra de Camarolos",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 27,
+   "n_aves": 11,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Boetersiella sturmi",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Carcharodus baeticus",
+     "vernacular_es": "Piquitos del marrubio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    }
+   ],
+   "informe": "informes/informe_20261130_20261203.html",
+   "actualizado": "2026-12-03",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -30521,6 +31222,13 @@
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261130_20261203.html",
+   "desde": "2026-11-30",
+   "hasta": "2026-12-03",
+   "generado": "2026-12-03",
+   "n": 15
+  },
   {
    "fichero": "informes/informe_20261129_20261202.html",
    "desde": "2026-11-29",
@@ -39772,6 +40480,72 @@
     "mismo promotor (EDISTRIBUCIÓN REDES DIGITALES, S.L.U)",
     "coinciden: economia, europeos, fondos, frontera"
    ],
+   "firme": false
+  },
+  "BOE-B-2026-39860": {
+   "identificador": "BOE-B-2026-39860",
+   "fecha": "2026-12-02",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Resolución de la Delegación Territorial en Sevilla de Economía, Hacienda, Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se concede a favor de la mercantil Verde Solar IFV22, S.L., Autorización Administrativa Previa y de Construcción, así como la Declaración en Concreto de Utilidad Pública relativa a la Infraestructura de Evacuación denominada \"Línea Subterránea de Media Tensión 15 kV ISLA SOLAR FV5\", ubicada en el término municipal de Isla Mayor (Sevilla).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39860",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-39860",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39860.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Isla Mayor"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 30,
+   "promotor": "VERDE SOLAR IFV22, S.L. (B06941496)",
+   "potencia_mw": 2.5,
+   "expediente": "295.472",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25449": {
+   "identificador": "BOE-A-2026-25449",
+   "fecha": "2026-12-03",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se publica la Adenda de modificación y prórroga del Convenio con la Universidad de Navarra, para el desarrollo del programa para la monitorización integrada de la contaminación del aire y sus efectos en los ecosistemas «Programa ICP IM».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25449",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25449",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25449.pdf",
+   "fuente": "BOE",
+   "categoria": "otros",
+   "prioridad": 2,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Navarra"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "ambiental_otro",
+   "tipo_etiqueta": "Resolución ambiental",
+   "sentido": "condicionada",
+   "sentido_etiqueta": "formulada con condiciones",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
    "firme": false
   }
  }

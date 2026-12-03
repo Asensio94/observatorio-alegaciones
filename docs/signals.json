@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-02T04:50Z",
+ "generated": "2026-12-03T09:17Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -17024,6 +17024,289 @@
     "promoter": "EDISTRIBUCIÓN REDES DIGITALES S.L.U",
     "file": "289708",
     "paired_with": "BOE-B-2026-39618"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39852",
+   "kind": "notice",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Club Náutico de Sevilla. Expediente Concesión E407.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39852",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-04",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39853",
+   "kind": "notice",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Círculo Mercantil e Industrial de Sevilla. Expediente Concesión E408.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39853",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Sevilla"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-04",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39860",
+   "kind": "resolution",
+   "date": "2026-12-02",
+   "title": "Resolución de la Delegación Territorial en Sevilla de Economía, Hacienda, Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se concede a favor de la mercantil Verde Solar IFV22, S.L., Autorización Administrativa Previa y de Construcción, así como la Declaración en Concreto de Utilidad Pública relativa a la Infraestructura de Evacuación denominada \"Línea Subterránea de Media Tensión 15 kV ISLA SOLAR FV5\", ubicada en el término municipal de Isla Mayor (Sevilla).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39860",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Isla Mayor"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 2.5,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "VERDE SOLAR IFV22, S.L. (B06941496)",
+    "file": "295.472",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25449",
+   "kind": "resolution",
+   "date": "2026-12-03",
+   "title": "Resolución de 20 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se publica la Adenda de modificación y prórroga del Convenio con la Universidad de Navarra, para el desarrollo del programa para la monitorización integrada de la contaminación del aire y sus efectos en los ecosistemas «Programa ICP IM».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25449",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Navarra"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-39951",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Resolución de la Autoridad Portuaria de Gijón por la que se somete a información pública la solicitud de sucesión procedimental en el expediente de otorgamiento de concesión demanial portuaria instado por la entidad UMICORE NV/SA y se publica el acuerdo de delegación de competencias en la Presidencia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39951",
+   "sites": [
+    {
+     "code": "ES0000320"
+    },
+    {
+     "code": "ES1200047"
+    },
+    {
+     "code": "ES1200038"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Gijón"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": "UMICORE NV/SA",
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39954",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Asturias sobre resolución del Secretario de Estado de Transportes y Movilidad Sostenible, por la que se aprueba el expediente de Información Pública y Definitivamente el Proyecto de Trazado \"Enlace de Robledo. Conexión de las autovías A-66 (Ruta de la Plata) y AS-II (Autovía de la Industria). Provincia de Asturias\" de clave: 15-O-6220.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39954",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Asturias"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-20",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39955",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio de la Autoridad Portuaria de la Bahía de Cádiz por el que se somete a información pública la Modificación Sustancial de la concesión administrativa titularidad de la mercantil Pongar Capital, S.L., con destino a la \"ocupación de una parcela de terrenos de 8.254 m² en el muelle Oeste de Cabezuela - Puerto Real, zona de servicio del Puerto de la Bahía de Cádiz, situada a 55 m del cantil de muelle Oeste (bolardos n.º 5 a 10), (parcela catastral 6758116QA4465N), con destino a la \"Construcción de una planta de almacenamiento de materiales pulverulentos para la carga/descarga de buques mediante cargador neumático y tubería enterrada en el muelle Oeste de Cabezuela Puerto - Real\", como consecuencia de la petición de ampliación del volumen construido de su concesión.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39955",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Cádiz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39968",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir por el que se somete a información pública la solicitud de aprovechamiento de pastos en el Dominio Público Hidráulico del Embalse de Siles, en ambas márgenes (parte de la parcela 23082A005006300000ZS), término municipal de Siles (Jaén). Referencia: 23094-1859-2026-04.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39968",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Siles"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39974",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio de la Demarcación de Costas de Canarias en el trámite de información pública sobre el expediente de concesión para la determinación de derechos que pudieran corresponder según la disposición transitoria primera de la Ley de Costas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39974",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39977",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Denia (Alicante).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39977",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Denia"
+   ],
+   "provinces": [
+    "Alicante"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "cnc12/26/03/0001",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-39980",
+   "kind": "notice",
+   "date": "2026-12-03",
+   "title": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Granada, por el que se somete a información pública la solicitud de autorización administrativa previa y de construcción y la declaración, en concreto, de utilidad pública del proyecto denominado «Nuevo cierre de LAMT perteneciente a Línea Algarinejo Subestación Loja 20kV, entre nuevo apoyo junto CTI Nº 58898 Cjo.La.Martilla y nuevo apoyo junto CTI Nº 57369 Ag.Ventorros para una mejora de la infraestructura eléctrica de la zona sito en paraje La Martilla y paraje Los Ventorros», en el término municipal de Loja (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39980",
+   "sites": [
+    {
+     "code": "ES6140008"
+    },
+    {
+     "code": "ES6170012"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Loja"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-20",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "E-Distribución Redes Digitales, S.L.U",
+    "file": "E-9274",
+    "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
    }
   }
  ]
