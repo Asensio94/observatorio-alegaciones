@@ -9164,6 +9164,22 @@
       "tipo": "LIC/ZEC"
      }
     ]
+   },
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-25543",
+    "fecha": "2026-12-04",
+    "tipo": "iia",
+    "tipo_etiqueta": "Informe de impacto ambiental",
+    "sentido": "",
+    "sentido_etiqueta": "sentido no determinado",
+    "titulo": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Desmantelamiento e integración ambiental de las infraestructuras de la concesión de San Alberto ubicadas en dominio público hidráulico, y puesta en seguridad de los inmuebles asociados, situados en el término municipal de Ruidera (Ciudad Real)».",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25543",
+    "fuente": "BOE",
+    "puntos": 4,
+    "motivos": [
+     "1 municipio(s) en común",
+     "coinciden: ciudad, real"
+    ]
    }
   },
   "BOE-B-2026-30851": {
@@ -30211,8 +30227,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03",
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -30396,8 +30412,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39783": {
    "identificador": "BOE-B-2026-39783",
@@ -30503,8 +30519,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03",
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -30548,8 +30564,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39853": {
    "identificador": "BOE-B-2026-39853",
@@ -30655,8 +30671,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39951": {
    "identificador": "BOE-B-2026-39951",
@@ -30776,8 +30792,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39954": {
    "identificador": "BOE-B-2026-39954",
@@ -30808,8 +30824,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39955": {
    "identificador": "BOE-B-2026-39955",
@@ -30840,8 +30856,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39968": {
    "identificador": "BOE-B-2026-39968",
@@ -30947,8 +30963,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39974": {
    "identificador": "BOE-B-2026-39974",
@@ -30979,8 +30995,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39977": {
    "identificador": "BOE-B-2026-39977",
@@ -31086,8 +31102,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03"
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   },
   "BOE-B-2026-39980": {
    "identificador": "BOE-B-2026-39980",
@@ -31204,8 +31220,8 @@
      "class": "Insecta"
     }
    ],
-   "informe": "informes/informe_20261130_20261203.html",
-   "actualizado": "2026-12-03",
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -31219,9 +31235,317 @@
     "geojson": null,
     "natura": []
    }
+  },
+  "BOE-B-2026-40081": {
+   "identificador": "BOE-B-2026-40081",
+   "fecha": "2026-12-04",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la propuesta de modificación de la Ordenanza portuaria de seguridad y control en la zona de servicio del Puerto de Gijón.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40081",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40081",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-B-2026-40081.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "2026/3403",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": true,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000320",
+     "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES1200047",
+     "nombre": "Yacimientos de Icnitas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1200038",
+     "nombre": "Carbayera de El Tragamón",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Andrena bicolor",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cheilosia morio",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lasioglossum breviventre",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Podiceps auritus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus marmoratus",
+     "vernacular_es": "Tritón Jaspeado",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
+  },
+  "BOE-B-2026-40087": {
+   "identificador": "BOE-B-2026-40087",
+   "fecha": "2026-12-04",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Castilla-La Mancha por el que se somete a información pública la aprobación provisional del Estudio de delimitación de tramo urbano y establecimiento de la línea límite de edificación N-3 P.K. 198+1176 al 199+039, margen derecho. T.M. Motilla del Palancar (Cuenca). CUE-DTU-26-0005.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40087",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40087",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-B-2026-40087.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Motilla del Palancar"
+   ],
+   "provincias": [
+    "Cuenca"
+   ],
+   "plazo_dias": 60,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-03-04",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 10,
+   "n_aves": 7,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Arvicola sapidus",
+     "vernacular_es": "Rata de Agua",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aegypius monachus",
+     "vernacular_es": "Buitre Negro",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
+  },
+  "BOE-B-2026-40089": {
+   "identificador": "BOE-B-2026-40089",
+   "fecha": "2026-12-04",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Real Círculo de Labradores y Propietarios de Sevilla. Expediente Concesión E415.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40089",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40089",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-B-2026-40089.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-07",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
+  },
+  "BOE-B-2026-40096": {
+   "identificador": "BOE-B-2026-40096",
+   "fecha": "2026-12-04",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Els Poblets (Alicante).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40096",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40096",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-B-2026-40096.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Els Poblets"
+   ],
+   "provincias": [
+    "Alicante"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "cnc12/26/03/0019",
+   "fecha_limite": "2027-01-07",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 3,
+   "n_aves": 2,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Arenaria interpres",
+     "vernacular_es": "Playero Turco",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261201_20261204.html",
+   "actualizado": "2026-12-04"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261201_20261204.html",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-04",
+   "generado": "2026-12-04",
+   "n": 16
+  },
   {
    "fichero": "informes/informe_20261130_20261203.html",
    "desde": "2026-11-30",
@@ -40543,6 +40867,249 @@
    "tipo_etiqueta": "Resolución ambiental",
    "sentido": "condicionada",
    "sentido_etiqueta": "formulada con condiciones",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25542": {
+   "identificador": "BOE-A-2026-25542",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se corrigen errores en la de 31 de agosto de 2026, por la que se formula declaración de impacto ambiental del proyecto «Parques fotovoltaicos Breña, Cerroblanco, Torviscal y Majales para su hibridación con los parques eólicos existentes Breña, Cerroblanco, Torviscal y Majales, en la provincia de Albacete».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25542",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25542",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25542.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Albacete"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 48.0,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "condicionada",
+   "sentido_etiqueta": "formulada con condiciones",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25543": {
+   "identificador": "BOE-A-2026-25543",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Desmantelamiento e integración ambiental de las infraestructuras de la concesión de San Alberto ubicadas en dominio público hidráulico, y puesta en seguridad de los inmuebles asociados, situados en el término municipal de Ruidera (Ciudad Real)».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25543",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25543",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25543.pdf",
+   "fuente": "BOE",
+   "categoria": "otros",
+   "prioridad": 2,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Ruidera",
+    "Ciudad Real",
+    "Castilla-La Mancha"
+   ],
+   "provincias": [
+    "Ciudad Real"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "",
+   "sentido_etiqueta": "sentido no determinado",
+   "emparejado_con": "BOE-B-2026-30850",
+   "puntos": 4,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: ciudad, real"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25544": {
+   "identificador": "BOE-A-2026-25544",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción del parque solar fotovoltaico Ronda I, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25544",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25544",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25544.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Alcalá del Valle",
+    "Torre Alháquime",
+    "Setenil de las Bodegas",
+    "Ronda",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provincias": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 103.0,
+   "expediente": "PFot-749",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25545": {
+   "identificador": "BOE-A-2026-25545",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción del parque solar fotovoltaico Ronda II, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25545",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25545",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25545.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Ronda",
+    "Alcalá del Valle",
+    "Setenil de las Bodegas",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provincias": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 103.0,
+   "expediente": "PFot-750",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25546": {
+   "identificador": "BOE-A-2026-25546",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación fotovoltaica Ronda III, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25546",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25546",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25546.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Alcalá del Valle",
+    "Setenil de las Bodegas",
+    "Ronda",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provincias": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 103.0,
+   "expediente": "PFot-751",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25547": {
+   "identificador": "BOE-A-2026-25547",
+   "fecha": "2026-12-04",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Planta FV 127, SLU, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Aquarii Solar», de 39,997 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Aquarii Solar», de 93,8 MW de potencia instalada, en Villamejil (León).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25547",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25547",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25547.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Villamejil",
+    "Quintana del Castillo",
+    "Barajas de Villamejil"
+   ],
+   "provincias": [
+    "León"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Planta FV 127",
+   "potencia_mw": 160.0,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
    "emparejado_con": "",
    "puntos": 0,
    "motivos": [],

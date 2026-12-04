@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-03T09:17Z",
+ "generated": "2026-12-04T16:13Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -17307,6 +17307,320 @@
     "promoter": "E-Distribución Redes Digitales, S.L.U",
     "file": "E-9274",
     "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25542",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se corrigen errores en la de 31 de agosto de 2026, por la que se formula declaración de impacto ambiental del proyecto «Parques fotovoltaicos Breña, Cerroblanco, Torviscal y Majales para su hibridación con los parques eólicos existentes Breña, Cerroblanco, Torviscal y Majales, en la provincia de Albacete».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25542",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Albacete"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": {
+    "amount": 48.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25543",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Desmantelamiento e integración ambiental de las infraestructuras de la concesión de San Alberto ubicadas en dominio público hidráulico, y puesta en seguridad de los inmuebles asociados, situados en el término municipal de Ruidera (Ciudad Real)».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25543",
+   "sites": [
+    {
+     "code": "ES4250005"
+    },
+    {
+     "code": "ES4210017"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Ruidera",
+    "Ciudad Real",
+    "Castilla-La Mancha"
+   ],
+   "provinces": [
+    "Ciudad Real"
+   ],
+   "precision": "parcelas",
+   "deadline": null,
+   "status": "sentido no determinado",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": null,
+    "paired_with": "BOE-B-2026-30850"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25544",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción del parque solar fotovoltaico Ronda I, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25544",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Alcalá del Valle",
+    "Torre Alháquime",
+    "Setenil de las Bodegas",
+    "Ronda",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provinces": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 103.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "PFot-749",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25545",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción del parque solar fotovoltaico Ronda II, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25545",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Ronda",
+    "Alcalá del Valle",
+    "Setenil de las Bodegas",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provinces": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 103.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "PFot-750",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25546",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 13 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Moeve Gas & Power, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación fotovoltaica Ronda III, de 103 MW de potencia instalada, y de su infraestructura de evacuación, en las provincias de Cádiz y Málaga.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25546",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Alcalá del Valle",
+    "Setenil de las Bodegas",
+    "Ronda",
+    "Atajate",
+    "Libar",
+    "Benadalid",
+    "Benalauria",
+    "Algatocín",
+    "Benarraba",
+    "Gaucín",
+    "San Roque"
+   ],
+   "provinces": [
+    "Cádiz",
+    "Málaga"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 103.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "PFot-751",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25547",
+   "kind": "resolution",
+   "date": "2026-12-04",
+   "title": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Planta FV 127, SLU, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Aquarii Solar», de 39,997 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Aquarii Solar», de 93,8 MW de potencia instalada, en Villamejil (León).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25547",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Villamejil",
+    "Quintana del Castillo",
+    "Barajas de Villamejil"
+   ],
+   "provinces": [
+    "León"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 160.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Planta FV 127",
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-40081",
+   "kind": "notice",
+   "date": "2026-12-04",
+   "title": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la propuesta de modificación de la Ordenanza portuaria de seguridad y control en la zona de servicio del Puerto de Gijón.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40081",
+   "sites": [
+    {
+     "code": "ES0000320"
+    },
+    {
+     "code": "ES1200047"
+    },
+    {
+     "code": "ES1200038"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Gijón"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-21",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "2026/3403",
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40087",
+   "kind": "notice",
+   "date": "2026-12-04",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Castilla-La Mancha por el que se somete a información pública la aprobación provisional del Estudio de delimitación de tramo urbano y establecimiento de la línea límite de edificación N-3 P.K. 198+1176 al 199+039, margen derecho. T.M. Motilla del Palancar (Cuenca). CUE-DTU-26-0005.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40087",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Motilla del Palancar"
+   ],
+   "provinces": [
+    "Cuenca"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-03-04",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40089",
+   "kind": "notice",
+   "date": "2026-12-04",
+   "title": "Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Real Círculo de Labradores y Propietarios de Sevilla. Expediente Concesión E415.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40089",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-07",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40096",
+   "kind": "notice",
+   "date": "2026-12-04",
+   "title": "Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Els Poblets (Alicante).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40096",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Els Poblets"
+   ],
+   "provinces": [
+    "Alicante"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-07",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "cnc12/26/03/0019",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
    }
   }
  ]
