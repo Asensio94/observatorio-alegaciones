@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-04T16:13Z",
+ "generated": "2026-12-05T16:30Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -17621,6 +17621,103 @@
     "promoter": null,
     "file": "cnc12/26/03/0019",
     "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25618",
+   "kind": "resolution",
+   "date": "2026-12-05",
+   "title": "Resolución de 17 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Modificaciones para la planta solar fotovoltaica \"EBISU\", y su infraestructura de evacuación, en las provincias de Toledo y Madrid».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "La Torre de Esteban Hambrán",
+    "Casarrubios del Monte",
+    "Cedillo del Condado",
+    "Yuncos",
+    "Illescas",
+    "Ugena",
+    "El Viso de San Juan",
+    "Carranque",
+    "Moraleja de Enmedio",
+    "Fuenlabrada",
+    "Leganés"
+   ],
+   "provinces": [
+    "Toledo",
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "value": null,
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": null,
+    "paired_with": "BOE-B-2026-31551"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25619",
+   "kind": "resolution",
+   "date": "2026-12-05",
+   "title": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Naturgy Renovables, SLU, la autorización administrativa previa y la autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en La Luisiana (Sevilla).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25619",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "La Luisiana",
+    "Écija"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 55.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Naturgy Renovables",
+    "file": "AAU/SE/620/2020/N",
+    "paired_with": "BOE-B-2026-35162"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25620",
+   "kind": "resolution",
+   "date": "2026-12-05",
+   "title": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se corrigen errores en la de 16 de diciembre de 2025, por la que se otorga a Encina Desarrollos Fotovoltaicos España, SL, la autorización administrativa previa para la instalación fotovoltaica «PSFV Zafiro», de 51 MW de potencia instalada, y su infraestructura de evacuación, en Cabra (Córdoba).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25620",
+   "sites": [
+    {
+     "code": "ES6130002"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Cabra"
+   ],
+   "provinces": [
+    "Córdoba"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 51.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Encina Desarrollos Fotovoltaicos España",
+    "file": null,
+    "paired_with": "BOE-B-2026-29192"
    }
   }
  ]

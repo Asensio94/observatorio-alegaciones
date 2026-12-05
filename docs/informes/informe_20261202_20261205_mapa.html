@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2e9428d450148537bb10710f4e7da528 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2e9428d450148537bb10710f4e7da528" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2e9428d450148537bb10710f4e7da528 = L.map(
+                "map_2e9428d450148537bb10710f4e7da528",
+                {
+                    center: [40.2, -3.7],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_82eec52585af7782d2ee4de26eae71df = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_82eec52585af7782d2ee4de26eae71df.addTo(map_2e9428d450148537bb10710f4e7da528);
+        
+    
+            var feature_group_541b0e31ee85e7b6a990fdbc260d04f0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+        function geo_json_5b7f03805689e6f9fd6a685248165263_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2e7d32", "fillColor": "#66bb6a", "fillOpacity": 0.2, "weight": 1};
+            }
+        }
+
+        function geo_json_5b7f03805689e6f9fd6a685248165263_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_5b7f03805689e6f9fd6a685248165263 = L.geoJson(null, {
+                onEachFeature: geo_json_5b7f03805689e6f9fd6a685248165263_onEachFeature,
+            
+                style: geo_json_5b7f03805689e6f9fd6a685248165263_styler,
+            ...{
+}
+        });
+
+        function geo_json_5b7f03805689e6f9fd6a685248165263_add (data) {
+            geo_json_5b7f03805689e6f9fd6a685248165263
+                .addData(data);
+        }
+            geo_json_5b7f03805689e6f9fd6a685248165263_add({"features": [{"geometry": {"coordinates": [[[-4.0507, 36.9627], [-4.0501, 36.9658], [-4.0278, 36.976], [-4.0558, 36.9872], [-4.0643, 36.9869], [-4.0611, 36.9891], [-4.0628, 36.9921], [-4.0601, 36.997], [-4.0556, 36.9918], [-4.0449, 36.9979], [-4.0316, 36.9909], [-4.0188, 36.9912], [-4.022, 36.9954], [-4.0351, 36.9976], [-4.0476, 37.0054], [-4.0603, 37.0051], [-4.0636, 36.9999], [-4.07, 37.0048], [-4.0594, 37.0163], [-4.0664, 37.0203], [-4.0663, 37.0235], [-4.055, 37.0237], [-4.0564, 37.0252], [-4.0426, 37.0313], [-4.0402, 37.0352], [-4.0544, 37.0414], [-4.0722, 37.0294], [-4.072, 37.0264], [-4.0898, 37.0202], [-4.0931, 37.0285], [-4.0837, 37.0336], [-4.0909, 37.038], [-4.0835, 37.0376], [-4.0774, 37.0315], [-4.0708, 37.041], [-4.0822, 37.0493], [-4.0669, 37.046], [-4.0641, 37.0493], [-4.068, 37.0581], [-4.0544, 37.0529], [-4.0597, 37.045], [-4.0561, 37.0421], [-4.0359, 37.0488], [-4.0272, 37.0568], [-4.0278, 37.0606], [-4.049, 37.0653], [-4.0496, 37.0684], [-4.0597, 37.0668], [-4.0697, 37.0603], [-4.0604, 37.0776], [-4.0668, 37.0804], [-4.0704, 37.0863], [-4.0605, 37.0918], [-4.076, 37.0949], [-4.0795, 37.0982], [-4.0834, 37.0974], [-4.0814, 37.0964], [-4.0874, 37.0898], [-4.0924, 37.0887], [-4.0934, 37.0829], [-4.1043, 37.0795], [-4.1057, 37.0728], [-4.1141, 37.0744], [-4.1189, 37.0713], [-4.1246, 37.0745], [-4.112, 37.0823], [-4.1064, 37.0803], [-4.0991, 37.0874], [-4.1016, 37.0931], [-4.0954, 37.0948], [-4.0936, 37.0912], [-4.0836, 37.0973], [-4.0825, 37.1018], [-4.0947, 37.1109], [-4.0968, 37.1182], [-4.1051, 37.1127], [-4.1128, 37.1006], [-4.1219, 37.0953], [-4.1278, 37.0963], [-4.1006, 37.1196], [-4.0951, 37.13], [-4.1077, 37.1342], [-4.1158, 37.1299], [-4.1219, 37.1333], [-4.132, 37.1294], [-4.136, 37.1376], [-4.1472, 37.1354], [-4.1532, 37.141], [-4.1572, 37.1399], [-4.1595, 37.1437], [-4.1532, 37.1509], [-4.1521, 37.1604], [-4.1653, 37.1645], [-4.1949, 37.1553], [-4.1956, 37.1532], [-4.1845, 37.1483], [-4.1871, 37.1374], [-4.2, 37.1282], [-4.2146, 37.1271], [-4.2145, 37.1185], [-4.2204, 37.1161], [-4.2185, 37.1088], [-4.2262, 37.1049], [-4.2253, 37.0981], [-4.2321, 37.0918], [-4.2369, 37.092], [-4.2388, 37.0839], [-4.253, 37.0878], [-4.2634, 37.0842], [-4.2819, 37.0707], [-4.2767, 37.0484], [-4.2564, 37.0489], [-4.2443, 37.0582], [-4.2475, 37.0659], [-4.2417, 37.0692], [-4.2392, 37.0786], [-4.2358, 37.0782], [-4.2365, 37.0698], [-4.2325, 37.0606], [-4.2396, 37.052], [-4.2388, 37.0428], [-4.2448, 37.0366], [-4.2313, 37.0294], [-4.2279, 37.0164], [-4.2195, 37.0166], [-4.2174, 37.0125], [-4.2221, 37.0102], [-4.1968, 36.9914], [-4.19, 36.9899], [-4.1894, 36.9937], [-4.1821, 36.9888], [-4.1742, 36.9905], [-4.1685, 36.9865], [-4.1529, 36.99], [-4.1429, 36.9865], [-4.1385, 36.9961], [-4.1356, 36.9962], [-4.1306, 36.9865], [-4.1236, 36.9868], [-4.1181, 36.9805], [-4.1095, 36.9782], [-4.1053, 36.9814], [-4.1033, 36.9744], [-4.0865, 36.9666], [-4.0889, 36.9647], [-4.074, 36.9668], [-4.0812, 36.9634], [-4.079, 36.9602], [-4.0653, 36.9605], [-4.0651, 36.9635], [-4.0507, 36.9627]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_5b7f03805689e6f9fd6a685248165263.bindTooltip(
+                `<div>
+                     ES6140008 Sierra de Loja (LIC/ZEC)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_5b7f03805689e6f9fd6a685248165263.addTo(feature_group_541b0e31ee85e7b6a990fdbc260d04f0);
+        
+    
+        function geo_json_e19838a49db669a51e5aad93ac8790cf_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2e7d32", "fillColor": "#66bb6a", "fillOpacity": 0.2, "weight": 1};
+            }
+        }
+
+        function geo_json_e19838a49db669a51e5aad93ac8790cf_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_e19838a49db669a51e5aad93ac8790cf = L.geoJson(null, {
+                onEachFeature: geo_json_e19838a49db669a51e5aad93ac8790cf_onEachFeature,
+            
+                style: geo_json_e19838a49db669a51e5aad93ac8790cf_styler,
+            ...{
+}
+        });
+
+        function geo_json_e19838a49db669a51e5aad93ac8790cf_add (data) {
+            geo_json_e19838a49db669a51e5aad93ac8790cf
+                .addData(data);
+        }
+            geo_json_e19838a49db669a51e5aad93ac8790cf_add({"features": [{"geometry": {"coordinates": [[[-4.3355, 36.9487], [-4.3326, 36.9562], [-4.317, 36.9595], [-4.3055, 36.9697], [-4.298, 36.9688], [-4.292, 36.9726], [-4.2793, 36.9898], [-4.2766, 36.9995], [-4.2557, 37.0109], [-4.2314, 37.0116], [-4.2312, 37.0158], [-4.2519, 37.0222], [-4.2726, 37.0141], [-4.2698, 37.0262], [-4.2723, 37.0409], [-4.2804, 37.0295], [-4.291, 37.0221], [-4.2927, 37.0136], [-4.3101, 37.0162], [-4.3192, 37.0105], [-4.3295, 37.0093], [-4.3319, 37.0047], [-4.3299, 37.0042], [-4.3341, 37.0013], [-4.3263, 36.9961], [-4.3355, 36.9957], [-4.3399, 36.9912], [-4.3364, 36.9884], [-4.3276, 36.9907], [-4.3233, 36.9852], [-4.3282, 36.9858], [-4.33, 36.9831], [-4.3333, 36.9863], [-4.3407, 36.9834], [-4.3578, 36.9857], [-4.3707, 36.9924], [-4.382, 36.9796], [-4.3921, 36.9774], [-4.3942, 36.9715], [-4.4035, 36.9652], [-4.4087, 36.9703], [-4.4232, 36.973], [-4.4443, 36.9688], [-4.4467, 36.9796], [-4.4596, 36.9812], [-4.4729, 36.9916], [-4.4788, 36.9886], [-4.4827, 36.9933], [-4.4792, 37.0025], [-4.4937, 37.0029], [-4.4986, 37.0088], [-4.5053, 37.008], [-4.4989, 37.0168], [-4.4999, 37.0204], [-4.5295, 37.0229], [-4.5366, 37.0178], [-4.5333, 37.0064], [-4.5189, 36.9889], [-4.5105, 36.9868], [-4.5056, 36.9901], [-4.5031, 36.9874], [-4.5048, 36.983], [-4.4985, 36.9763], [-4.4656, 36.9622], [-4.4499, 36.9594], [-4.4448, 36.9647], [-4.4445, 36.961], [-4.4373, 36.9561], [-4.4238, 36.9563], [-4.4096, 36.9442], [-4.3989, 36.9453], [-4.3963, 36.9417], [-4.3848, 36.9467], [-4.382, 36.9435], [-4.3759, 36.9441], [-4.3621, 36.9499], [-4.3373, 36.951], [-4.3355, 36.9487]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_e19838a49db669a51e5aad93ac8790cf.bindTooltip(
+                `<div>
+                     ES6170012 Sierra de Camarolos (LIC/ZEC)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_e19838a49db669a51e5aad93ac8790cf.addTo(feature_group_541b0e31ee85e7b6a990fdbc260d04f0);
+        
+    
+        function geo_json_13cb190e64e29835d25819578c8b528b_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2e7d32", "fillColor": "#66bb6a", "fillOpacity": 0.2, "weight": 1};
+            }
+        }
+
+        function geo_json_13cb190e64e29835d25819578c8b528b_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_13cb190e64e29835d25819578c8b528b = L.geoJson(null, {
+                onEachFeature: geo_json_13cb190e64e29835d25819578c8b528b_onEachFeature,
+            
+                style: geo_json_13cb190e64e29835d25819578c8b528b_styler,
+            ...{
+}
+        });
+
+        function geo_json_13cb190e64e29835d25819578c8b528b_add (data) {
+            geo_json_13cb190e64e29835d25819578c8b528b
+                .addData(data);
+        }
+            geo_json_13cb190e64e29835d25819578c8b528b_add({"features": [{"geometry": {"coordinates": [[[[-5.8553, 43.5568], [-5.8483, 43.5619], [-5.8507, 43.5691], [-5.8608, 43.5602], [-5.8553, 43.5568]]], [[[-5.8788, 43.5289], [-5.8794, 43.5338], [-5.8735, 43.5371], [-5.8701, 43.544], [-5.8805, 43.5466], [-5.8816, 43.5415], [-5.8788, 43.5378], [-5.8839, 43.5344], [-5.8788, 43.5289]]], [[[-5.8714, 43.5263], [-5.8684, 43.5295], [-5.8757, 43.5285], [-5.8752, 43.5278], [-5.8714, 43.5263]]], [[[-5.7588, 43.4983], [-5.7532, 43.5024], [-5.7781, 43.5012], [-5.7733, 43.4979], [-5.7588, 43.4983]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_13cb190e64e29835d25819578c8b528b.bindTooltip(
+                `<div>
+                     ES0000320 Embalses del centro (San Andrés, la Granda, Trasona y la Furta) (ZEPA)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_13cb190e64e29835d25819578c8b528b.addTo(feature_group_541b0e31ee85e7b6a990fdbc260d04f0);
+        
+    
+        function geo_json_82f6c6dccc22a2e06dbc682ca240ae59_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2e7d32", "fillColor": "#66bb6a", "fillOpacity": 0.2, "weight": 1};
+            }
+        }
+
+        function geo_json_82f6c6dccc22a2e06dbc682ca240ae59_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_82f6c6dccc22a2e06dbc682ca240ae59 = L.geoJson(null, {
+                onEachFeature: geo_json_82f6c6dccc22a2e06dbc682ca240ae59_onEachFeature,
+            
+                style: geo_json_82f6c6dccc22a2e06dbc682ca240ae59_styler,
+            ...{
+}
+        });
+
+        function geo_json_82f6c6dccc22a2e06dbc682ca240ae59_add (data) {
+            geo_json_82f6c6dccc22a2e06dbc682ca240ae59
+                .addData(data);
+        }
+            geo_json_82f6c6dccc22a2e06dbc682ca240ae59_add({"features": [{"geometry": {"coordinates": [[[[-5.3898, 43.5407], [-5.3907, 43.5563], [-5.4116, 43.5634], [-5.4323, 43.5596], [-5.4714, 43.5594], [-5.4895, 43.554], [-5.5167, 43.5602], [-5.5326, 43.5561], [-5.5684, 43.5595], [-5.5953, 43.5569], [-5.6017, 43.5579], [-5.6068, 43.5637], [-5.6155, 43.5569], [-5.6118, 43.5491], [-5.5936, 43.5481], [-5.59, 43.5451], [-5.5872, 43.549], [-5.5683, 43.5505], [-5.5459, 43.5495], [-5.5304, 43.544], [-5.5188, 43.5511], [-5.5099, 43.5476], [-5.4987, 43.5482], [-5.4939, 43.5436], [-5.4713, 43.5503], [-5.4401, 43.5523], [-5.4315, 43.5495], [-5.4128, 43.5544], [-5.399, 43.5506], [-5.3963, 43.5431], [-5.3898, 43.5407]]], [[[-5.2655, 43.5184], [-5.2603, 43.5266], [-5.2917, 43.5433], [-5.3382, 43.5417], [-5.3388, 43.532], [-5.3078, 43.5314], [-5.2965, 43.5349], [-5.2932, 43.5307], [-5.2655, 43.5184]]], [[[-5.247, 43.4977], [-5.2378, 43.5039], [-5.2455, 43.509], [-5.2577, 43.5109], [-5.2682, 43.5058], [-5.2628, 43.4987], [-5.2524, 43.5009], [-5.247, 43.4977]]], [[[-5.0752, 43.4705], [-5.0697, 43.4789], [-5.0785, 43.4829], [-5.0957, 43.4858], [-5.1044, 43.4838], [-5.1182, 43.4926], [-5.134, 43.4922], [-5.1307, 43.4827], [-5.1218, 43.484], [-5.1162, 43.4757], [-5.0862, 43.4754], [-5.0752, 43.4705]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_82f6c6dccc22a2e06dbc682ca240ae59.bindTooltip(
+                `<div>
+                     ES1200047 Yacimientos de Icnitas (LIC/ZEC)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_82f6c6dccc22a2e06dbc682ca240ae59.addTo(feature_group_541b0e31ee85e7b6a990fdbc260d04f0);
+        
+    
+        function geo_json_42d03e80b19391d6d5b3b5182187a494_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2e7d32", "fillColor": "#66bb6a", "fillOpacity": 0.2, "weight": 1};
+            }
+        }
+
+        function geo_json_42d03e80b19391d6d5b3b5182187a494_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_42d03e80b19391d6d5b3b5182187a494 = L.geoJson(null, {
+                onEachFeature: geo_json_42d03e80b19391d6d5b3b5182187a494_onEachFeature,
+            
+                style: geo_json_42d03e80b19391d6d5b3b5182187a494_styler,
+            ...{
+}
+        });
+
+        function geo_json_42d03e80b19391d6d5b3b5182187a494_add (data) {
+            geo_json_42d03e80b19391d6d5b3b5182187a494
+                .addData(data);
+        }
+            geo_json_42d03e80b19391d6d5b3b5182187a494_add({"features": [{"geometry": {"coordinates": [[[[-5.6238, 43.52], [-5.6217, 43.5189], [-5.6202, 43.5193], [-5.6218, 43.5205], [-5.6238, 43.52]]], [[[-5.623, 43.5183], [-5.6204, 43.5192], [-5.623, 43.5184], [-5.623, 43.5183]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_42d03e80b19391d6d5b3b5182187a494.bindTooltip(
+                `<div>
+                     ES1200038 Carbayera de El Tragamón (LIC/ZEC)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_42d03e80b19391d6d5b3b5182187a494.addTo(feature_group_541b0e31ee85e7b6a990fdbc260d04f0);
+        
+    
+            feature_group_541b0e31ee85e7b6a990fdbc260d04f0.addTo(map_2e9428d450148537bb10710f4e7da528);
+        
+    
+            var feature_group_d8da53a6bee36b403611e57f3e7b2f01 = L.featureGroup(
+                {
+}
+            );
+        
+    
+        function geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#9467bd", "fillColor": "#9467bd", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3 = L.geoJson(null, {
+                onEachFeature: geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_onEachFeature,
+            
+                style: geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_styler,
+            ...{
+}
+        });
+
+        function geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_add (data) {
+            geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3
+                .addData(data);
+        }
+            geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3_add({"features": [{"geometry": {"coordinates": [[[-4.3276169, 37.1843311], [-4.3233633, 37.1807282], [-4.3133415, 37.1601268], [-4.3086243, 37.1517152], [-4.3028712, 37.1452077], [-4.2975167, 37.1342969], [-4.2915375, 37.130252], [-4.2870668, 37.1195203], [-4.287222, 37.1116499], [-4.2856665, 37.108529], [-4.2864945, 37.0982968], [-4.2834941, 37.0918714], [-4.2846203, 37.0888887], [-4.281001, 37.0567158], [-4.2723538, 37.0399532], [-4.271649, 37.0300456], [-4.2700361, 37.0270342], [-4.2725096, 37.0149023], [-4.2604432, 37.0173025], [-4.2562755, 37.020195], [-4.2550558, 37.0225875], [-4.2519258, 37.0229811], [-4.2313348, 37.0169409], [-4.2233476, 37.0123363], [-4.2129117, 37.0226289], [-4.2057241, 37.0266322], [-4.1912403, 37.0249486], [-4.1828191, 37.0286923], [-4.1842268, 37.0301206], [-4.1820156, 37.0310801], [-4.1843986, 37.0368432], [-4.1809896, 37.0446921], [-4.1824915, 37.0480032], [-4.1806153, 37.0488422], [-4.1817237, 37.0499759], [-4.1803729, 37.0513414], [-4.1710553, 37.0524162], [-4.159782, 37.0565381], [-4.1587808, 37.0579991], [-4.1409722, 37.0659417], [-4.1237477, 37.0695043], [-4.1141612, 37.0747055], [-4.111957, 37.0732119], [-4.1046021, 37.0741369], [-4.0913093, 37.0799025], [-4.0856478, 37.0789269], [-4.0870598, 37.080906], [-4.0865479, 37.0820915], [-4.0830288, 37.0838363], [-4.0821305, 37.0831685], [-4.0801336, 37.0851607], [-4.061197, 37.0899286], [-4.0762944, 37.0969135], [-4.0797848, 37.1018124], [-4.0962551, 37.1182234], [-4.0930732, 37.1236122], [-4.0978179, 37.1302386], [-4.0956246, 37.1327196], [-4.0991195, 37.1400605], [-4.103656, 37.1438763], [-4.1023053, 37.1470076], [-4.1066788, 37.1511853], [-4.1036135, 37.1510246], [-4.0987155, 37.1565054], [-4.0976953, 37.1622746], [-4.0876066, 37.1651781], [-4.087899, 37.1683703], [-4.0950665, 37.169938], [-4.0958533, 37.1686988], [-4.0942719, 37.1676765], [-4.0964311, 37.1676934], [-4.0980982, 37.1704087], [-4.0998908, 37.1689637], [-4.1000948, 37.1660195], [-4.1020859, 37.1664891], [-4.1046118, 37.1642246], [-4.1107454, 37.1632635], [-4.1141979, 37.1652904], [-4.1144856, 37.1667241], [-4.1171687, 37.1671495], [-4.1188696, 37.1689814], [-4.1208924, 37.168639], [-4.1218316, 37.1716211], [-4.1274107, 37.1705891], [-4.1290968, 37.1759084], [-4.1277483, 37.1746663], [-4.1194895, 37.1738247], [-4.115363, 37.1705015], [-4.1065444, 37.1697819], [-4.1014809, 37.1709107], [-4.0907268, 37.176811], [-4.0889888, 37.1827174], [-4.0817302, 37.1877794], [-4.0830433, 37.1920025], [-4.0825709, 37.195343], [-4.0841858, 37.1970881], [-4.081662, 37.1975322], [-4.0768085, 37.1958929], [-4.0753951, 37.2014102], [-4.072706, 37.205002], [-4.0733195, 37.2058979], [-4.0676747, 37.2091754], [-4.0662803, 37.2105892], [-4.0673839, 37.2125177], [-4.0645073, 37.21382], [-4.0654405, 37.2168672], [-4.0681361, 37.2186006], [-4.0685306, 37.2219444], [-4.0734088, 37.2247842], [-4.0723614, 37.2261018], [-4.0737047, 37.2269152], [-4.0727897, 37.2305656], [-4.0750215, 37.2317926], [-4.067627, 37.2371866], [-4.0662855, 37.2368322], [-4.0663709, 37.2382886], [-4.065572, 37.237308], [-4.0661289, 37.238903], [-4.0638463, 37.2386721], [-4.0592402, 37.2270803], [-4.0439183, 37.2305404], [-4.029116, 37.2277112], [-4.0253035, 37.2282049], [-4.0256609, 37.2316583], [-4.0338566, 37.2411035], [-4.0352612, 37.245149], [-4.0441655, 37.2539312], [-4.0460018, 37.257881], [-4.0600008, 37.2646428], [-4.0818838, 37.2720344], [-4.0871606, 37.2758348], [-4.0928307, 37.2771617], [-4.0943567, 37.2781662], [-4.0943721, 37.2831234], [-4.0955606, 37.2826257], [-4.1031577, 37.2892279], [-4.1051324, 37.28908], [-4.1071267, 37.2926072], [-4.1116633, 37.289021], [-4.1164961, 37.2883504], [-4.1270372, 37.2831592], [-4.126521, 37.2800395], [-4.1300982, 37.2776917], [-4.1462585, 37.2766203], [-4.1551292, 37.2788243], [-4.1584575, 37.2765356], [-4.1675017, 37.2741531], [-4.166193, 37.2720728], [-4.1593042, 37.2707613], [-4.1577284, 37.2687577], [-4.1591056, 37.2688434], [-4.1580363, 37.2675109], [-4.158833, 37.2665116], [-4.1544935, 37.2644538], [-4.1573344, 37.2599644], [-4.157013, 37.2559115], [-4.1602497, 37.2561028], [-4.1561027, 37.2521083], [-4.1573062, 37.2490911], [-4.1556089, 37.2481466], [-4.1573675, 37.2481295], [-4.157167, 37.2468154], [-4.1590564, 37.2457694], [-4.1582567, 37.2443441], [-4.165937, 37.2379143], [-4.1619565, 37.2371151], [-4.1630078, 37.2351038], [-4.1714038, 37.2320287], [-4.1712814, 37.2292177], [-4.1747044, 37.2318788], [-4.181031, 37.2342135], [-4.1797152, 37.2365882], [-4.1823639, 37.2365528], [-4.1882145, 37.2415598], [-4.1946789, 37.2446946], [-4.1959248, 37.2471968], [-4.1946343, 37.2497245], [-4.1963261, 37.254746], [-4.1994556, 37.257456], [-4.2027947, 37.2574782], [-4.2131791, 37.2490023], [-4.223364, 37.2457422], [-4.2284701, 37.2462927], [-4.2326837, 37.2506346], [-4.2397111, 37.25063], [-4.2446448, 37.2476461], [-4.2592796, 37.2521502], [-4.2562457, 37.2404433], [-4.2560489, 37.23329], [-4.2546807, 37.231116], [-4.2628303, 37.228528], [-4.2827086, 37.2100368], [-4.2831473, 37.207328], [-4.2915987, 37.2040093], [-4.2926667, 37.2012215], [-4.3031245, 37.1966992], [-4.3109438, 37.1953871], [-4.3206263, 37.1917462], [-4.3236957, 37.1900895], [-4.3276169, 37.1843311]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3.bindTooltip(
+                `<div>
+                     BOE-B-2026-39980 · Red eléctrica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_6e3b188b0f2242f9685944669ad8939b = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_ec09e6857f436cd66c1c01ceeeb58505 = $(`<div id="html_ec09e6857f436cd66c1c01ceeeb58505" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-39980</b><br>Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Granada, por el que se somete a información pública la solicitud de autorización administrativa previa y de construcción y la declaración, en concreto, de utilidad públic…<br><b>Categoría:</b> Red eléctrica · <b>Natura 2000 en el municipio:</b> 2 · <b>Especies amenazadas:</b> 27<br><b>Fecha límite (est.):</b> 2027-01-20<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39980' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_6e3b188b0f2242f9685944669ad8939b.setContent(html_ec09e6857f436cd66c1c01ceeeb58505);
+            
+        
+
+        geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3.bindPopup(popup_6e3b188b0f2242f9685944669ad8939b)
+        ;
+
+        
+    
+    
+            geo_json_9dd58ee72ae2cfbcbcd667ff7475b4f3.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#1f77b4", "fillColor": "#1f77b4", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_a1d6626c59dfe002fe8ccb0ced82ef15 = L.geoJson(null, {
+                onEachFeature: geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_onEachFeature,
+            
+                style: geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_styler,
+            ...{
+}
+        });
+
+        function geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_add (data) {
+            geo_json_a1d6626c59dfe002fe8ccb0ced82ef15
+                .addData(data);
+        }
+            geo_json_a1d6626c59dfe002fe8ccb0ced82ef15_add({"features": [{"geometry": {"coordinates": [[[-1.9692843, 39.5452136], [-1.9560003, 39.5276872], [-1.9342229, 39.5267148], [-1.88164, 39.5321227], [-1.838682, 39.5320709], [-1.8433631, 39.5451733], [-1.8428437, 39.5477181], [-1.8502358, 39.5581892], [-1.8490675, 39.5633765], [-1.8503601, 39.567579], [-1.8781712, 39.5914484], [-1.8799227, 39.6005566], [-1.8874571, 39.6064585], [-1.8940492, 39.604314], [-1.9107623, 39.6036609], [-1.961509, 39.5968002], [-1.9649379, 39.5878656], [-1.961728, 39.5766643], [-1.9692843, 39.5452136]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_a1d6626c59dfe002fe8ccb0ced82ef15.bindTooltip(
+                `<div>
+                     BOE-B-2026-40087 · Transporte
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_e8e0b10a58976a983d38cda7ed55705b = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_038a9dc0fdb1135549a6be65e3769a71 = $(`<div id="html_038a9dc0fdb1135549a6be65e3769a71" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-40087</b><br>Anuncio de la Demarcación de Carreteras del Estado en Castilla-La Mancha por el que se somete a información pública la aprobación provisional del Estudio de delimitación de tramo urbano y establecimiento de la línea límite de edificación N-3 P.K. 198+1176 al 199+039, margen derecho. T.M. Motilla del…<br><b>Categoría:</b> Transporte · <b>Natura 2000 en el municipio:</b> 0 · <b>Especies amenazadas:</b> 10<br><b>Fecha límite (est.):</b> 2027-03-04<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40087' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_e8e0b10a58976a983d38cda7ed55705b.setContent(html_038a9dc0fdb1135549a6be65e3769a71);
+            
+        
+
+        geo_json_a1d6626c59dfe002fe8ccb0ced82ef15.bindPopup(popup_e8e0b10a58976a983d38cda7ed55705b)
+        ;
+
+        
+    
+    
+            geo_json_a1d6626c59dfe002fe8ccb0ced82ef15.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_2df04c73503408e01b8801d9477ed372_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#17becf", "fillColor": "#17becf", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_2df04c73503408e01b8801d9477ed372_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_2df04c73503408e01b8801d9477ed372 = L.geoJson(null, {
+                onEachFeature: geo_json_2df04c73503408e01b8801d9477ed372_onEachFeature,
+            
+                style: geo_json_2df04c73503408e01b8801d9477ed372_styler,
+            ...{
+}
+        });
+
+        function geo_json_2df04c73503408e01b8801d9477ed372_add (data) {
+            geo_json_2df04c73503408e01b8801d9477ed372
+                .addData(data);
+        }
+            geo_json_2df04c73503408e01b8801d9477ed372_add({"features": [{"geometry": {"coordinates": [[[[-5.8209207, 43.5048353], [-5.8168845, 43.5105662], [-5.8110822, 43.5099094], [-5.8082824, 43.5130962], [-5.7954166, 43.516698], [-5.7936327, 43.5185244], [-5.7871898, 43.5204735], [-5.7838256, 43.5202314], [-5.7826707, 43.5220243], [-5.7689173, 43.5251226], [-5.7580948, 43.5320112], [-5.7457508, 43.5378819], [-5.7427562, 43.5376207], [-5.7450902, 43.540779], [-5.7328187, 43.5442155], [-5.7176999, 43.5573166], [-5.7138769, 43.5620624], [-5.7131301, 43.5655953], [-5.7102758, 43.5679013], [-5.709947, 43.5688545], [-5.7113339, 43.5689615], [-5.7093664, 43.5725805], [-5.7035511, 43.5726613], [-5.7040709, 43.5719447], [-5.7005596, 43.5714549], [-5.7009153, 43.5730928], [-5.6979248, 43.5751253], [-5.6995196, 43.5726394], [-5.6969465, 43.5736048], [-5.6986825, 43.5719589], [-5.6974177, 43.5719148], [-5.6958627, 43.5727796], [-5.6967324, 43.5798352], [-5.6942967, 43.5822354], [-5.6756334, 43.5867678], [-5.6752027, 43.5858096], [-5.677375, 43.5845617], [-5.6746287, 43.579652], [-5.675638, 43.5793894], [-5.6771468, 43.5824808], [-5.6930104, 43.5784869], [-5.6890136, 43.5702335], [-5.6873783, 43.5692894], [-5.6760638, 43.5710128], [-5.682274, 43.5692777], [-5.6802869, 43.5650624], [-5.6819357, 43.5680333], [-5.6930567, 43.5651336], [-5.6910439, 43.5623982], [-5.691622, 43.5610572], [-5.6961225, 43.566789], [-5.7013775, 43.5678019], [-5.7001466, 43.5645673], [-5.6977682, 43.5655189], [-5.697056, 43.5645554], [-5.7009553, 43.5630265], [-5.6996557, 43.5609612], [-5.6958723, 43.5615244], [-5.6993928, 43.5596464], [-5.6990034, 43.558615], [-5.697049, 43.5594149], [-5.698908, 43.558529], [-5.6962075, 43.5583209], [-5.6926638, 43.5552258], [-5.6984493, 43.5578551], [-5.6953293, 43.5531853], [-5.6955947, 43.5501306], [-5.6878738, 43.557461], [-5.6861691, 43.5561126], [-5.6847035, 43.5575208], [-5.6862547, 43.5605598], [-5.6843084, 43.560697], [-5.6803181, 43.5561192], [-5.6871006, 43.5495105], [-5.6864977, 43.5509337], [-5.6885056, 43.5521835], [-5.6902868, 43.5501755], [-5.6878871, 43.5501164], [-5.6904417, 43.5500308], [-5.694462, 43.5462052], [-5.6934994, 43.5444498], [-5.6915273, 43.5440217], [-5.6908943, 43.5453082], [-5.6907301, 43.5439753], [-5.6890595, 43.5433972], [-5.6867377, 43.5441591], [-5.6877053, 43.5454717], [-5.6857976, 43.5442907], [-5.6793636, 43.5454803], [-5.6809531, 43.5449496], [-5.6812855, 43.5429064], [-5.6791794, 43.541235], [-5.6773879, 43.5432428], [-5.6758943, 43.5424767], [-5.6786995, 43.5444675], [-5.6781644, 43.5443376], [-5.6766844, 43.545194], [-5.6754599, 43.5452796], [-5.6768451, 43.5446576], [-5.6719849, 43.542923], [-5.6700028, 43.5438532], [-5.6710972, 43.5448679], [-5.668742, 43.5455027], [-5.6688065, 43.5429757], [-5.6678457, 43.5426172], [-5.6667654, 43.5431605], [-5.6675977, 43.5455562], [-5.6663135, 43.5434335], [-5.6654324, 43.5440498], [-5.6663759, 43.5459127], [-5.6652239, 43.5441211], [-5.6644449, 43.5454461], [-5.6659391, 43.5467468], [-5.6674258, 43.546137], [-5.6667855, 43.5473952], [-5.6693451, 43.5462359], [-5.6703398, 43.5465475], [-5.664431, 43.5497597], [-5.6606838, 43.5491232], [-5.6595907, 43.5476688], [-5.6615484, 43.5450702], [-5.6598323, 43.5431549], [-5.6542957, 43.541643], [-5.6478128, 43.5418101], [-5.645823, 43.5426736], [-5.6462586, 43.5440578], [-5.642576, 43.5454369], [-5.6429387, 43.5475911], [-5.6381064, 43.5488823], [-5.6387542, 43.5518234], [-5.6286987, 43.5500062], [-5.6221853, 43.5528082], [-5.6220767, 43.5568599], [-5.6150903, 43.5570324], [-5.6135074, 43.5562432], [-5.6143841, 43.5546506], [-5.6120559, 43.5513164], [-5.6096956, 43.5498931], [-5.5906734, 43.5474558], [-5.5900287, 43.5445442], [-5.5866131, 43.5399306], [-5.5836092, 43.5379907], [-5.5872688, 43.5352968], [-5.5869351, 43.5327022], [-5.5803711, 43.5288169], [-5.5771778, 43.5285108], [-5.5740758, 43.5256995], [-5.5755794, 43.5214878], [-5.5751955, 43.5182821], [-5.5704449, 43.5153818], [-5.5679403, 43.5088383], [-5.5648031, 43.5060365], [-5.5652054, 43.5035604], [-5.5628763, 43.5017218], [-5.5656004, 43.5009134], [-5.5705224, 43.5026395], [-5.5741775, 43.4946338], [-5.5849423, 43.486053], [-5.5834558, 43.4712031], [-5.5840811, 43.4504888], [-5.5855142, 43.4432261], [-5.5898975, 43.4417966], [-5.5941877, 43.4432762], [-5.6030014, 43.4428599], [-5.6066292, 43.4415087], [-5.611042, 43.4433203], [-5.6149857, 43.4420263], [-5.6296229, 43.4442564], [-5.6357281, 43.451662], [-5.640167, 43.4504025], [-5.6453157, 43.4550133], [-5.6505857, 43.4536383], [-5.6559295, 43.4559993], [-5.6612946, 43.454893], [-5.6631199, 43.4562101], [-5.6733473, 43.4563403], [-5.682468, 43.4540827], [-5.690077, 43.4587209], [-5.697895, 43.4660818], [-5.7049973, 43.4587468], [-5.7095769, 43.4568134], [-5.715708, 43.4508691], [-5.7177074, 43.4503748], [-5.7180764, 43.4535872], [-5.720992, 43.4565816], [-5.726128, 43.4575683], [-5.7298861, 43.4536002], [-5.7297328, 43.4504736], [-5.7307954, 43.449585], [-5.7397317, 43.4499904], [-5.7476424, 43.4483136], [-5.7565051, 43.4515633], [-5.7570458, 43.454438], [-5.7669035, 43.4616742], [-5.7804493, 43.4636717], [-5.7858314, 43.469865], [-5.787462, 43.4702598], [-5.7873853, 43.4760491], [-5.7908576, 43.4751458], [-5.7974029, 43.4797152], [-5.8017321, 43.4799952], [-5.8019389, 43.4814946], [-5.8040185, 43.4822849], [-5.803793, 43.4846957], [-5.8113826, 43.4857582], [-5.8113809, 43.4900842], [-5.8180692, 43.4914251], [-5.8162254, 43.4967754], [-5.8180944, 43.5005347], [-5.8206437, 43.5022577], [-5.8209207, 43.5048353]]], [[[-5.6715626, 43.5471533], [-5.6716883, 43.5472028], [-5.6715954, 43.5472246], [-5.6715626, 43.5471533]]], [[[-5.6055595, 43.5499386], [-5.6051451, 43.5499894], [-5.6054833, 43.5497818], [-5.6055595, 43.5499386]]], [[[-5.6089795, 43.5560512], [-5.6087701, 43.5561552], [-5.6088089, 43.5560484], [-5.6089795, 43.5560512]]], [[[-5.6085723, 43.5563294], [-5.6085917, 43.55604], [-5.6086809, 43.5562704], [-5.6085723, 43.5563294]]], [[[-5.617656, 43.5581774], [-5.6165992, 43.5584071], [-5.6162721, 43.5575537], [-5.617656, 43.5581774]]], [[[-5.6981334, 43.5752127], [-5.6981321, 43.5755188], [-5.697826, 43.5754278], [-5.6981334, 43.5752127]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_2df04c73503408e01b8801d9477ed372.bindTooltip(
+                `<div>
+                     BOE-B-2026-39951 · Puertos y costas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_26750ab72a1f9bd2d5be8cf9b4966296 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_f9048a1f67a9c98f9f5ffab29d079dc5 = $(`<div id="html_f9048a1f67a9c98f9f5ffab29d079dc5" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-39951</b><br>Resolución de la Autoridad Portuaria de Gijón por la que se somete a información pública la solicitud de sucesión procedimental en el expediente de otorgamiento de concesión demanial portuaria instado por la entidad UMICORE NV/SA y se publica el acuerdo de delegación de competencias en la Presidenci…<br><b>Categoría:</b> Puertos y costas · <b>Natura 2000 en el municipio:</b> 3 · <b>Especies amenazadas:</b> 39<br><b>Fecha límite (est.):</b> 2027-01-05<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39951' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_26750ab72a1f9bd2d5be8cf9b4966296.setContent(html_f9048a1f67a9c98f9f5ffab29d079dc5);
+            
+        
+
+        geo_json_2df04c73503408e01b8801d9477ed372.bindPopup(popup_26750ab72a1f9bd2d5be8cf9b4966296)
+        ;
+
+        
+    
+    
+            geo_json_2df04c73503408e01b8801d9477ed372.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_67458e2cdff293529886f0c6698d7f1c_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#17becf", "fillColor": "#17becf", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_67458e2cdff293529886f0c6698d7f1c_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_67458e2cdff293529886f0c6698d7f1c = L.geoJson(null, {
+                onEachFeature: geo_json_67458e2cdff293529886f0c6698d7f1c_onEachFeature,
+            
+                style: geo_json_67458e2cdff293529886f0c6698d7f1c_styler,
+            ...{
+}
+        });
+
+        function geo_json_67458e2cdff293529886f0c6698d7f1c_add (data) {
+            geo_json_67458e2cdff293529886f0c6698d7f1c
+                .addData(data);
+        }
+            geo_json_67458e2cdff293529886f0c6698d7f1c_add({"features": [{"geometry": {"coordinates": [[[[-5.8209207, 43.5048353], [-5.8168845, 43.5105662], [-5.8110822, 43.5099094], [-5.8082824, 43.5130962], [-5.7954166, 43.516698], [-5.7936327, 43.5185244], [-5.7871898, 43.5204735], [-5.7838256, 43.5202314], [-5.7826707, 43.5220243], [-5.7689173, 43.5251226], [-5.7580948, 43.5320112], [-5.7457508, 43.5378819], [-5.7427562, 43.5376207], [-5.7450902, 43.540779], [-5.7328187, 43.5442155], [-5.7176999, 43.5573166], [-5.7138769, 43.5620624], [-5.7131301, 43.5655953], [-5.7102758, 43.5679013], [-5.709947, 43.5688545], [-5.7113339, 43.5689615], [-5.7093664, 43.5725805], [-5.7035511, 43.5726613], [-5.7040709, 43.5719447], [-5.7005596, 43.5714549], [-5.7009153, 43.5730928], [-5.6979248, 43.5751253], [-5.6995196, 43.5726394], [-5.6969465, 43.5736048], [-5.6986825, 43.5719589], [-5.6974177, 43.5719148], [-5.6958627, 43.5727796], [-5.6967324, 43.5798352], [-5.6942967, 43.5822354], [-5.6756334, 43.5867678], [-5.6752027, 43.5858096], [-5.677375, 43.5845617], [-5.6746287, 43.579652], [-5.675638, 43.5793894], [-5.6771468, 43.5824808], [-5.6930104, 43.5784869], [-5.6890136, 43.5702335], [-5.6873783, 43.5692894], [-5.6760638, 43.5710128], [-5.682274, 43.5692777], [-5.6802869, 43.5650624], [-5.6819357, 43.5680333], [-5.6930567, 43.5651336], [-5.6910439, 43.5623982], [-5.691622, 43.5610572], [-5.6961225, 43.566789], [-5.7013775, 43.5678019], [-5.7001466, 43.5645673], [-5.6977682, 43.5655189], [-5.697056, 43.5645554], [-5.7009553, 43.5630265], [-5.6996557, 43.5609612], [-5.6958723, 43.5615244], [-5.6993928, 43.5596464], [-5.6990034, 43.558615], [-5.697049, 43.5594149], [-5.698908, 43.558529], [-5.6962075, 43.5583209], [-5.6926638, 43.5552258], [-5.6984493, 43.5578551], [-5.6953293, 43.5531853], [-5.6955947, 43.5501306], [-5.6878738, 43.557461], [-5.6861691, 43.5561126], [-5.6847035, 43.5575208], [-5.6862547, 43.5605598], [-5.6843084, 43.560697], [-5.6803181, 43.5561192], [-5.6871006, 43.5495105], [-5.6864977, 43.5509337], [-5.6885056, 43.5521835], [-5.6902868, 43.5501755], [-5.6878871, 43.5501164], [-5.6904417, 43.5500308], [-5.694462, 43.5462052], [-5.6934994, 43.5444498], [-5.6915273, 43.5440217], [-5.6908943, 43.5453082], [-5.6907301, 43.5439753], [-5.6890595, 43.5433972], [-5.6867377, 43.5441591], [-5.6877053, 43.5454717], [-5.6857976, 43.5442907], [-5.6793636, 43.5454803], [-5.6809531, 43.5449496], [-5.6812855, 43.5429064], [-5.6791794, 43.541235], [-5.6773879, 43.5432428], [-5.6758943, 43.5424767], [-5.6786995, 43.5444675], [-5.6781644, 43.5443376], [-5.6766844, 43.545194], [-5.6754599, 43.5452796], [-5.6768451, 43.5446576], [-5.6719849, 43.542923], [-5.6700028, 43.5438532], [-5.6710972, 43.5448679], [-5.668742, 43.5455027], [-5.6688065, 43.5429757], [-5.6678457, 43.5426172], [-5.6667654, 43.5431605], [-5.6675977, 43.5455562], [-5.6663135, 43.5434335], [-5.6654324, 43.5440498], [-5.6663759, 43.5459127], [-5.6652239, 43.5441211], [-5.6644449, 43.5454461], [-5.6659391, 43.5467468], [-5.6674258, 43.546137], [-5.6667855, 43.5473952], [-5.6693451, 43.5462359], [-5.6703398, 43.5465475], [-5.664431, 43.5497597], [-5.6606838, 43.5491232], [-5.6595907, 43.5476688], [-5.6615484, 43.5450702], [-5.6598323, 43.5431549], [-5.6542957, 43.541643], [-5.6478128, 43.5418101], [-5.645823, 43.5426736], [-5.6462586, 43.5440578], [-5.642576, 43.5454369], [-5.6429387, 43.5475911], [-5.6381064, 43.5488823], [-5.6387542, 43.5518234], [-5.6286987, 43.5500062], [-5.6221853, 43.5528082], [-5.6220767, 43.5568599], [-5.6150903, 43.5570324], [-5.6135074, 43.5562432], [-5.6143841, 43.5546506], [-5.6120559, 43.5513164], [-5.6096956, 43.5498931], [-5.5906734, 43.5474558], [-5.5900287, 43.5445442], [-5.5866131, 43.5399306], [-5.5836092, 43.5379907], [-5.5872688, 43.5352968], [-5.5869351, 43.5327022], [-5.5803711, 43.5288169], [-5.5771778, 43.5285108], [-5.5740758, 43.5256995], [-5.5755794, 43.5214878], [-5.5751955, 43.5182821], [-5.5704449, 43.5153818], [-5.5679403, 43.5088383], [-5.5648031, 43.5060365], [-5.5652054, 43.5035604], [-5.5628763, 43.5017218], [-5.5656004, 43.5009134], [-5.5705224, 43.5026395], [-5.5741775, 43.4946338], [-5.5849423, 43.486053], [-5.5834558, 43.4712031], [-5.5840811, 43.4504888], [-5.5855142, 43.4432261], [-5.5898975, 43.4417966], [-5.5941877, 43.4432762], [-5.6030014, 43.4428599], [-5.6066292, 43.4415087], [-5.611042, 43.4433203], [-5.6149857, 43.4420263], [-5.6296229, 43.4442564], [-5.6357281, 43.451662], [-5.640167, 43.4504025], [-5.6453157, 43.4550133], [-5.6505857, 43.4536383], [-5.6559295, 43.4559993], [-5.6612946, 43.454893], [-5.6631199, 43.4562101], [-5.6733473, 43.4563403], [-5.682468, 43.4540827], [-5.690077, 43.4587209], [-5.697895, 43.4660818], [-5.7049973, 43.4587468], [-5.7095769, 43.4568134], [-5.715708, 43.4508691], [-5.7177074, 43.4503748], [-5.7180764, 43.4535872], [-5.720992, 43.4565816], [-5.726128, 43.4575683], [-5.7298861, 43.4536002], [-5.7297328, 43.4504736], [-5.7307954, 43.449585], [-5.7397317, 43.4499904], [-5.7476424, 43.4483136], [-5.7565051, 43.4515633], [-5.7570458, 43.454438], [-5.7669035, 43.4616742], [-5.7804493, 43.4636717], [-5.7858314, 43.469865], [-5.787462, 43.4702598], [-5.7873853, 43.4760491], [-5.7908576, 43.4751458], [-5.7974029, 43.4797152], [-5.8017321, 43.4799952], [-5.8019389, 43.4814946], [-5.8040185, 43.4822849], [-5.803793, 43.4846957], [-5.8113826, 43.4857582], [-5.8113809, 43.4900842], [-5.8180692, 43.4914251], [-5.8162254, 43.4967754], [-5.8180944, 43.5005347], [-5.8206437, 43.5022577], [-5.8209207, 43.5048353]]], [[[-5.6715626, 43.5471533], [-5.6716883, 43.5472028], [-5.6715954, 43.5472246], [-5.6715626, 43.5471533]]], [[[-5.6055595, 43.5499386], [-5.6051451, 43.5499894], [-5.6054833, 43.5497818], [-5.6055595, 43.5499386]]], [[[-5.6089795, 43.5560512], [-5.6087701, 43.5561552], [-5.6088089, 43.5560484], [-5.6089795, 43.5560512]]], [[[-5.6085723, 43.5563294], [-5.6085917, 43.55604], [-5.6086809, 43.5562704], [-5.6085723, 43.5563294]]], [[[-5.617656, 43.5581774], [-5.6165992, 43.5584071], [-5.6162721, 43.5575537], [-5.617656, 43.5581774]]], [[[-5.6981334, 43.5752127], [-5.6981321, 43.5755188], [-5.697826, 43.5754278], [-5.6981334, 43.5752127]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_67458e2cdff293529886f0c6698d7f1c.bindTooltip(
+                `<div>
+                     BOE-B-2026-40081 · Puertos y costas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_91ac3257e96cba063dea25029fe60248 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_c80a7b9a116bdf70599c7ac67a1f282c = $(`<div id="html_c80a7b9a116bdf70599c7ac67a1f282c" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-40081</b><br>Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la propuesta de modificación de la Ordenanza portuaria de seguridad y control en la zona de servicio del Puerto de Gijón.…<br><b>Categoría:</b> Puertos y costas · <b>Natura 2000 en el municipio:</b> 3 · <b>Especies amenazadas:</b> 39<br><b>Fecha límite (est.):</b> 2027-01-21<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40081' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_91ac3257e96cba063dea25029fe60248.setContent(html_c80a7b9a116bdf70599c7ac67a1f282c);
+            
+        
+
+        geo_json_67458e2cdff293529886f0c6698d7f1c.bindPopup(popup_91ac3257e96cba063dea25029fe60248)
+        ;
+
+        
+    
+    
+            geo_json_67458e2cdff293529886f0c6698d7f1c.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#17becf", "fillColor": "#17becf", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_d9f8683925e9d4cb5d51c18e8358ea9c = L.geoJson(null, {
+                onEachFeature: geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_onEachFeature,
+            
+                style: geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_styler,
+            ...{
+}
+        });
+
+        function geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_add (data) {
+            geo_json_d9f8683925e9d4cb5d51c18e8358ea9c
+                .addData(data);
+        }
+            geo_json_d9f8683925e9d4cb5d51c18e8358ea9c_add({"features": [{"geometry": {"coordinates": [[[[0.0270986, 38.8475893], [0.0316891, 38.8479529], [0.0326457, 38.8548639], [0.0237204, 38.8589485], [0.0251816, 38.8604173], [0.0221838, 38.8618099], [0.0210141, 38.8649568], [0.0216011, 38.8654652], [0.0366139, 38.8601132], [0.0465558, 38.8609354], [0.0479502, 38.8619472], [0.0475957, 38.8635692], [0.054107, 38.8630867], [0.0774629, 38.8565994], [0.0948306, 38.8536845], [0.1078592, 38.8473878], [0.1111709, 38.8479925], [0.1119021, 38.8489096], [0.1110219, 38.8494648], [0.1125669, 38.8487612], [0.113628, 38.8501065], [0.1119976, 38.847671], [0.1159401, 38.8455425], [0.1200437, 38.8449787], [0.1255882, 38.8486797], [0.1206314, 38.8447199], [0.1174582, 38.8451437], [0.1187481, 38.8432638], [0.1170556, 38.8441886], [0.1172895, 38.8424221], [0.1109616, 38.8471852], [0.1093452, 38.8459129], [0.1129741, 38.8440494], [0.1117247, 38.8430223], [0.1152286, 38.8396645], [0.1159739, 38.8398581], [0.1180723, 38.8393668], [0.115994, 38.8392358], [0.1168791, 38.83796], [0.1203604, 38.83684], [0.1213893, 38.8382543], [0.1191107, 38.841962], [0.1209906, 38.842122], [0.120669, 38.8431936], [0.1226172, 38.8444536], [0.1209838, 38.8430352], [0.1220476, 38.8385651], [0.1206443, 38.8360104], [0.1230005, 38.8343732], [0.130095, 38.8324449], [0.1324736, 38.8339828], [0.1324168, 38.8354216], [0.1327334, 38.8340951], [0.1472812, 38.8316532], [0.1507449, 38.8278674], [0.1543762, 38.8277092], [0.1555595, 38.8253927], [0.1593282, 38.8236596], [0.1607448, 38.8206425], [0.1672828, 38.8175411], [0.1665938, 38.8156938], [0.1555386, 38.8055924], [0.141821, 38.8035071], [0.1293699, 38.8032294], [0.1279426, 38.8051145], [0.1226676, 38.8073844], [0.1057281, 38.807963], [0.1058516, 38.8041416], [0.1028349, 38.8013308], [0.1022986, 38.7933319], [0.1032703, 38.7931899], [0.1040165, 38.7685678], [0.1054576, 38.7655217], [0.1082751, 38.7654717], [0.1112294, 38.7699578], [0.1136096, 38.7685546], [0.1188259, 38.7701589], [0.1264062, 38.7668546], [0.1236077, 38.7674997], [0.1214441, 38.7653183], [0.1205968, 38.7601018], [0.1225432, 38.757327], [0.116811, 38.7491358], [0.1076291, 38.7479191], [0.1000124, 38.7492085], [0.0875788, 38.746999], [0.0926013, 38.7515897], [0.0900935, 38.754466], [0.0900723, 38.7614224], [0.0942122, 38.7647362], [0.0946039, 38.7676717], [0.0986319, 38.7727271], [0.1024324, 38.7826171], [0.0999352, 38.7839537], [0.0961588, 38.7895011], [0.0766878, 38.7937703], [0.0727876, 38.7935801], [0.0712781, 38.7999364], [0.062314, 38.8139392], [0.0512747, 38.8213094], [0.0471776, 38.8223068], [0.0365275, 38.8146288], [0.0359119, 38.8170625], [0.036985, 38.8182698], [0.0336082, 38.8194979], [0.0368121, 38.8225631], [0.0399665, 38.8289815], [0.0369635, 38.8339433], [0.0373042, 38.8363523], [0.0356948, 38.8373426], [0.0361186, 38.8400941], [0.0385138, 38.8416171], [0.0390959, 38.8443736], [0.0310533, 38.841217], [0.0305571, 38.8399197], [0.032045, 38.838122], [0.0307627, 38.8371225], [0.0311219, 38.8358687], [0.0272781, 38.8358394], [0.0221766, 38.8382119], [0.024107, 38.8414465], [0.0234431, 38.843117], [0.0209672, 38.8441746], [0.0270986, 38.8475893]]], [[[-0.0443291, 38.8441077], [-0.0408751, 38.8521062], [-0.0417486, 38.8562822], [-0.0336701, 38.8572141], [-0.0270667, 38.8615038], [-0.0282536, 38.8676847], [-0.0247343, 38.8725033], [-0.027069, 38.8749548], [-0.0277684, 38.8738298], [-0.0296259, 38.874447], [-0.0326285, 38.8792079], [-0.0357938, 38.8801242], [-0.037828, 38.8843416], [-0.0356491, 38.8868529], [-0.034322, 38.887053], [-0.0355738, 38.8867896], [-0.0350177, 38.8853446], [-0.026963, 38.8795533], [-0.0132708, 38.8717783], [-0.0074556, 38.8704716], [-0.006245, 38.8718124], [-0.0069934, 38.8727412], [-0.0061022, 38.8719417], [-0.0065562, 38.8701359], [0.0006574, 38.8677575], [0.0025884, 38.8677733], [0.0025734, 38.8690298], [0.0030236, 38.8678372], [0.0075309, 38.8666997], [0.0093739, 38.8682784], [0.0086043, 38.8668472], [0.0108405, 38.8656251], [0.0097367, 38.8610815], [-0.0038045, 38.8654178], [-0.021803, 38.868299], [-0.017572, 38.854044], [-0.0228458, 38.8448105], [-0.0302832, 38.8448332], [-0.0405907, 38.8393127], [-0.0443291, 38.8441077]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_d9f8683925e9d4cb5d51c18e8358ea9c.bindTooltip(
+                `<div>
+                     BOE-B-2026-39977 · Puertos y costas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_e3b50b3cc574b67cda48138dcb9d8f78 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_a740ba1f032180cdbf6d5ce09c174844 = $(`<div id="html_a740ba1f032180cdbf6d5ce09c174844" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-39977</b><br>Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Denia (Alicante).…<br><b>Categoría:</b> Puertos y costas · <b>Natura 2000 en el municipio:</b> 0 · <b>Especies amenazadas:</b> 39<br><b>Fecha límite (est.):</b> 2027-01-05<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39977' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_e3b50b3cc574b67cda48138dcb9d8f78.setContent(html_a740ba1f032180cdbf6d5ce09c174844);
+            
+        
+
+        geo_json_d9f8683925e9d4cb5d51c18e8358ea9c.bindPopup(popup_e3b50b3cc574b67cda48138dcb9d8f78)
+        ;
+
+        
+    
+    
+            geo_json_d9f8683925e9d4cb5d51c18e8358ea9c.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_9776f7b279f98f8953992e3c6445443a_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#17becf", "fillColor": "#17becf", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_9776f7b279f98f8953992e3c6445443a_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_9776f7b279f98f8953992e3c6445443a = L.geoJson(null, {
+                onEachFeature: geo_json_9776f7b279f98f8953992e3c6445443a_onEachFeature,
+            
+                style: geo_json_9776f7b279f98f8953992e3c6445443a_styler,
+            ...{
+}
+        });
+
+        function geo_json_9776f7b279f98f8953992e3c6445443a_add (data) {
+            geo_json_9776f7b279f98f8953992e3c6445443a
+                .addData(data);
+        }
+            geo_json_9776f7b279f98f8953992e3c6445443a_add({"features": [{"geometry": {"coordinates": [[[[-6.0326955, 37.3002036], [-6.0317473, 37.3094546], [-6.0219649, 37.3167241], [-6.0182404, 37.3175311], [-6.0140044, 37.3148549], [-6.0185868, 37.3120889], [-6.0300944, 37.300874], [-6.0326955, 37.3002036]]], [[[-6.0280639, 37.4426681], [-6.02365, 37.446151], [-6.0198496, 37.4443831], [-6.0086173, 37.4429937], [-6.0004908, 37.4483363], [-5.9911011, 37.4471407], [-5.9859553, 37.4497138], [-5.9772007, 37.4494032], [-5.9500751, 37.4529579], [-5.9299224, 37.4486028], [-5.9181339, 37.4480025], [-5.9048354, 37.4431311], [-5.8910174, 37.4311707], [-5.8761174, 37.4150269], [-5.8720503, 37.4070342], [-5.8664772, 37.402475], [-5.8597481, 37.4001691], [-5.8530592, 37.3998082], [-5.8505988, 37.397768], [-5.8403456, 37.3954288], [-5.8195185, 37.398117], [-5.8192842, 37.3903553], [-5.8422338, 37.3871116], [-5.8474991, 37.3880842], [-5.8867897, 37.3872752], [-5.9042659, 37.3771968], [-5.9087634, 37.3775818], [-5.9117224, 37.3752653], [-5.9459148, 37.3669936], [-5.9484204, 37.3655345], [-5.9404884, 37.3642002], [-5.938588, 37.362076], [-5.9403413, 37.3572478], [-5.9571743, 37.3348694], [-5.9586862, 37.3288216], [-5.9641977, 37.3232051], [-5.9648427, 37.3194899], [-5.9690314, 37.3130011], [-5.9994827, 37.3193329], [-6.0030865, 37.3203047], [-6.0054885, 37.3250913], [-6.0215801, 37.337539], [-6.0226614, 37.3448098], [-6.0224078, 37.3621252], [-6.0220417, 37.3673516], [-6.0194528, 37.3712021], [-6.0223177, 37.3750754], [-6.0218361, 37.3799533], [-6.0246407, 37.3856843], [-6.0248113, 37.391897], [-6.0191983, 37.3969512], [-6.0173422, 37.4002334], [-6.0198304, 37.4015022], [-6.0192158, 37.403831], [-6.015635, 37.4052597], [-6.0123064, 37.4157786], [-6.005172, 37.4167532], [-6.0000061, 37.4197858], [-5.9960093, 37.4201304], [-5.9952459, 37.4225195], [-5.9908796, 37.4243691], [-6.0052732, 37.4317168], [-6.0078517, 37.4345976], [-6.0098092, 37.4419993], [-6.0113314, 37.4430417], [-6.0140652, 37.4396382], [-6.0123682, 37.421832], [-6.0163892, 37.4195579], [-6.0200954, 37.420139], [-6.0223597, 37.4222255], [-6.0243381, 37.4323656], [-6.0282573, 37.4376534], [-6.0280639, 37.4426681]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_9776f7b279f98f8953992e3c6445443a.bindTooltip(
+                `<div>
+                     BOE-B-2026-39853 · Puertos y costas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_9917ad692680a50ab1dbd4cf5fee8c3e = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_4d76e60a5b201a7f3e8bc312cf8cee97 = $(`<div id="html_4d76e60a5b201a7f3e8bc312cf8cee97" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-39853</b><br>Anuncio de la Autoridad Portuaria de Sevilla de información pública de la solicitud presentada por Círculo Mercantil e Industrial de Sevilla. Expediente Concesión E408.…<br><b>Categoría:</b> Puertos y costas · <b>Natura 2000 en el municipio:</b> 0 · <b>Especies amenazadas:</b> 33<br><b>Fecha límite (est.):</b> 2027-01-04<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39853' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_9917ad692680a50ab1dbd4cf5fee8c3e.setContent(html_4d76e60a5b201a7f3e8bc312cf8cee97);
+            
+        
+
+        geo_json_9776f7b279f98f8953992e3c6445443a.bindPopup(popup_9917ad692680a50ab1dbd4cf5fee8c3e)
+        ;
+
+        
+    
+    
+            geo_json_9776f7b279f98f8953992e3c6445443a.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_8d14d56af129d4aacbde1738fb9eb363_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#2ca02c", "fillColor": "#2ca02c", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_8d14d56af129d4aacbde1738fb9eb363_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_8d14d56af129d4aacbde1738fb9eb363 = L.geoJson(null, {
+                onEachFeature: geo_json_8d14d56af129d4aacbde1738fb9eb363_onEachFeature,
+            
+                style: geo_json_8d14d56af129d4aacbde1738fb9eb363_styler,
+            ...{
+}
+        });
+
+        function geo_json_8d14d56af129d4aacbde1738fb9eb363_add (data) {
+            geo_json_8d14d56af129d4aacbde1738fb9eb363
+                .addData(data);
+        }
+            geo_json_8d14d56af129d4aacbde1738fb9eb363_add({"features": [{"geometry": {"coordinates": [[[[-2.6572109, 38.3899573], [-2.6463946, 38.409896], [-2.6436209, 38.4171964], [-2.6282886, 38.4226013], [-2.6256266, 38.4255848], [-2.6110749, 38.4322606], [-2.6085169, 38.4349106], [-2.609506, 38.4384376], [-2.6072674, 38.4433957], [-2.6026365, 38.4457052], [-2.6018897, 38.4481089], [-2.5955472, 38.4530799], [-2.5933209, 38.4576503], [-2.6000816, 38.4702993], [-2.5958062, 38.4783503], [-2.5868539, 38.4840327], [-2.5904073, 38.4902454], [-2.5909035, 38.4957264], [-2.5942747, 38.4978018], [-2.6043172, 38.5109485], [-2.6039392, 38.5129389], [-2.5997412, 38.5129157], [-2.5917461, 38.5106695], [-2.586581, 38.507299], [-2.5851251, 38.5034744], [-2.5791256, 38.5033974], [-2.5775713, 38.5008069], [-2.5691679, 38.4945453], [-2.5666241, 38.4904664], [-2.5726031, 38.4877037], [-2.5724619, 38.4852509], [-2.575716, 38.4828936], [-2.5750702, 38.4792759], [-2.5768313, 38.4764992], [-2.5733147, 38.4682766], [-2.5695806, 38.4654858], [-2.5664468, 38.4605087], [-2.5675624, 38.4583605], [-2.5666196, 38.4546426], [-2.570067, 38.447984], [-2.5692022, 38.4411455], [-2.5754297, 38.4356538], [-2.5745999, 38.430631], [-2.5779055, 38.4260605], [-2.5714233, 38.4125084], [-2.5605471, 38.4110308], [-2.558098, 38.4088307], [-2.5591745, 38.4041098], [-2.5575372, 38.4036988], [-2.5502793, 38.4031511], [-2.5447987, 38.4054837], [-2.5342474, 38.4055093], [-2.5295591, 38.4041279], [-2.5224523, 38.4048796], [-2.5185247, 38.4032412], [-2.5162607, 38.3996937], [-2.5118325, 38.3994714], [-2.506527, 38.3962763], [-2.4985717, 38.3962518], [-2.4942293, 38.394767], [-2.4869244, 38.3979947], [-2.4825598, 38.3971432], [-2.4822184, 38.3950284], [-2.4844828, 38.3934006], [-2.4815885, 38.3931822], [-2.4852141, 38.3847125], [-2.4862615, 38.3847068], [-2.4878122, 38.3799066], [-2.4895131, 38.3785091], [-2.4913546, 38.3738849], [-2.4906693, 38.3731122], [-2.4921577, 38.3720139], [-2.4890762, 38.3653035], [-2.4909143, 38.3632759], [-2.4882322, 38.361632], [-2.4860344, 38.3541345], [-2.4780011, 38.3486639], [-2.480173, 38.3368417], [-2.479262, 38.335656], [-2.4807737, 38.3344562], [-2.4804042, 38.3301557], [-2.4791393, 38.3288603], [-2.480873, 38.3254353], [-2.4800874, 38.3243132], [-2.4847549, 38.320153], [-2.4846665, 38.3165117], [-2.4832034, 38.3157381], [-2.4946276, 38.3070918], [-2.5028541, 38.3100018], [-2.5089999, 38.3095048], [-2.5141012, 38.3112203], [-2.516417, 38.3104367], [-2.5200088, 38.3069816], [-2.5226899, 38.3062895], [-2.5288815, 38.2952111], [-2.5366188, 38.2888699], [-2.539016, 38.2877347], [-2.5424593, 38.2893073], [-2.5413825, 38.284211], [-2.5444237, 38.2806539], [-2.5559556, 38.2777147], [-2.5623476, 38.2851379], [-2.5611743, 38.2881617], [-2.5625383, 38.2914023], [-2.5685283, 38.2936774], [-2.5704599, 38.297686], [-2.5724762, 38.2990362], [-2.5699478, 38.3011089], [-2.5693511, 38.3033509], [-2.5732541, 38.3086554], [-2.5735408, 38.3123966], [-2.5832149, 38.3148915], [-2.5866405, 38.3179407], [-2.5904831, 38.3181343], [-2.5918557, 38.3302788], [-2.5998217, 38.3339019], [-2.5966981, 38.3379648], [-2.5957979, 38.343396], [-2.6014061, 38.3432528], [-2.6056435, 38.344736], [-2.6140399, 38.3517571], [-2.6172889, 38.3584546], [-2.623566, 38.3597454], [-2.6274448, 38.362218], [-2.6262573, 38.3660625], [-2.6269217, 38.3703723], [-2.6382129, 38.3742015], [-2.6392112, 38.376025], [-2.6375035, 38.3786604], [-2.6380713, 38.3841324], [-2.6407326, 38.3854383], [-2.6450808, 38.3906694], [-2.6463956, 38.3910879], [-2.6490678, 38.3878966], [-2.6546335, 38.3877689], [-2.6572109, 38.3899573]]], [[[-2.8081936, 38.4972018], [-2.8072732, 38.5025896], [-2.805184, 38.5032801], [-2.8003769, 38.4996761], [-2.801846, 38.5034547], [-2.7998356, 38.5046138], [-2.7960023, 38.5014529], [-2.7924205, 38.5026813], [-2.7914884, 38.503725], [-2.7935628, 38.5082709], [-2.7869047, 38.5101064], [-2.7857174, 38.5120779], [-2.7874048, 38.5155327], [-2.7842524, 38.5148059], [-2.782156, 38.5100886], [-2.7774601, 38.5078358], [-2.7723114, 38.5001655], [-2.7683654, 38.4968233], [-2.762687, 38.4730111], [-2.7647182, 38.4724024], [-2.768743, 38.4757269], [-2.7700182, 38.4784781], [-2.7709523, 38.4767857], [-2.7795072, 38.4761352], [-2.7869476, 38.472373], [-2.8011141, 38.4860512], [-2.8027498, 38.4916954], [-2.8081936, 38.4972018]]]], "type": "MultiPolygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_8d14d56af129d4aacbde1738fb9eb363.bindTooltip(
+                `<div>
+                     BOE-B-2026-39968 · Hidráulica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_b56ce03415d5275bbe33f184abc1548a = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_92b2738600282ae733350c2eb68da756 = $(`<div id="html_92b2738600282ae733350c2eb68da756" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-39968</b><br>Anuncio de la Confederación Hidrográfica del Guadalquivir por el que se somete a información pública la solicitud de aprovechamiento de pastos en el Dominio Público Hidráulico del Embalse de Siles, en ambas márgenes (parte de la parcela 23082A005006300000ZS), término municipal de Siles (Jaén). Refer…<br><b>Categoría:</b> Hidráulica · <b>Natura 2000 en el municipio:</b> 0 · <b>Especies amenazadas:</b> 27<br><b>Fecha límite (est.):</b> 2027-01-05<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39968' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_b56ce03415d5275bbe33f184abc1548a.setContent(html_92b2738600282ae733350c2eb68da756);
+            
+        
+
+        geo_json_8d14d56af129d4aacbde1738fb9eb363.bindPopup(popup_b56ce03415d5275bbe33f184abc1548a)
+        ;
+
+        
+    
+    
+            geo_json_8d14d56af129d4aacbde1738fb9eb363.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+        function geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#17becf", "fillColor": "#17becf", "fillOpacity": 0.25, "weight": 2};
+            }
+        }
+
+        function geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_onEachFeature(feature, layer) {
+            (function propagate(parent){
+                if (typeof parent.eachLayer !== "function") {return;}
+                parent.eachLayer(function (child) {
+                    if (child.feature === undefined) { child.feature = feature; }
+                    propagate(child);
+                })
+            })(layer)
+
+            layer.on({
+            });
+        };
+        var geo_json_ef0ea89402a4b95c47ce70cb4333c5f8 = L.geoJson(null, {
+                onEachFeature: geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_onEachFeature,
+            
+                style: geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_styler,
+            ...{
+}
+        });
+
+        function geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_add (data) {
+            geo_json_ef0ea89402a4b95c47ce70cb4333c5f8
+                .addData(data);
+        }
+            geo_json_ef0ea89402a4b95c47ce70cb4333c5f8_add({"features": [{"geometry": {"coordinates": [[[0.0038464, 38.8526898], [0.0209672, 38.8441746], [0.0270986, 38.8475893], [0.0316891, 38.8479529], [0.0326457, 38.8548639], [0.0237204, 38.8589485], [0.0251816, 38.8604173], [0.0221838, 38.8618099], [0.0210141, 38.8649568], [0.0168385, 38.8636313], [0.0108405, 38.8656251], [0.0097367, 38.8610815], [0.0045912, 38.8628032], [0.0045263, 38.8578316], [0.0058186, 38.8564269], [0.0038464, 38.8526898]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_ef0ea89402a4b95c47ce70cb4333c5f8.bindTooltip(
+                `<div>
+                     BOE-B-2026-40096 · Puertos y costas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_3e98b354b0e04517ca23ca280b12ca40 = L.popup({
+  "maxWidth": 420,
+});
+
+        
+            
+                var html_293d4c5a8711243d69657e576448e52f = $(`<div id="html_293d4c5a8711243d69657e576448e52f" style="width: 100.0%; height: 100.0%;"><b>BOE-B-2026-40096</b><br>Anuncio del Servicio Provincial de Costas de Alicante de inicio del periodo de información pública en varios expedientes para determinar posibles derechos concesionales compensatorios según la Disposición Transitoria Primera de la Ley de Costas en el término municipal de Els Poblets (Alicante).…<br><b>Categoría:</b> Puertos y costas · <b>Natura 2000 en el municipio:</b> 0 · <b>Especies amenazadas:</b> 3<br><b>Fecha límite (est.):</b> 2027-01-07<br><a href='https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40096' target='_blank' rel='noopener'>Ver anuncio oficial (BOE)</a></div>`)[0];
+                popup_3e98b354b0e04517ca23ca280b12ca40.setContent(html_293d4c5a8711243d69657e576448e52f);
+            
+        
+
+        geo_json_ef0ea89402a4b95c47ce70cb4333c5f8.bindPopup(popup_3e98b354b0e04517ca23ca280b12ca40)
+        ;
+
+        
+    
+    
+            geo_json_ef0ea89402a4b95c47ce70cb4333c5f8.addTo(feature_group_d8da53a6bee36b403611e57f3e7b2f01);
+        
+    
+            feature_group_d8da53a6bee36b403611e57f3e7b2f01.addTo(map_2e9428d450148537bb10710f4e7da528);
+        
+    
+            var feature_group_7922a41ae68cc78b19c32b51f8de902c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_efa478de4ad64bd88a571781d70f0487 = L.circleMarker(
+                [37.155015473560184, -4.185584064119432],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_efa478de4ad64bd88a571781d70f0487.bindTooltip(
+                `<div>
+                     BOE-B-2026-39980 · Red eléctrica · límite 2027-01-20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e33db78526e3ecd55d54ca41f07f4c6 = L.circleMarker(
+                [39.5630396132414, -1.909715820273766],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_9e33db78526e3ecd55d54ca41f07f4c6.bindTooltip(
+                `<div>
+                     BOE-B-2026-40087 · Transporte · límite 2027-03-04
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bb933753d9ff2bde54828a19670728b = L.circleMarker(
+                [43.500675352531275, -5.682554395659658],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_3bb933753d9ff2bde54828a19670728b.bindTooltip(
+                `<div>
+                     BOE-B-2026-39951 · Puertos y costas · límite 2027-01-05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59b9b32493c1d60b66af56f51cd18496 = L.circleMarker(
+                [43.500675352531275, -5.682554395659658],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_59b9b32493c1d60b66af56f51cd18496.bindTooltip(
+                `<div>
+                     BOE-B-2026-40081 · Puertos y costas · límite 2027-01-21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8f56aa32bd130df4914a767c49996424 = L.circleMarker(
+                [38.82432114697031, 0.07946915393107949],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_8f56aa32bd130df4914a767c49996424.bindTooltip(
+                `<div>
+                     BOE-B-2026-39977 · Puertos y costas · límite 2027-01-05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5cf3fbc10a54da0b07aeb9f3be17067 = L.circleMarker(
+                [37.39223567592596, -5.956852576102376],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_e5cf3fbc10a54da0b07aeb9f3be17067.bindTooltip(
+                `<div>
+                     BOE-B-2026-39853 · Puertos y costas · límite 2027-01-04
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a5a81d34f37a02b1aa3686b19b051efa = L.circleMarker(
+                [38.38150327785512, -2.575814499320071],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_a5a81d34f37a02b1aa3686b19b051efa.bindTooltip(
+                `<div>
+                     BOE-B-2026-39968 · Hidráulica · límite 2027-01-05
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aa987bb0fac91d07a21c621217289716 = L.circleMarker(
+                [38.8547751676974, 0.017967076328395695],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7922a41ae68cc78b19c32b51f8de902c);
+        
+    
+            circle_marker_aa987bb0fac91d07a21c621217289716.bindTooltip(
+                `<div>
+                     BOE-B-2026-40096 · Puertos y costas · límite 2027-01-07
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_7922a41ae68cc78b19c32b51f8de902c.addTo(map_2e9428d450148537bb10710f4e7da528);
+        
+    
+            var layer_control_f543d999fb09901eb8fd0e3a9a0d363f_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_82eec52585af7782d2ee4de26eae71df,
+                },
+                overlays :  {
+                    "Red Natura 2000 en los municipios" : feature_group_541b0e31ee85e7b6a990fdbc260d04f0,
+                    "Municipios del proyecto" : feature_group_d8da53a6bee36b403611e57f3e7b2f01,
+                    "Proyectos" : feature_group_7922a41ae68cc78b19c32b51f8de902c,
+                },
+            };
+            let layer_control_f543d999fb09901eb8fd0e3a9a0d363f = L.control.layers(
+                layer_control_f543d999fb09901eb8fd0e3a9a0d363f_layers.base_layers,
+                layer_control_f543d999fb09901eb8fd0e3a9a0d363f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_2e9428d450148537bb10710f4e7da528);
+
+        
+</script>
+</html>

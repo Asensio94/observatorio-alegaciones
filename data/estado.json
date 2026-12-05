@@ -10660,6 +10660,23 @@
      "misma categoría (fotovoltaica)",
      "coinciden: desarrollos, toledo"
     ]
+   },
+   "resolucion": {
+    "identificador": "BOE-A-2026-25618",
+    "fecha": "2026-12-05",
+    "tipo": "iia",
+    "tipo_etiqueta": "Informe de impacto ambiental",
+    "sentido": "sin_eia",
+    "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+    "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Modificaciones para la planta solar fotovoltaica \"EBISU\", y su infraestructura de evacuación, en las provincias de Toledo y Madrid».",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618",
+    "fuente": "BOE",
+    "puntos": 6,
+    "motivos": [
+     "2 municipio(s) en común",
+     "misma categoría (fotovoltaica)",
+     "coinciden: modificaciones, toledo"
+    ]
    }
   },
   "BOE-B-2026-31570": {
@@ -20550,7 +20567,24 @@
     }
    ],
    "informe": "informes/informe_20261027_20261030.html",
-   "actualizado": "2026-10-30"
+   "actualizado": "2026-10-30",
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-25619",
+    "fecha": "2026-12-05",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "favorable",
+    "sentido_etiqueta": "favorable",
+    "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Naturgy Renovables, SLU, la autorización administrativa previa y la autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en La Luisiana (Sevilla).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25619",
+    "fuente": "BOE",
+    "puntos": 3,
+    "motivos": [
+     "expedientes distintos (AAU/SE/620/2020/N / PEol-FV-257-ALM)",
+     "mismo promotor (NATURGY RENOVABLES, S.L.U)",
+     "misma potencia (55.0 MW)"
+    ]
+   }
   },
   "BOE-B-2026-35252": {
    "identificador": "BOE-B-2026-35252",
@@ -30564,8 +30598,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39853": {
    "identificador": "BOE-B-2026-39853",
@@ -30671,8 +30705,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39951": {
    "identificador": "BOE-B-2026-39951",
@@ -30792,8 +30826,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39954": {
    "identificador": "BOE-B-2026-39954",
@@ -30824,8 +30858,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39955": {
    "identificador": "BOE-B-2026-39955",
@@ -30856,8 +30890,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39968": {
    "identificador": "BOE-B-2026-39968",
@@ -30963,8 +30997,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39974": {
    "identificador": "BOE-B-2026-39974",
@@ -30995,8 +31029,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39977": {
    "identificador": "BOE-B-2026-39977",
@@ -31102,8 +31136,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-39980": {
    "identificador": "BOE-B-2026-39980",
@@ -31220,8 +31254,8 @@
      "class": "Insecta"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04",
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -31354,8 +31388,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-40087": {
    "identificador": "BOE-B-2026-40087",
@@ -31449,8 +31483,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-40089": {
    "identificador": "BOE-B-2026-40089",
@@ -31481,8 +31515,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   },
   "BOE-B-2026-40096": {
    "identificador": "BOE-B-2026-40096",
@@ -31534,11 +31568,18 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261201_20261204.html",
-   "actualizado": "2026-12-04"
+   "informe": "informes/informe_20261202_20261205.html",
+   "actualizado": "2026-12-05"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261202_20261205.html",
+   "desde": "2026-12-02",
+   "hasta": "2026-12-05",
+   "generado": "2026-12-05",
+   "n": 13
+  },
   {
    "fichero": "informes/informe_20261201_20261204.html",
    "desde": "2026-12-01",
@@ -41113,6 +41154,131 @@
    "emparejado_con": "",
    "puntos": 0,
    "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25618": {
+   "identificador": "BOE-A-2026-25618",
+   "fecha": "2026-12-05",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Modificaciones para la planta solar fotovoltaica \"EBISU\", y su infraestructura de evacuación, en las provincias de Toledo y Madrid».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25618",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25618.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "La Torre de Esteban Hambrán",
+    "Casarrubios del Monte",
+    "Cedillo del Condado",
+    "Yuncos",
+    "Illescas",
+    "Ugena",
+    "El Viso de San Juan",
+    "Carranque",
+    "Moraleja de Enmedio",
+    "Fuenlabrada",
+    "Leganés"
+   ],
+   "provincias": [
+    "Toledo",
+    "Madrid"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "BOE-B-2026-31551",
+   "puntos": 6,
+   "motivos": [
+    "2 municipio(s) en común",
+    "misma categoría (fotovoltaica)",
+    "coinciden: modificaciones, toledo"
+   ],
+   "firme": true
+  },
+  "BOE-A-2026-25619": {
+   "identificador": "BOE-A-2026-25619",
+   "fecha": "2026-12-05",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Naturgy Renovables, SLU, la autorización administrativa previa y la autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en La Luisiana (Sevilla).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25619",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25619",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25619.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "La Luisiana",
+    "Écija"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Naturgy Renovables",
+   "potencia_mw": 55.0,
+   "expediente": "AAU/SE/620/2020/N",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-35162",
+   "puntos": 3,
+   "motivos": [
+    "expedientes distintos (AAU/SE/620/2020/N / PEol-FV-257-ALM)",
+    "mismo promotor (NATURGY RENOVABLES, S.L.U)",
+    "misma potencia (55.0 MW)"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25620": {
+   "identificador": "BOE-A-2026-25620",
+   "fecha": "2026-12-05",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se corrigen errores en la de 16 de diciembre de 2025, por la que se otorga a Encina Desarrollos Fotovoltaicos España, SL, la autorización administrativa previa para la instalación fotovoltaica «PSFV Zafiro», de 51 MW de potencia instalada, y su infraestructura de evacuación, en Cabra (Córdoba).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25620",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25620",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25620.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Cabra"
+   ],
+   "provincias": [
+    "Córdoba"
+   ],
+   "plazo_dias": null,
+   "promotor": "Encina Desarrollos Fotovoltaicos España",
+   "potencia_mw": 51.0,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-29192",
+   "puntos": 4,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: cabra, cordoba"
+   ],
    "firme": false
   }
  }
