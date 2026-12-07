@@ -9521,7 +9521,23 @@
     }
    ],
    "informe": "informes/informe_20260925_20260928.html",
-   "actualizado": "2026-09-28"
+   "actualizado": "2026-09-28",
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-25712",
+    "fecha": "2026-12-07",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "favorable",
+    "sentido_etiqueta": "favorable",
+    "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Novasol Invest La Isla, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación La Isla», de 16,5 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «La Isla», de 157,5 MW de potencia instalada, en Alcalá de Guadaíra (Sevilla).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25712",
+    "fuente": "BOE",
+    "puntos": 4,
+    "motivos": [
+     "1 municipio(s) en común",
+     "coinciden: alcala, guadaira, sevilla"
+    ]
+   }
   },
   "BOE-B-2026-30931": {
    "identificador": "BOE-B-2026-30931",
@@ -11701,19 +11717,35 @@
    "informe": "informes/informe_20260930_20261003.html",
    "actualizado": "2026-10-03",
    "resolucion": {
-    "identificador": "BOE-A-2026-23494",
-    "fecha": "2026-11-09",
+    "identificador": "BOE-A-2026-25716",
+    "fecha": "2026-12-07",
     "tipo": "autorizacion",
     "tipo_etiqueta": "Autorización administrativa",
     "sentido": "favorable",
     "sentido_etiqueta": "favorable",
-    "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa y autorización administrativa de construcción para el módulo de almacenamiento de energía por baterías «Agrupación Maira Alpha», de 64,44 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica «Agrupación Maira Alpha», de 165,278 MW de potencia instalada, ubicada en Llano de Bureba (Burgos).",
-    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23494",
+    "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
     "fuente": "BOE",
-    "puntos": 6,
+    "puntos": 7,
     "motivos": [
      "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
-     "misma categoría (fotovoltaica)",
+     "1 municipio(s) en común",
+     "coinciden: briviesca, bureba, burgos, desarrollo"
+    ]
+   },
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-25715",
+    "fecha": "2026-12-07",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "favorable",
+    "sentido_etiqueta": "favorable",
+    "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715",
+    "fuente": "BOE",
+    "puntos": 5,
+    "motivos": [
+     "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
      "coinciden: bureba, burgos, desarrollo, promocion"
     ]
    }
@@ -31388,8 +31420,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261202_20261205.html",
-   "actualizado": "2026-12-05"
+   "informe": "informes/informe_20261204_20261207.html",
+   "actualizado": "2026-12-07"
   },
   "BOE-B-2026-40087": {
    "identificador": "BOE-B-2026-40087",
@@ -31483,8 +31515,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261202_20261205.html",
-   "actualizado": "2026-12-05"
+   "informe": "informes/informe_20261204_20261207.html",
+   "actualizado": "2026-12-07"
   },
   "BOE-B-2026-40089": {
    "identificador": "BOE-B-2026-40089",
@@ -31515,8 +31547,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261202_20261205.html",
-   "actualizado": "2026-12-05"
+   "informe": "informes/informe_20261204_20261207.html",
+   "actualizado": "2026-12-07"
   },
   "BOE-B-2026-40096": {
    "identificador": "BOE-B-2026-40096",
@@ -31568,11 +31600,18 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261202_20261205.html",
-   "actualizado": "2026-12-05"
+   "informe": "informes/informe_20261204_20261207.html",
+   "actualizado": "2026-12-07"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261204_20261207.html",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-07",
+   "generado": "2026-12-07",
+   "n": 4
+  },
   {
    "fichero": "informes/informe_20261202_20261205.html",
    "desde": "2026-12-02",
@@ -41280,6 +41319,194 @@
     "coinciden: cabra, cordoba"
    ],
    "firme": false
+  },
+  "BOE-A-2026-25712": {
+   "identificador": "BOE-A-2026-25712",
+   "fecha": "2026-12-07",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Novasol Invest La Isla, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación La Isla», de 16,5 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «La Isla», de 157,5 MW de potencia instalada, en Alcalá de Guadaíra (Sevilla).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25712",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25712",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25712.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Alcalá de Guadaíra"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Novasol Invest La Isla",
+   "potencia_mw": 157.5,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-30930",
+   "puntos": 4,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: alcala, guadaira, sevilla"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25713": {
+   "identificador": "BOE-A-2026-25713",
+   "fecha": "2026-12-07",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25713",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25713.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "SGIISE/PEol-570",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25714": {
+   "identificador": "BOE-A-2026-25714",
+   "fecha": "2026-12-07",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Canopus, SL, de autorización administrativa previa de la instalación fotovoltaica Canopus, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25714",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25714.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "PFot-696",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "BOE-B-2026-29329",
+   "puntos": 3,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: huesca"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25715": {
+   "identificador": "BOE-A-2026-25715",
+   "fecha": "2026-12-07",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25715",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25715.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Quintanilla San García",
+    "Vallarta de Bureba",
+    "Valluércanes",
+    "Cerezo de Río Tirón",
+    "Pancorbo",
+    "Santa María Ribarredonda"
+   ],
+   "provincias": [
+    "Burgos"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Solaria Promoción y Desarrollo Fotovoltaico",
+   "potencia_mw": 140.127,
+   "expediente": "SGEE/PFot-437",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-31656",
+   "puntos": 5,
+   "motivos": [
+    "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
+    "coinciden: bureba, burgos, desarrollo, promocion"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25716": {
+   "identificador": "BOE-A-2026-25716",
+   "fecha": "2026-12-07",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25716",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25716.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Quintanilla San García",
+    "Vallarta de Bureba",
+    "Briviesca"
+   ],
+   "provincias": [
+    "Burgos"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Solaria Promoción y Desarrollo Fotovoltaico",
+   "potencia_mw": 150.0,
+   "expediente": "SGEE/PFot-438",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-31656",
+   "puntos": 7,
+   "motivos": [
+    "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
+    "1 municipio(s) en común",
+    "coinciden: briviesca, bureba, burgos, desarrollo"
+   ],
+   "firme": true
   }
  }
 }
