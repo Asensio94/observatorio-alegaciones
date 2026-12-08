@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-07T20:56Z",
+ "generated": "2026-12-08T19:40Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -17911,6 +17911,37 @@
     "promoter": "Solaria Promoción y Desarrollo Fotovoltaico",
     "file": "SGEE/PFot-438",
     "paired_with": "BOE-B-2026-31656"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25812",
+   "kind": "resolution",
+   "date": "2026-12-08",
+   "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+   "sites": [
+    {
+     "code": "ES3110005"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Casarrubios del Monte",
+    "El Viso de San Juan"
+   ],
+   "provinces": [
+    "Toledo",
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "obligado a evaluación de impacto ambiental ordinaria",
+   "value": null,
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Fotovoltaicas Globales Ibéricas, SL",
+    "file": null,
+    "paired_with": "BOE-B-2026-32679"
    }
   }
  ]
