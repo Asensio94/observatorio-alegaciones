@@ -11717,20 +11717,21 @@
    "informe": "informes/informe_20260930_20261003.html",
    "actualizado": "2026-10-03",
    "resolucion": {
-    "identificador": "BOE-A-2026-25716",
-    "fecha": "2026-12-07",
+    "identificador": "BOE-A-2026-25914",
+    "fecha": "2026-12-09",
     "tipo": "autorizacion",
     "tipo_etiqueta": "Autorización administrativa",
     "sentido": "favorable",
     "sentido_etiqueta": "favorable",
-    "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
-    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
+    "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías Agrupación Maira Gamma, de 44,998 MW de potencia instalada, para su hibridación con la instalación fotovoltaica Agrupación Maira Gamma, de 140,127 MW de potencia instalada, y su infraestructura de evacuación, en Briviesca (Burgos).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25914",
     "fuente": "BOE",
-    "puntos": 7,
+    "puntos": 8,
     "motivos": [
      "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
      "1 municipio(s) en común",
-     "coinciden: briviesca, bureba, burgos, desarrollo"
+     "misma categoría (fotovoltaica)",
+     "coinciden: briviesca, burgos, desarrollo, promocion"
     ]
    },
    "resolucion_posible": {
@@ -23618,7 +23619,24 @@
     }
    ],
    "informe": "informes/informe_20261106_20261109.html",
-   "actualizado": "2026-11-09"
+   "actualizado": "2026-11-09",
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-25911",
+    "fecha": "2026-12-09",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "favorable",
+    "sentido_etiqueta": "favorable",
+    "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la nueva subestación Zuzones 400 kV, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25911",
+    "fuente": "BOE",
+    "puntos": 5,
+    "motivos": [
+     "mismo promotor (peticionario: Red Eléctrica de España, Sociedad Anónima Unipersonal)",
+     "misma categoría (red_electrica)",
+     "coinciden: burgos"
+    ]
+   }
   },
   "BOE-B-2026-36301": {
    "identificador": "BOE-B-2026-36301",
@@ -31619,9 +31637,370 @@
    ],
    "informe": "informes/informe_20261204_20261207.html",
    "actualizado": "2026-12-07"
+  },
+  "BOE-B-2026-40345": {
+   "identificador": "BOE-B-2026-40345",
+   "fecha": "2026-12-09",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Asturias sobre resolución del Secretario de Estado de Transportes y Movilidad Sostenible, por la que se aprueba el expediente de Información Pública del Estudio Informativo \"Acceso Norte a Oviedo\", clave: EI4-O-0023.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40345",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40345",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-B-2026-40345.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 5,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Asturias"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-25",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261206_20261209.html",
+   "actualizado": "2026-12-09"
+  },
+  "BOE-B-2026-40353": {
+   "identificador": "BOE-B-2026-40353",
+   "fecha": "2026-12-09",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Huelva, por el que se somete a información pública la Solicitud de Autorización Administrativa y Aprobación del Proyecto de Ejecución \"Anexo a los gasoductos Huelva-Sevilla y Desdoblamiento Huelva-Sevilla. 3.ª línea para EM G-1000 de la posición F-02\", en el término municipal de Palos de la Frontera (Huelva). Expediente 182_2026.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40353",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40353",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-B-2026-40353.pdf",
+   "fuente": "BOE",
+   "categoria": "hidrocarburos_gas",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Palos de la Frontera"
+   ],
+   "provincias": [
+    "Huelva",
+    "Sevilla"
+   ],
+   "plazo_dias": 20,
+   "promotor": "ENAGAS TRANSPORTE, S.A.U",
+   "potencia_mw": null,
+   "expediente": "182_2026",
+   "fecha_limite": "2027-01-11",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 26,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Dermochelys coriacea",
+     "vernacular_es": "Baula",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Numenius arquata",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris alpina",
+     "vernacular_es": "Correlimos Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Limosa limosa",
+     "vernacular_es": "Aguja Colinegra",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261206_20261209.html",
+   "actualizado": "2026-12-09"
+  },
+  "BOE-B-2026-40354": {
+   "identificador": "BOE-B-2026-40354",
+   "fecha": "2026-12-09",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca situada en el lugar denominado Porto de Bares, en el término municipal de Mañón (A Coruña).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40354",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40354",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-B-2026-40354.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Mañón"
+   ],
+   "provincias": [
+    "A Coruña"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "CNC12/26/15/0001",
+   "fecha_limite": "2027-01-11",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 40,
+   "n_aves": 29,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Pterodroma madeira",
+     "vernacular_es": "Petrel Freira",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pterodroma hasitata",
+     "vernacular_es": "Diablotín",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Thalassarche chlororhynchos",
+     "vernacular_es": "Albatros Picofino",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Fratercula arctica",
+     "vernacular_es": "Frailecillo Atlántico",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pterodroma deserta",
+     "vernacular_es": "Petrel de las Desertas",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    }
+   ],
+   "informe": "informes/informe_20261206_20261209.html",
+   "actualizado": "2026-12-09"
+  },
+  "BOE-B-2026-40355": {
+   "identificador": "BOE-B-2026-40355",
+   "fecha": "2026-12-09",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca con referencia catastral 002404000NH03C0001ZA, ubicada en la playa de Aguieira, en el término municipal de Porto do Son (A Coruña).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40355",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40355",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-B-2026-40355.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Porto do Son"
+   ],
+   "provincias": [
+    "A Coruña"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "CNC12/24/15/0004",
+   "fecha_limite": "2027-01-11",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 37,
+   "n_aves": 23,
+   "especies_top": [
+    {
+     "scientificName": "Myliobatis aquila",
+     "vernacular_es": "Aguila de mar",
+     "categoria_uicn": "CR",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Geronticus eremita",
+     "vernacular_es": "Ibis eremita",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Fratercula arctica",
+     "vernacular_es": "Frailecillo Atlántico",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Tringa flavipes",
+     "vernacular_es": "\"Patiamarillo Menor, Chorlo Chico\"",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris subruficollis",
+     "vernacular_es": "Correlimos canelo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261206_20261209.html",
+   "actualizado": "2026-12-09"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261206_20261209.html",
+   "desde": "2026-12-06",
+   "hasta": "2026-12-09",
+   "generado": "2026-12-09",
+   "n": 4
+  },
   {
    "fichero": "informes/informe_20261205_20261208.html",
    "desde": "2026-12-05",
@@ -41570,6 +41949,481 @@
     "misma categoría (fotovoltaica)",
     "coinciden: madrid, toledo"
    ],
+   "firme": false
+  },
+  "BOE-A-2026-25903": {
+   "identificador": "BOE-A-2026-25903",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Maia, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Maia, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25903",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25903.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Huesca",
+    "Barcelona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "SGIISE/PEol-577",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25904": {
+   "identificador": "BOE-A-2026-25904",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa y declaración de impacto ambiental del módulo eólico «Almendrales II», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25904",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25904",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25904.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fabara",
+    "Caspe"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.4,
+   "expediente": "PEol-1034",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "caducidad",
+   "sentido_etiqueta": "desistida o archivada",
+   "emparejado_con": "BOE-B-2026-31655",
+   "puntos": 4,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: aragon, zaragoza"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25905": {
+   "identificador": "BOE-A-2026-25905",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa y declaración de impacto ambiental del módulo eólico «Almendrales III», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25905",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25905",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25905.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Mequinenza"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.4,
+   "expediente": "PEol-1035",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "caducidad",
+   "sentido_etiqueta": "desistida o archivada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25906": {
+   "identificador": "BOE-A-2026-25906",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Baten, SL, de autorización administrativa previa de la instalación fotovoltaica Baten, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25906",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25906.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "PFot-698",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "BOE-B-2026-29329",
+   "puntos": 3,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: huesca"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25907": {
+   "identificador": "BOE-A-2026-25907",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energías Renovables de la Región de Murcia, SA, de autorización administrativa previa y autorización administrativa de construcción de la instalación solar fotovoltaica Almendros II, de 27,83 MW de potencia instalada, para su hibridación con el parque eólico existente Almendros II, de 28 MW, y de su infraestructura de evacuación, en la provincia de Murcia.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25907",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25907",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25907.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Jumilla"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "SGIISE/PEol-FV-006",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25908": {
+   "identificador": "BOE-A-2026-25908",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa del módulo eólico «Almendrales I», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25908",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25908",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25908.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Maella",
+    "Fabara"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.4,
+   "expediente": "PEol-1033",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "caducidad",
+   "sentido_etiqueta": "desistida o archivada",
+   "emparejado_con": "BOE-B-2026-31655",
+   "puntos": 4,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: aragon, zaragoza"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25909": {
+   "identificador": "BOE-A-2026-25909",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Bianca, SL, de autorización administrativa previa de la instalación fotovoltaica Bianca, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25909",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25909.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Fraga"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "PFot-697",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "BOE-B-2026-29329",
+   "puntos": 3,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: huesca"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25910": {
+   "identificador": "BOE-A-2026-25910",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Leonis, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Leonis, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25910",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25910.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Lanaja"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "PEol-571",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "parcial",
+   "sentido_etiqueta": "otorgada en parte",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-25911": {
+   "identificador": "BOE-A-2026-25911",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la nueva subestación Zuzones 400 kV, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25911",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25911",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25911.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 2,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Vid",
+    "Barrios"
+   ],
+   "provincias": [
+    "Burgos"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Red Eléctrica de España",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-36300",
+   "puntos": 5,
+   "motivos": [
+    "mismo promotor (peticionario: Red Eléctrica de España, Sociedad Anónima Unipersonal)",
+    "misma categoría (red_electrica)",
+    "coinciden: burgos"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25912": {
+   "identificador": "BOE-A-2026-25912",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica, de doble circuito a 400 kV, de entrada y salida en la subestación Zuzones 400 kV, de la línea Mudarra-Almazán, en Langa de Duero (Soria) y La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25912",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25912",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25912.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 2,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Langa de Duero"
+   ],
+   "provincias": [
+    "Soria",
+    "Burgos"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Red Eléctrica de España",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-29272",
+   "puntos": 6,
+   "motivos": [
+    "mismo promotor (Red Eléctrica de España, Sociedad Anónima Unipersonal)",
+    "misma categoría (red_electrica)",
+    "coinciden: entrada, salida"
+   ],
+   "firme": true
+  },
+  "BOE-A-2026-25913": {
+   "identificador": "BOE-A-2026-25913",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica a 400 kV, de doble circuito, que conectará la subestación de transporte Zuzones 400 kV con la subestación de distribución ST Zuzones, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25913",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25913",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25913.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 2,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Vid",
+    "Barrios"
+   ],
+   "provincias": [
+    "Burgos"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Red Eléctrica de España",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-29329",
+   "puntos": 5,
+   "motivos": [
+    "mismo promotor (Red Eléctrica de España Sociedad Anónima Unipersonal)",
+    "misma categoría (red_electrica)",
+    "coinciden: doble"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-25914": {
+   "identificador": "BOE-A-2026-25914",
+   "fecha": "2026-12-09",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías Agrupación Maira Gamma, de 44,998 MW de potencia instalada, para su hibridación con la instalación fotovoltaica Agrupación Maira Gamma, de 140,127 MW de potencia instalada, y su infraestructura de evacuación, en Briviesca (Burgos).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25914",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25914",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25914.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Briviesca",
+    "Quintanilla San García"
+   ],
+   "provincias": [
+    "Burgos"
+   ],
+   "plazo_dias": 90,
+   "promotor": "Solaria Promoción y Desarrollo Fotovoltaico",
+   "potencia_mw": 150.0,
+   "expediente": "PFot-438",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-31656",
+   "puntos": 8,
+   "motivos": [
+    "mismo promotor (peticionario: «SOLARIA Promoción y Desarrollo Fotovoltaico, S.L.U.»)",
+    "1 municipio(s) en común",
+    "misma categoría (fotovoltaica)",
+    "coinciden: briviesca, burgos, desarrollo, promocion"
+   ],
+   "firme": true
+  },
+  "BOE-B-2026-40375": {
+   "identificador": "BOE-B-2026-40375",
+   "fecha": "2026-12-09",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Resolución TER/.. /2026, de 25 de noviembre de la Dirección General de Energía por la cual se otorga a la empresa Astendong SL., la modificación de la autorización administrativa previa y de construcción y la declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada PSFV Aubals de 9,87 MW sobre terreno en suelo no urbanizable y su infraestructura de evacuación, en los términos municipales de Garcia y Móra la Nova, en la comarca de la Ribera d¿Ebre. (Expediente de la planta autorizada: FUE-2022-02838211; Referencia 02600; Expediente de la modificación: FUE-2026-05021873).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40375",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40375",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-B-2026-40375.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Garcia",
+    "Móra la Nova"
+   ],
+   "provincias": [],
+   "plazo_dias": 60,
+   "promotor": "la empresa Astendong S.L., y en sesión de fecha 8 de julio de 2026 ha informado sobre la modificación del trazado de la línea de evacuación",
+   "potencia_mw": 9.87,
+   "expediente": "FUE-2022-02838211",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
    "firme": false
   }
  }
