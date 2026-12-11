@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-09T22:40Z",
+ "generated": "2026-12-11T00:28Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -18563,6 +18563,304 @@
     "promoter": "la empresa Astendong S.L., y en sesión de fecha 8 de julio de 2026 ha informado sobre la modificación del trazado de la línea de evacuación",
     "file": "FUE-2022-02838211",
     "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25985",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energías Renovables de la Región de Murcia, SA, de autorización administrativa previa y autorización administrativa de construcción de la instalación fotovoltaica Reventones, de 22,918 MW de potencia instalada, para su hibridación con el parque eólico existente Reventones, de 34 MW, y para su infraestructura de evacuación, en la provincia de Murcia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25985",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Jumilla"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "SGIISE/PEol-FV-005",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25986",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Global Shaula, SLU, de autorización administrativa previa del parque eólico Las Viñas, de 85,18 MW, y su infraestructura de evacuación, en las provincias de Palencia y Burgos.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25986",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Espinosa de Cerrato"
+   ],
+   "provinces": [
+    "Palencia",
+    "Burgos"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 85.18,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "Peol-816",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25987",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Menkar, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Menkar, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja y Sariñena (Huesca), y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25987",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Lanaja",
+    "Sariñena"
+   ],
+   "provinces": [
+    "Huesca"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "otorgada en parte",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "PEol-571",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25988",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Mensa, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Mensa, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25988",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Lanaja"
+   ],
+   "provinces": [
+    "Huesca"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "otorgada en parte",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "PEol-571",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25989",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Segin, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para parque eólico Segin, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona, y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Huesca",
+    "Barcelona"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "otorgada en parte",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "SGIISE/PEol-571",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-25990",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Planta Solar OPDE Extremadura 2, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «OPDE Miramundo», de 24,04 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Miramundo», de 49,98 MW de potencia instalada, que conforman una instalación de 50 MW de potencia instalada, en Puerto Real (Cádiz).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25990",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Puerto Real"
+   ],
+   "provinces": [
+    "Cádiz"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Planta Solar OPDE Extremadura 2",
+    "file": "AAU/CA/008/18",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-40458",
+   "kind": "notice",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre Resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Proyecto de Trazado: \"Actuaciones para el desarrollo del plan de acción contra el ruido de la fase II en la autovía M -40 P.K. 23+350 a 46+150. Provincia de Madrid\". de clave 39-M-15090.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40458",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-26",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40459",
+   "kind": "notice",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Aragón sobre aprobación del expediente de información pública y definitivamente el proyecto de trazado de la modificación nº 2 de la obra «Autovía A-68. Tramo: El Burgo de Ebro ¿ Fuentes de Ebro. Provincia de Zaragoza. Clave: 11-Z-4360.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40459",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Zaragoza"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-26",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40475",
+   "kind": "notice",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Demarcación de Costas en Illes Balears, en procedimiento de información pública sobre expedientes de concesión administrativa de bienes de dominio público marítimo-terrestre en tramos de costa de las Islas Baleares.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40475",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Andratx\nAndratx"
+   ],
+   "provinces": [
+    "Illes Balears",
+    "Islas Baleares"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-12",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40479",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «Paso a SF6 en CD 55398 Ur.Suspiro.Moro y cierre en M.T. con LAMT+LSMT 20Kv hacia CD 55388 J.Navarro conductores 47 AL1/8ST-1A y RH5Z1 240AL 18/30 KV, sito en Urbanización Suspiro del Moro», en el término municipal de Otura (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40479",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Otura",
+    "Referencia catastral"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sentido no determinado",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "E-2060",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-40481",
+   "kind": "resolution",
+   "date": "2026-12-10",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Málaga, por la que se declara, en concreto, la utilidad pública del proyecto de la planta solar fotovoltaica denominada \"PSF Ronda3\" y de la línea subterránea de alta tensión 30 kV, para la conexión de la citada planta fotovoltaica con la SET Ronda Promotores FV (220/30KV), en el término municipal de Cañete La Real (Málaga), formulada por Cobra Concesiones, S.L. (expediente CG-870).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40481",
+   "sites": [
+    {
+     "code": "ES6180011"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Cañete La Real",
+    "Superficie a Expropiar",
+    "Longitud Zanja"
+   ],
+   "provinces": [
+    "Málaga"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "CG-870",
+    "paired_with": "BOE-B-2026-31787"
    }
   }
  ]
