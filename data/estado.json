@@ -7755,6 +7755,22 @@
       "tipo": "LIC/ZEC"
      }
     ]
+   },
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-26102",
+    "fecha": "2026-12-11",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "denegada",
+    "sentido_etiqueta": "denegada",
+    "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Filabres Energy, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Filabres, de 153 MW de potencia instalada, y su infraestructura de evacuación, en Tabernas, Tahal, Senés y Lucainena de las Torres (Almería).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26102",
+    "fuente": "BOE",
+    "puntos": 4,
+    "motivos": [
+     "2 municipio(s) en común",
+     "coinciden: almeria"
+    ]
    }
   },
   "BOE-B-2026-30456": {
@@ -31685,8 +31701,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40353": {
    "identificador": "BOE-B-2026-40353",
@@ -31793,8 +31809,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40354": {
    "identificador": "BOE-B-2026-40354",
@@ -31900,8 +31916,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40355": {
    "identificador": "BOE-B-2026-40355",
@@ -32007,8 +32023,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40458": {
    "identificador": "BOE-B-2026-40458",
@@ -32039,8 +32055,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40459": {
    "identificador": "BOE-B-2026-40459",
@@ -32071,8 +32087,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   },
   "BOE-B-2026-40475": {
    "identificador": "BOE-B-2026-40475",
@@ -32108,11 +32124,372 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261208_20261211.html",
-   "actualizado": "2026-12-11"
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
+  },
+  "BOE-B-2026-40558": {
+   "identificador": "BOE-B-2026-40558",
+   "fecha": "2026-12-11",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Motril por la que se somete a información pública la solicitud de concesión administrativa presentada por INDALCEM S.A.U, para la ocupación de una superficie de 2.327 m2 en muelle de las Azucenas del Puerto de Motril.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40558",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40558",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40558.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Motril"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 35,
+   "n_aves": 26,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Puffinus yelkouan",
+     "vernacular_es": "Pardela Mediterránea",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Testudo graeca",
+     "vernacular_es": "Tortuga Mora",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Acrocephalus paludicola",
+     "vernacular_es": "Carricerín Cejudo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
+  },
+  "BOE-B-2026-40560": {
+   "identificador": "BOE-B-2026-40560",
+   "fecha": "2026-12-11",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Motril por el que se somete a información pública la solicitud de concesión administrativa presentada por la mercantil MOEVE COMERCIAL SAU, de instalación de suministro de combustible situada en el Muelle de Poniente del puerto pesquero de Motril.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40560",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40560",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40560.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Motril"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 35,
+   "n_aves": 26,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Puffinus yelkouan",
+     "vernacular_es": "Pardela Mediterránea",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Testudo graeca",
+     "vernacular_es": "Tortuga Mora",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Acrocephalus paludicola",
+     "vernacular_es": "Carricerín Cejudo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
+  },
+  "BOE-B-2026-40563": {
+   "identificador": "BOE-B-2026-40563",
+   "fecha": "2026-12-11",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha sobre información pública de la solicitud de Autorización Administrativa Previa y Declaración de Impacto Ambiental de la Planta Solar Fotovoltaica \"Los Nevados\", de 99,99 MW, de potencia instalada y 140,08 MWp de potencia pico, así como su infraestructura de evacuación, en los términos municipales de Socuéllamos, en la provincia de Ciudad Real, y, Villarrobledo, en la provincia de Albacete, cuyo peticionario es AMR 4 ENERGÍAS RENOVABLES, S.L. [Expediente: PFot-1021].",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40563",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40563",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40563.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Socuéllamos"
+   ],
+   "provincias": [
+    "Ciudad Real",
+    "Albacete"
+   ],
+   "plazo_dias": 30,
+   "promotor": "AMR 4 Energías Renovables, S.L",
+   "potencia_mw": 100.0,
+   "expediente": "PFot-1021",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 19,
+   "n_aves": 13,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Saga pedo",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Caretta caretta",
+     "vernacular_es": "Caguama",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Tetrax tetrax",
+     "vernacular_es": "Sisón",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
+  },
+  "BOE-B-2026-40565": {
+   "identificador": "BOE-B-2026-40565",
+   "fecha": "2026-12-11",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y de autorización administrativa de construcción para las plantas de almacenamiento de energía mediante baterías ALM JULBEN SOLAR, de 61,5 MW, y ALM VADUX SOLAR, de 55 MW, y su infraestructura de evacuación, en el término municipal de la Vall d¿Uixó, provincia de Castellón. Expediente acumulado: SGIISE/ALM-029 AC.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40565",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40565",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40565.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Castellón"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 61.5,
+   "expediente": "20250071",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261209_20261212.html",
+   "actualizado": "2026-12-12"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261209_20261212.html",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-12",
+   "generado": "2026-12-12",
+   "n": 11
+  },
   {
    "fichero": "informes/informe_20261208_20261211.html",
    "desde": "2026-12-08",
@@ -42832,6 +43209,123 @@
     "coinciden: alta, canete, citada, cobra"
    ],
    "firme": true
+  },
+  "BOE-A-2026-26101": {
+   "identificador": "BOE-A-2026-26101",
+   "fecha": "2026-12-11",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Harbour Maestrat 3, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para la instalación fotovoltaica Valentia Edetanotum FV5, de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en Llombai y Catadau (Valencia), y la declaración, en concreto, de utilidad pública.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26101",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26101",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26101.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Montroy",
+    "Real",
+    "Llombai",
+    "Turis",
+    "Carlet",
+    "Tous",
+    "Guadassuar",
+    "Benimodo",
+    "Catadau",
+    "Montroi"
+   ],
+   "provincias": [
+    "València"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 50.4,
+   "expediente": "SGIISE/PFot-524",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-26102": {
+   "identificador": "BOE-A-2026-26102",
+   "fecha": "2026-12-11",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Filabres Energy, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Filabres, de 153 MW de potencia instalada, y su infraestructura de evacuación, en Tabernas, Tahal, Senés y Lucainena de las Torres (Almería).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26102",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26102",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26102.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Tabernas",
+    "Tahal",
+    "Senés",
+    "Lucainena de las Torres"
+   ],
+   "provincias": [
+    "Almería"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Filabres Energy",
+   "potencia_mw": 153.0,
+   "expediente": "SGEE/PEol-232",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "BOE-B-2026-30163",
+   "puntos": 4,
+   "motivos": [
+    "2 municipio(s) en común",
+    "coinciden: almeria"
+   ],
+   "firme": false
+  },
+  "BOE-B-2026-40597": {
+   "identificador": "BOE-B-2026-40597",
+   "fecha": "2026-12-11",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «proyecto de ejecución nueva línea aérea de alta tensión D/C 132 kV a subestación \"Altiplano\" desde LAAT S/C 132 kV \"Baza-Pozo Alcón\"», en el término municipal de Baza (Granada).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40597",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40597",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40597.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 2,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Baza"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
   }
  }
 }

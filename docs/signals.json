@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-11T00:28Z",
+ "generated": "2026-12-12T00:42Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -18861,6 +18861,217 @@
     "promoter": null,
     "file": "CG-870",
     "paired_with": "BOE-B-2026-31787"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26101",
+   "kind": "resolution",
+   "date": "2026-12-11",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Harbour Maestrat 3, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para la instalación fotovoltaica Valentia Edetanotum FV5, de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en Llombai y Catadau (Valencia), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26101",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Montroy",
+    "Real",
+    "Llombai",
+    "Turis",
+    "Carlet",
+    "Tous",
+    "Guadassuar",
+    "Benimodo",
+    "Catadau",
+    "Montroi"
+   ],
+   "provinces": [
+    "València"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 50.4,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "SGIISE/PFot-524",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26102",
+   "kind": "resolution",
+   "date": "2026-12-11",
+   "title": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Filabres Energy, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Filabres, de 153 MW de potencia instalada, y su infraestructura de evacuación, en Tabernas, Tahal, Senés y Lucainena de las Torres (Almería).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26102",
+   "sites": [
+    {
+     "code": "ES6110006"
+    },
+    {
+     "code": "ES6110002"
+    },
+    {
+     "code": "ES6110005"
+    },
+    {
+     "code": "ES6110017"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Tabernas",
+    "Tahal",
+    "Senés",
+    "Lucainena de las Torres"
+   ],
+   "provinces": [
+    "Almería"
+   ],
+   "precision": "parcelas",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 153.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "Filabres Energy",
+    "file": "SGEE/PEol-232",
+    "paired_with": "BOE-B-2026-30163"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40558",
+   "kind": "notice",
+   "date": "2026-12-11",
+   "title": "Anuncio de la Autoridad Portuaria de Motril por la que se somete a información pública la solicitud de concesión administrativa presentada por INDALCEM S.A.U, para la ocupación de una superficie de 2.327 m2 en muelle de las Azucenas del Puerto de Motril.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40558",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Motril"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40560",
+   "kind": "notice",
+   "date": "2026-12-11",
+   "title": "Anuncio de la Autoridad Portuaria de Motril por el que se somete a información pública la solicitud de concesión administrativa presentada por la mercantil MOEVE COMERCIAL SAU, de instalación de suministro de combustible situada en el Muelle de Poniente del puerto pesquero de Motril.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40560",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Motril"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40563",
+   "kind": "notice",
+   "date": "2026-12-11",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha sobre información pública de la solicitud de Autorización Administrativa Previa y Declaración de Impacto Ambiental de la Planta Solar Fotovoltaica \"Los Nevados\", de 99,99 MW, de potencia instalada y 140,08 MWp de potencia pico, así como su infraestructura de evacuación, en los términos municipales de Socuéllamos, en la provincia de Ciudad Real, y, Villarrobledo, en la provincia de Albacete, cuyo peticionario es AMR 4 ENERGÍAS RENOVABLES, S.L. [Expediente: PFot-1021].",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40563",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Socuéllamos"
+   ],
+   "provinces": [
+    "Ciudad Real",
+    "Albacete"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": {
+    "amount": 100.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "AMR 4 Energías Renovables, S.L",
+    "file": "PFot-1021",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40565",
+   "kind": "notice",
+   "date": "2026-12-11",
+   "title": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y de autorización administrativa de construcción para las plantas de almacenamiento de energía mediante baterías ALM JULBEN SOLAR, de 61,5 MW, y ALM VADUX SOLAR, de 55 MW, y su infraestructura de evacuación, en el término municipal de la Vall d¿Uixó, provincia de Castellón. Expediente acumulado: SGIISE/ALM-029 AC.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40565",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Castellón"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": {
+    "amount": 61.5,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "20250071",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40597",
+   "kind": "resolution",
+   "date": "2026-12-11",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «proyecto de ejecución nueva línea aérea de alta tensión D/C 132 kV a subestación \"Altiplano\" desde LAAT S/C 132 kV \"Baza-Pozo Alcón\"», en el término municipal de Baza (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40597",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Baza"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
    }
   }
  ]
