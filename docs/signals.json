@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-12T00:42Z",
+ "generated": "2026-12-12T23:16Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19070,6 +19070,224 @@
    "details": {
     "category": "red_electrica",
     "promoter": null,
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26159",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 3 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Estabilización de la playa de la Torre en Almassora (Castellón)».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26159",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Almassora"
+   ],
+   "provinces": [
+    "Castellón"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": "2023",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26160",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 3 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Regeneración de las playas del Brosquil sur y la Goleta en los términos municipales de Cullera y Tavernes de la Valldigna (Valencia)».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26160",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Cullera",
+    "Tavernes de la Valldigna",
+    "Gandía",
+    "Provincias"
+   ],
+   "provinces": [
+    "València"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": "Cymodocea nodosa",
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26161",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Bajoz Eólica, SLU, modificación de la declaración, en concreto, de utilidad pública, para la instalación solar fotovoltaica San Lorenzo C, de 27,829 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo C, de 28,125 MW, y sus infraestructuras de evacuación, en Castromonte, Torrelobatón y Peñaflor de Hornija (Valladolid).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26161",
+   "sites": [
+    {
+     "code": "ES0000216"
+    },
+    {
+     "code": "ES4140129"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Castromonte",
+    "Torrelobatón",
+    "Peñaflor de Hornija"
+   ],
+   "provinces": [
+    "Valladolid"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 28.125,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "Bajoz Eólica",
+    "file": null,
+    "paired_with": "BOE-B-2026-32682"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26162",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Merak, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Merak, de 42 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Alcubierre",
+    "Lanaja"
+   ],
+   "provinces": [
+    "Huesca"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "PEol-571",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26163",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Rasalas, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Rasalas, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Alcubierre",
+    "Lanaja"
+   ],
+   "provinces": [
+    "Huesca"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "PEol-571",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26164",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción de la modificación de la línea aérea de transporte de energía eléctrica a 400 kV, Compostilla-Herrera, comprendida entre los apoyos T-452 y T-456, en Calahorra de Bohedo, Páramo de Boedo y Herrera de Pisuerga (Palencia), y se declara, en concreto, su utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26164",
+   "sites": [
+    {
+     "code": "ES1110003"
+    },
+    {
+     "code": "ES1110013"
+    },
+    {
+     "code": "ES1120015"
+    },
+    {
+     "code": "ES1110001"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Calahorra de Bohedo",
+    "Páramo de Boedo",
+    "Herrera de Pisuerga"
+   ],
+   "provinces": [
+    "Palencia"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España",
+    "file": null,
+    "paired_with": "BOE-B-2026-28327"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26165",
+   "kind": "resolution",
+   "date": "2026-12-12",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Mulhacén Solar, SLU, la declaración, en concreto, de utilidad pública, para el parque fotovoltaico Mulhacén Solar, y su infraestructura de evacuación, en Numancia de la Sagra y Esquivias (Toledo).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26165",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Numancia de la Sagra",
+    "Esquivias",
+    "La Sagra Alta"
+   ],
+   "provinces": [
+    "Toledo"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 100.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Mulhacén Solar",
     "file": null,
     "paired_with": null
    }
