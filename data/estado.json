@@ -32497,9 +32497,584 @@
    "especies_top": [],
    "informe": "informes/informe_20261209_20261212.html",
    "actualizado": "2026-12-12"
+  },
+  "BOE-B-2026-40878": {
+   "identificador": "BOE-B-2026-40878",
+   "fecha": "2026-12-14",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Baleares por el que se somete a información pública la solicitud de modificación y prórroga de la concesión para la \" Explotación de las instalaciones con destino a servicios de varada y botadura de embarcaciones en los Muelles Comerciales del puerto de Palma\" (GSP-115) de la que es titular Servicios Técnicos Portuarios S.L.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40878",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40878",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40878.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Palma"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000083",
+     "nombre": "Arxipèlag de Cabrera",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5310102",
+     "nombre": "Xorrigo",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5310080",
+     "nombre": "Puigpunyent",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5310042",
+     "nombre": "Avenc d'en Corbera",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 40,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pinna nobilis",
+     "vernacular_es": "Nacra",
+     "categoria_uicn": "CR",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Myliobatis aquila",
+     "vernacular_es": "Aguila de mar",
+     "categoria_uicn": "CR",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Podarcis pityusensis",
+     "vernacular_es": "Lagartija de las Pitiusas",
+     "categoria_uicn": "EN",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Raja radula",
+     "vernacular_es": "Raya áspera",
+     "categoria_uicn": "EN",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Ichthyaetus audouinii",
+     "vernacular_es": "Gaviota de Audouin",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Testudo hermanni",
+     "vernacular_es": "Tortuga Mediterranea",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Caretta caretta",
+     "vernacular_es": "Caguama",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    }
+   ],
+   "informe": "informes/informe_20261212_20261215.html",
+   "actualizado": "2026-12-15"
+  },
+  "BOE-B-2026-40879": {
+   "identificador": "BOE-B-2026-40879",
+   "fecha": "2026-12-14",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de la empresa Astracón Logística, S.L. de concesión demanial para la ocupación de superficie destinada al aparcamiento de camiones y depósito de contenedores en la explanada de La Figar, así como el servicio comercial a prestar en el Puerto de Gijón de: puesta a disposición de grúas y medios mecánicos.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40879",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40879",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40879.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000320",
+     "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES1200047",
+     "nombre": "Yacimientos de Icnitas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1200038",
+     "nombre": "Carbayera de El Tragamón",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Andrena bicolor",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cheilosia morio",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lasioglossum breviventre",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Podiceps auritus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus marmoratus",
+     "vernacular_es": "Tritón Jaspeado",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261212_20261215.html",
+   "actualizado": "2026-12-15"
+  },
+  "BOE-B-2026-40881": {
+   "identificador": "BOE-B-2026-40881",
+   "fecha": "2026-12-14",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha por el que se somete a información pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción de la instalación módulo de baterías Almacenamiento La Sagra 1 de 158,53 MW de potencia instalada, para su hibridación con la Planta Fotovoltaica La Sagra 1 de 195,024 MW de potencia instalada, ubicada en el término municipal de Recas, provincia de Toledo y su infraestructura de evacuación, promovido por NUN SUN POWER, S.L. (Expediente: PFot-ALM-433).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40881",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40881",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40881.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Recas",
+    "Bargas",
+    "Camarenilla",
+    "Yunclillos"
+   ],
+   "provincias": [
+    "Toledo"
+   ],
+   "plazo_dias": 15,
+   "promotor": "NUN SUN POWER, S.L",
+   "potencia_mw": 195.024,
+   "expediente": "PFot-ALM-433",
+   "fecha_limite": "2027-01-07",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 22,
+   "n_aves": 12,
+   "especies_top": [
+    {
+     "scientificName": "Hemicycla eurythyra",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Potomida littoralis",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Unio delphinus",
+     "vernacular_es": "Náyade delfín",
+     "categoria_uicn": "EN",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Falco vespertinus",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261212_20261215.html",
+   "actualizado": "2026-12-15"
+  },
+  "BOE-B-2026-40900": {
+   "identificador": "BOE-B-2026-40900",
+   "fecha": "2026-12-14",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de concesión de aguas subterráneas, con destino a uso Abastecimiento – Fuera de núcleos urbanos – Otros usos domésticos distintos del consumo humano y Regadío de poco consumo de agua (riego de jardines o asimilable), mediante una toma, en el término municipal de Torredonjimeno (Jaén). Expediente 3269/2018-JA.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40900",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40900",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40900.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Torredonjimeno"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "3269/2018-JA",
+   "fecha_limite": "2027-01-14",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 8,
+   "n_aves": 5,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Erinaceus europaeus",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lutra lutra",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Tetrax tetrax",
+     "vernacular_es": "Sisón",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261212_20261215.html",
+   "actualizado": "2026-12-15"
+  },
+  "BOE-B-2026-40905": {
+   "identificador": "BOE-B-2026-40905",
+   "fecha": "2026-12-14",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà III, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Montoliu de Segarra y Talavera, en la comarca de La Segarra, y Llorac, en la comarca de La Conca de Barberà (exp. FUE-2020-01814439).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40905",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40905",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40905.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Montoliu de Segarra",
+    "Talavera",
+    "TI Clase CTE"
+   ],
+   "provincias": [
+    "Lleida"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 45.0,
+   "expediente": "FUE-2020-01814439",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "TI Clase CTE"
+   ],
+   "natura": [],
+   "n_especies": 13,
+   "n_aves": 4,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Cerambyx cerdo",
+     "vernacular_es": "Gran capricornio de las encinas",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pyrgus malvoides",
+     "vernacular_es": "Ajedrezada Menor",
+     "categoria_uicn": "NT",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Caprimulgus ruficollis",
+     "vernacular_es": "Chotacabras Pardo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Barbastella barbastellus",
+     "vernacular_es": "Barbastela",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Arvicola sapidus",
+     "vernacular_es": "Rata de Agua",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261212_20261215.html",
+   "actualizado": "2026-12-15",
+   "footprint": {
+    "version": 6,
+    "status": "ok",
+    "public_domain": 0,
+    "n_parcels": 191,
+    "n_matched": 191,
+    "foral": 0,
+    "declared_m2": {
+     "expropriation": 0,
+     "easement": 3009,
+     "temporary": 71274
+    },
+    "parcels_m2": 4553926,
+    "catastro_date": "2026-08-21",
+    "geojson": "datos/footprints/BOE-B-2026-40905.geojson",
+    "natura": []
+   }
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261212_20261215.html",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-15",
+   "generado": "2026-12-15",
+   "n": 5
+  },
   {
    "fichero": "informes/informe_20261209_20261212.html",
    "desde": "2026-12-09",
@@ -43598,6 +44173,46 @@
    "emparejado_con": "",
    "puntos": 0,
    "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-26222": {
+   "identificador": "BOE-A-2026-26222",
+   "fecha": "2026-12-14",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Hornija Eólica, SLU, modificación de la declaración, en concreto, de utilidad pública, para la instalación solar fotovoltaica San Lorenzo D, de 34,377 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo D, de 33,75 MW, y sus infraestructuras de evacuación, en Castromonte, Torrelobatón y Peñaflor de Hornija (Valladolid).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26222",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26222",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-A-2026-26222.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Castromonte",
+    "Torrelobatón",
+    "Peñaflor de Hornija"
+   ],
+   "provincias": [
+    "Valladolid"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Hornija Eólica",
+   "potencia_mw": 34.377,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-32682",
+   "puntos": 5,
+   "motivos": [
+    "1 municipio(s) en común",
+    "misma categoría (eolica)",
+    "coinciden: castromonte, valladolid"
+   ],
    "firme": false
   }
  }

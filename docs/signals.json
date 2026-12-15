@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-12T23:16Z",
+ "generated": "2026-12-15T03:58Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19290,6 +19290,198 @@
     "promoter": "Mulhacén Solar",
     "file": null,
     "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26222",
+   "kind": "resolution",
+   "date": "2026-12-14",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Hornija Eólica, SLU, modificación de la declaración, en concreto, de utilidad pública, para la instalación solar fotovoltaica San Lorenzo D, de 34,377 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo D, de 33,75 MW, y sus infraestructuras de evacuación, en Castromonte, Torrelobatón y Peñaflor de Hornija (Valladolid).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26222",
+   "sites": [
+    {
+     "code": "ES0000216"
+    },
+    {
+     "code": "ES4140129"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Castromonte",
+    "Torrelobatón",
+    "Peñaflor de Hornija"
+   ],
+   "provinces": [
+    "Valladolid"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 34.377,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "Hornija Eólica",
+    "file": null,
+    "paired_with": "BOE-B-2026-32682"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40878",
+   "kind": "notice",
+   "date": "2026-12-14",
+   "title": "Anuncio de la Autoridad Portuaria de Baleares por el que se somete a información pública la solicitud de modificación y prórroga de la concesión para la \" Explotación de las instalaciones con destino a servicios de varada y botadura de embarcaciones en los Muelles Comerciales del puerto de Palma\" (GSP-115) de la que es titular Servicios Técnicos Portuarios S.L.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40878",
+   "sites": [
+    {
+     "code": "ES0000083"
+    },
+    {
+     "code": "ES5310102"
+    },
+    {
+     "code": "ES5310080"
+    },
+    {
+     "code": "ES5310042"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Palma"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40879",
+   "kind": "notice",
+   "date": "2026-12-14",
+   "title": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de la empresa Astracón Logística, S.L. de concesión demanial para la ocupación de superficie destinada al aparcamiento de camiones y depósito de contenedores en la explanada de La Figar, así como el servicio comercial a prestar en el Puerto de Gijón de: puesta a disposición de grúas y medios mecánicos.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40879",
+   "sites": [
+    {
+     "code": "ES0000320"
+    },
+    {
+     "code": "ES1200047"
+    },
+    {
+     "code": "ES1200038"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Gijón"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40881",
+   "kind": "notice",
+   "date": "2026-12-14",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha por el que se somete a información pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción de la instalación módulo de baterías Almacenamiento La Sagra 1 de 158,53 MW de potencia instalada, para su hibridación con la Planta Fotovoltaica La Sagra 1 de 195,024 MW de potencia instalada, ubicada en el término municipal de Recas, provincia de Toledo y su infraestructura de evacuación, promovido por NUN SUN POWER, S.L. (Expediente: PFot-ALM-433).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40881",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Recas",
+    "Bargas",
+    "Camarenilla",
+    "Yunclillos"
+   ],
+   "provinces": [
+    "Toledo"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-07",
+   "status": null,
+   "value": {
+    "amount": 195.024,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "NUN SUN POWER, S.L",
+    "file": "PFot-ALM-433",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40900",
+   "kind": "notice",
+   "date": "2026-12-14",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de concesión de aguas subterráneas, con destino a uso Abastecimiento – Fuera de núcleos urbanos – Otros usos domésticos distintos del consumo humano y Regadío de poco consumo de agua (riego de jardines o asimilable), mediante una toma, en el término municipal de Torredonjimeno (Jaén). Expediente 3269/2018-JA.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40900",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Torredonjimeno"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-14",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "3269/2018-JA",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-40905",
+   "kind": "notice",
+   "date": "2026-12-14",
+   "title": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà III, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Montoliu de Segarra y Talavera, en la comarca de La Segarra, y Llorac, en la comarca de La Conca de Barberà (exp. FUE-2020-01814439).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40905",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Montoliu de Segarra",
+    "Talavera",
+    "TI Clase CTE"
+   ],
+   "provinces": [
+    "Lleida"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-28",
+   "status": null,
+   "value": {
+    "amount": 45.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "FUE-2020-01814439",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
    }
   }
  ]
