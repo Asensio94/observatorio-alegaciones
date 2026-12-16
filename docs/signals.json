@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-16T03:06Z",
+ "generated": "2026-12-16T18:12Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19846,6 +19846,56 @@
     "promoter": null,
     "file": null,
     "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-41228",
+   "kind": "notice",
+   "date": "2026-12-16",
+   "title": "Anuncio de la Dependencia de Industria y Energía de la Subdelegación del Gobierno en Cuenca, por el que se somete al trámite de Información Pública la Solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del proyecto de ampliación de la subestación eléctrica Belinchón 400 kV, mediante el equipamiento de dos nuevas posiciones de línea denominadas Montalbanejo 1 y Olmedilla 1, en las calles 5 y 6 respectivamente; que incluye la reconfiguración de las llegadas de línea existentes en las calles 3 y 4; sita en el término municipal de Belinchón (provincia de Cuenca), y cuyo titular es Red Eléctrica de España, Sociedad Anónima Unipersonal. (REE).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41228",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Belinchón"
+   ],
+   "provinces": [
+    "Cuenca"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-01",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": null,
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41235",
+   "kind": "notice",
+   "date": "2026-12-16",
+   "title": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca con referencia catastral 002403800NH03C0001UA, ubicada en la playa de Aguieira, en el término municipal de Porto do Son (A Coruña).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41235",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Porto do Son"
+   ],
+   "provinces": [
+    "A Coruña"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-18",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "CNC12/24/15/0005",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
    }
   }
  ]
