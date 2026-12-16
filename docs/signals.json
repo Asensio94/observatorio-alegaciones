@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-15T03:58Z",
+ "generated": "2026-12-16T03:06Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19482,6 +19482,370 @@
     "promoter": null,
     "file": "FUE-2020-01814439",
     "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26344",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Iberdrola Renovables Castilla-La Mancha, SA, de autorización administrativa previa y autorización administrativa de construcción del módulo de generación fotovoltaica Cuesta Colorada de 40,925 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con el parque eólico existente Cuesta Colorada, de 49,5 MW de potencia instalada, en la provincia de Cuenca.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26344",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Vara del Rey",
+    "Sisante",
+    "Tébar",
+    "Atalaya del Cañavate"
+   ],
+   "provinces": [
+    "Cuenca"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 50.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "PEol-FV-009",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26345",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la ampliación de la subestación Beariz, en el parque de 400 kV, mediante la instalación de un compensador síncrono y su posición asociada, en Beariz (Ourense).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26345",
+   "sites": [
+    {
+     "code": "ES5110012"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Beariz"
+   ],
+   "provinces": [
+    "Ourense"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España",
+    "file": null,
+    "paired_with": "BOE-B-2026-33266"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26346",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la modificación de la línea aérea de transporte de energía eléctrica a 400 kV, doble circuito, denominada Castejón-Muruarte 1 y 2, entre los apoyos T-88 y T-92, en Tafalla (Navarra).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26346",
+   "sites": [
+    {
+     "code": "ES0000182"
+    },
+    {
+     "code": "ES2410030"
+    },
+    {
+     "code": "ES2410084"
+    },
+    {
+     "code": "ES0000183"
+    },
+    {
+     "code": "ES0000181"
+    },
+    {
+     "code": "ES2430082"
+    },
+    {
+     "code": "ES5130040"
+    },
+    {
+     "code": "ES0000021"
+    },
+    {
+     "code": "ES2410073"
+    },
+    {
+     "code": "ES5130017"
+    },
+    {
+     "code": "ES5130013"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Tafalla"
+   ],
+   "provinces": [
+    "Navarra"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España",
+    "file": null,
+    "paired_with": "BOE-B-2026-29329"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26347",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Green Capital Development 93, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para la instalación fotovoltaica La Rambla, de 93,42 MW de potencia instalada, y su infraestructura de evacuación, en Sorbas, Lucainena de las Torres, Lubrín, Bédar y Antas (Almería).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26347",
+   "sites": [
+    {
+     "code": "ES6110006"
+    },
+    {
+     "code": "ES6110002"
+    },
+    {
+     "code": "ES6110005"
+    },
+    {
+     "code": "ES6110017"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Lucainena de las Torres",
+    "Sorbas",
+    "Bédar",
+    "Los Gallardos",
+    "Antas",
+    "Lubrín"
+   ],
+   "provinces": [
+    "Almería"
+   ],
+   "precision": "parcelas",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 263.376,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": "SGIISE/PFot-040",
+    "paired_with": "BOE-B-2026-30163"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26348",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Green Capital Development 159, SLU, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Peregiles, de 93 MW de potencia instalada, y para su infraestructura de evacuación, en Lucainena de las Torres y Níjar (Almería).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26348",
+   "sites": [
+    {
+     "code": "ES6110006"
+    },
+    {
+     "code": "ES6110002"
+    },
+    {
+     "code": "ES6110005"
+    },
+    {
+     "code": "ES6110017"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Lucainena de las Torres",
+    "Níjar"
+   ],
+   "provinces": [
+    "Almería"
+   ],
+   "precision": "parcelas",
+   "deadline": null,
+   "status": "denegada",
+   "value": {
+    "amount": 153.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "SGEE/PEol-231",
+    "paired_with": "BOE-B-2026-30163"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41096",
+   "kind": "notice",
+   "date": "2026-12-15",
+   "title": "Anuncio de la Autoridad Portuaria de Cartagena por el que se somete a información pública la solicitud de modificación sustancial, por prórroga del plazo concesional vinculada a un compromiso de inversión, de la concesión administrativa titularidad de Chane Terminal Cartagena, S.A., con destino a la Instalación de Terminal de Productos Químicos para su almacenamiento en la Dársena de Escombreras.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41096",
+   "sites": [
+    {
+     "code": "ES0000264"
+    },
+    {
+     "code": "ES6200015"
+    },
+    {
+     "code": "ES6200001"
+    },
+    {
+     "code": "ES6200024"
+    },
+    {
+     "code": "ES6200006"
+    },
+    {
+     "code": "ES0000199"
+    },
+    {
+     "code": "ES0000260"
+    },
+    {
+     "code": "ES6200025"
+    },
+    {
+     "code": "ES6200040"
+    },
+    {
+     "code": "ES6200044"
+    },
+    {
+     "code": "ES6200030"
+    },
+    {
+     "code": "ES6200007"
+    },
+    {
+     "code": "ES0000200"
+    },
+    {
+     "code": "ES6200048"
+    },
+    {
+     "code": "ES6200029"
+    },
+    {
+     "code": "ES0000256"
+    },
+    {
+     "code": "ES0000271"
+    },
+    {
+     "code": "ES0000508"
+    },
+    {
+     "code": "ES0000507"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Cartagena"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-15",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41099",
+   "kind": "notice",
+   "date": "2026-12-15",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha, por el que se somete al trámite de Información Pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del Proyecto de Ampliación de la subestación eléctrica Brazatortas 400 kV, para la instalación de una reactancia (REA 2) y su posición asociada, en el término municipal de Brazatortas, en la provincia de Ciudad Real, cuyo peticionario es Red Eléctrica de España S.A.U. (Expdte. Ampliación SE Brazatortas 400kV_REA2).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41099",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Brazatortas"
+   ],
+   "provinces": [
+    "Ciudad Real"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-29",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, S.A.U",
+    "file": null,
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41112",
+   "kind": "notice",
+   "date": "2026-12-15",
+   "title": "Anuncio de la Mancomunidad de los Canales del Taibilla sobre sometimiento a información pública de la relación de bienes y derechos afectados por el proyecto de implantación de energía renovable fotovoltaica para autoconsumo en las desaladoras de Alicante (Ac/Alicante) V-03/23-03. Renovación del suministro en 66kV.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41112",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Término municipal de Elche",
+    "Alicante"
+   ],
+   "provinces": [
+    "Alicante"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-29",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41119",
+   "kind": "resolution",
+   "date": "2026-12-15",
+   "title": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «nueva subestación Altiplano 400/132 kV 315 MVA», en el término municipal de Baza (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41119",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Baza"
+   ],
+   "provinces": [
+    "Granada"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
    }
   }
  ]
