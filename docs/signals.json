@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-16T18:12Z",
+ "generated": "2026-12-17T14:31Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19896,6 +19896,114 @@
     "promoter": null,
     "file": "CNC12/24/15/0005",
     "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41390",
+   "kind": "notice",
+   "date": "2026-12-17",
+   "title": "Anuncio de la Demarcación de Costas en Murcia de información pública en el expediente de autorización para la realización de trabajos en dominio público marítimo-terrestre consistentes en actuaciones de mejora ambiental en el Espacio Natural Protegido de Amoladeras, en el término municipal de Cartagena (Murcia). Referencia AUT02.25.30.0080.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41390",
+   "sites": [
+    {
+     "code": "ES0000264"
+    },
+    {
+     "code": "ES6200015"
+    },
+    {
+     "code": "ES6200001"
+    },
+    {
+     "code": "ES6200024"
+    },
+    {
+     "code": "ES6200006"
+    },
+    {
+     "code": "ES0000199"
+    },
+    {
+     "code": "ES0000260"
+    },
+    {
+     "code": "ES6200025"
+    },
+    {
+     "code": "ES6200040"
+    },
+    {
+     "code": "ES6200044"
+    },
+    {
+     "code": "ES6200030"
+    },
+    {
+     "code": "ES6200007"
+    },
+    {
+     "code": "ES0000200"
+    },
+    {
+     "code": "ES6200048"
+    },
+    {
+     "code": "ES6200029"
+    },
+    {
+     "code": "ES0000256"
+    },
+    {
+     "code": "ES0000271"
+    },
+    {
+     "code": "ES0000508"
+    },
+    {
+     "code": "ES0000507"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Cartagena"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-19",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41417",
+   "kind": "resolution",
+   "date": "2026-12-17",
+   "title": "Resolución del Servicio de Ordenación Industrial, Energética y Minera, de la Consejería de Industria, Energía, Ciencia y Territorio, por la que se declaran, en concreto de utilidad pública las instalaciones correspondientes al proyecto denominado \"Soterramiento y renovación del CT CR Navalmoral (T) nº140500180, en Navalmoral de la Mata (Cáceres)\". Término municipal: Navalmoral de la Mata (Cáceres). Expediente: AT-9681.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41417",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Navalmoral de la Mata"
+   ],
+   "provinces": [
+    "Cáceres"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": "AT-9681",
+    "paired_with": null
    }
   }
  ]
