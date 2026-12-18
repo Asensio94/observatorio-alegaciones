@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-17T14:31Z",
+ "generated": "2026-12-18T14:14Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -19778,7 +19778,17 @@
    "date": "2026-12-15",
    "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha, por el que se somete al trámite de Información Pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del Proyecto de Ampliación de la subestación eléctrica Brazatortas 400 kV, para la instalación de una reactancia (REA 2) y su posición asociada, en el término municipal de Brazatortas, en la provincia de Ciudad Real, cuyo peticionario es Red Eléctrica de España S.A.U. (Expdte. Ampliación SE Brazatortas 400kV_REA2).",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41099",
-   "sites": [],
+   "sites": [
+    {
+     "code": "ES4220007"
+    },
+    {
+     "code": "ES0000090"
+    },
+    {
+     "code": "ES6130004"
+    }
+   ],
    "municipalities": [],
    "municipality_names": [
     "Brazatortas"
@@ -19803,7 +19813,23 @@
    "date": "2026-12-15",
    "title": "Anuncio de la Mancomunidad de los Canales del Taibilla sobre sometimiento a información pública de la relación de bienes y derechos afectados por el proyecto de implantación de energía renovable fotovoltaica para autoconsumo en las desaladoras de Alicante (Ac/Alicante) V-03/23-03. Renovación del suministro en 66kV.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41112",
-   "sites": [],
+   "sites": [
+    {
+     "code": "ES0000463"
+    },
+    {
+     "code": "ES5213024"
+    },
+    {
+     "code": "ES0000214"
+    },
+    {
+     "code": "ESZZ16008"
+    },
+    {
+     "code": "ES0000460"
+    }
+   ],
    "municipalities": [],
    "municipality_names": [
     "Término municipal de Elche",
@@ -19854,7 +19880,11 @@
    "date": "2026-12-16",
    "title": "Anuncio de la Dependencia de Industria y Energía de la Subdelegación del Gobierno en Cuenca, por el que se somete al trámite de Información Pública la Solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del proyecto de ampliación de la subestación eléctrica Belinchón 400 kV, mediante el equipamiento de dos nuevas posiciones de línea denominadas Montalbanejo 1 y Olmedilla 1, en las calles 5 y 6 respectivamente; que incluye la reconfiguración de las llegadas de línea existentes en las calles 3 y 4; sita en el término municipal de Belinchón (provincia de Cuenca), y cuyo titular es Red Eléctrica de España, Sociedad Anónima Unipersonal. (REE).",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41228",
-   "sites": [],
+   "sites": [
+    {
+     "code": "ES4250009"
+    }
+   ],
    "municipalities": [],
    "municipality_names": [
     "Belinchón"
@@ -19879,7 +19909,17 @@
    "date": "2026-12-16",
    "title": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca con referencia catastral 002403800NH03C0001UA, ubicada en la playa de Aguieira, en el término municipal de Porto do Son (A Coruña).",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41235",
-   "sites": [],
+   "sites": [
+    {
+     "code": "ES1110006"
+    },
+    {
+     "code": "ES1110011"
+    },
+    {
+     "code": "ES0000554"
+    }
+   ],
    "municipalities": [],
    "municipality_names": [
     "Porto do Son"
@@ -20004,6 +20044,194 @@
     "promoter": null,
     "file": "AT-9681",
     "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-41496",
+   "kind": "notice",
+   "date": "2026-12-18",
+   "title": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
+   "sites": [
+    {
+     "code": "ES0000320"
+    },
+    {
+     "code": "ES1200047"
+    },
+    {
+     "code": "ES1200038"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Gijón"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-20",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "EXP2021/001011",
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41497",
+   "kind": "notice",
+   "date": "2026-12-18",
+   "title": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
+   "sites": [
+    {
+     "code": "ES0000320"
+    },
+    {
+     "code": "ES1200047"
+    },
+    {
+     "code": "ES1200038"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Gijón"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-20",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": "EXP2026/000288",
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41500",
+   "kind": "notice",
+   "date": "2026-12-18",
+   "title": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Declaración de Impacto Ambiental y Autorización Administrativa Previa del proyecto PFot-ALM-084-EOL Hibridación Eólica Los Belos, de 34 MW de potencia instalada, para su hibridación con el parque fotovoltaico existente Los Belos, de 41,6 MWins y un módulo de almacenamiento por baterías de 26,74 MWins, y su infraestructura de evacuación, en el término municipal de Muel, en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41500",
+   "sites": [
+    {
+     "code": "ES0000300"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Muel"
+   ],
+   "provinces": [
+    "Zaragoza"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-03",
+   "status": null,
+   "value": {
+    "amount": 34.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "PLANTA SOLAR OPDE 3, SL",
+    "file": "PFot-ALM-084-EOL",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41542",
+   "kind": "notice",
+   "date": "2026-12-18",
+   "title": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya en Tarragona, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto de la planta de almacenamiento denominada La Selva de 4,990 MW en el término municipal de La Selva del Camp, en la comarca del Baix Camp, y de las infraestructuras de evacuación correspondientes con una línea soterrada de 25 kV, también en el término municipal de La Selva del Camp (expte. FUE-2024-04233061).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41542",
+   "sites": [
+    {
+     "code": "ES0000319"
+    },
+    {
+     "code": "ES5140008"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "La Selva del Camp",
+    "Po Pn"
+   ],
+   "provinces": [
+    "Tarragona"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-03",
+   "status": null,
+   "value": {
+    "amount": 4.99,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "FUE-2024-04233061",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-41544",
+   "kind": "notice",
+   "date": "2026-12-18",
+   "title": "Corrección de errores del Anuncio del Servicio de Ordenación Industrial, Energética y Minera, sobre admisión definitiva de la solicitud del Permiso de Investigación para recursos de la Sección C) (especialmente grafito), denominado \"Jola\", Nº 10C10347-00, en el término municipal de Valencia de Alcántara (Cáceres), e información pública del Plan de Restauración.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41544",
+   "sites": [
+    {
+     "code": "ES0000070"
+    },
+    {
+     "code": "ES0000407"
+    },
+    {
+     "code": "ES0000368"
+    },
+    {
+     "code": "ES4320002"
+    },
+    {
+     "code": "ES4320073"
+    },
+    {
+     "code": "ES4310022"
+    },
+    {
+     "code": "ES4320074"
+    },
+    {
+     "code": "PTCON0007"
+    },
+    {
+     "code": "ES0000424"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Valencia de Alcántara"
+   ],
+   "provinces": [
+    "València",
+    "Cáceres"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-03",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "mineria",
+    "promoter": null,
+    "file": null,
+    "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
    }
   }
  ]

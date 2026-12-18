@@ -33264,8 +33264,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17"
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
   },
   "BOE-B-2026-41099": {
    "identificador": "BOE-B-2026-41099",
@@ -33294,7 +33294,23 @@
    "plazo_estimado": false,
    "geolocalizado": true,
    "municipios_no_resueltos": [],
-   "natura": [],
+   "natura": [
+    {
+     "sitecode": "ES4220007",
+     "nombre": "Ríos Quejigal, Valdeazogues y Alcudia",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000090",
+     "nombre": "Sierra Morena",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6130004",
+     "nombre": "Río Guadalmez",
+     "tipo": "LIC/ZEC"
+    }
+   ],
    "n_especies": 30,
    "n_aves": 12,
    "especies_top": [
@@ -33371,8 +33387,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17"
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
   },
   "BOE-B-2026-41112": {
    "identificador": "BOE-B-2026-41112",
@@ -33404,7 +33420,33 @@
    "municipios_no_resueltos": [
     "Término municipal de Elche"
    ],
-   "natura": [],
+   "natura": [
+    {
+     "sitecode": "ES0000463",
+     "nombre": "Cabeço d'Or i la Grana",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES5213024",
+     "nombre": "Illa de Tabarca",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000214",
+     "nombre": "Espacio marino de Tabarca",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ESZZ16008",
+     "nombre": "Espacio marino del Cabo de les Hortes",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000460",
+     "nombre": "Riu Montnegre",
+     "tipo": "ZEPA"
+    }
+   ],
    "n_especies": 39,
    "n_aves": 22,
    "especies_top": [
@@ -33481,8 +33523,8 @@
      "class": null
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17",
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -33528,7 +33570,13 @@
    "plazo_estimado": false,
    "geolocalizado": true,
    "municipios_no_resueltos": [],
-   "natura": [],
+   "natura": [
+    {
+     "sitecode": "ES4250009",
+     "nombre": "Yesares del valle del Tajo",
+     "tipo": "LIC/ZEC"
+    }
+   ],
    "n_especies": 13,
    "n_aves": 9,
    "especies_top": [
@@ -33605,8 +33653,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17",
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -33648,7 +33696,23 @@
    "plazo_estimado": false,
    "geolocalizado": true,
    "municipios_no_resueltos": [],
-   "natura": [],
+   "natura": [
+    {
+     "sitecode": "ES1110006",
+     "nombre": "Complexo húmido de Corrubedo",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1110011",
+     "nombre": "Esteiro do Tambre",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000554",
+     "nombre": "Corredor migratorio galaico-cantábrico occidental",
+     "tipo": "ZEPA"
+    }
+   ],
    "n_especies": 37,
    "n_aves": 23,
    "especies_top": [
@@ -33725,8 +33789,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17"
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
   },
   "BOE-B-2026-41390": {
    "identificador": "BOE-B-2026-41390",
@@ -33928,11 +33992,657 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261214_20261217.html",
-   "actualizado": "2026-12-17"
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
+  },
+  "BOE-B-2026-41496": {
+   "identificador": "BOE-B-2026-41496",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41496",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41496.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "EXP2021/001011",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000320",
+     "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES1200047",
+     "nombre": "Yacimientos de Icnitas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1200038",
+     "nombre": "Carbayera de El Tragamón",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Andrena bicolor",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cheilosia morio",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lasioglossum breviventre",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Podiceps auritus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus marmoratus",
+     "vernacular_es": "Tritón Jaspeado",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
+  },
+  "BOE-B-2026-41497": {
+   "identificador": "BOE-B-2026-41497",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41497",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41497.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "EXP2026/000288",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000320",
+     "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES1200047",
+     "nombre": "Yacimientos de Icnitas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES1200038",
+     "nombre": "Carbayera de El Tragamón",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Andrena bicolor",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Cheilosia morio",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lasioglossum breviventre",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Podiceps auritus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus marmoratus",
+     "vernacular_es": "Tritón Jaspeado",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Clangula hyemalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
+  },
+  "BOE-B-2026-41500": {
+   "identificador": "BOE-B-2026-41500",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Declaración de Impacto Ambiental y Autorización Administrativa Previa del proyecto PFot-ALM-084-EOL Hibridación Eólica Los Belos, de 34 MW de potencia instalada, para su hibridación con el parque fotovoltaico existente Los Belos, de 41,6 MWins y un módulo de almacenamiento por baterías de 26,74 MWins, y su infraestructura de evacuación, en el término municipal de Muel, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41500",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41500",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41500.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Muel"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 30,
+   "promotor": "PLANTA SOLAR OPDE 3, SL",
+   "potencia_mw": 34.0,
+   "expediente": "PFot-ALM-084-EOL",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000300",
+     "nombre": "Río Huerva y Las Planas",
+     "tipo": "ZEPA"
+    }
+   ],
+   "n_especies": 11,
+   "n_aves": 10,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Tetrax tetrax",
+     "vernacular_es": "Sisón",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aegypius monachus",
+     "vernacular_es": "Buitre Negro",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
+  },
+  "BOE-B-2026-41542": {
+   "identificador": "BOE-B-2026-41542",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya en Tarragona, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto de la planta de almacenamiento denominada La Selva de 4,990 MW en el término municipal de La Selva del Camp, en la comarca del Baix Camp, y de las infraestructuras de evacuación correspondientes con una línea soterrada de 25 kV, también en el término municipal de La Selva del Camp (expte. FUE-2024-04233061).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41542",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41542",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41542.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Selva del Camp",
+    "Po Pn"
+   ],
+   "provincias": [
+    "Tarragona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 4.99,
+   "expediente": "FUE-2024-04233061",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000319",
+     "nombre": "Ría de Ribadesella-Ría de Tinamayor",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5140008",
+     "nombre": "Muntanyes de Prades",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 19,
+   "n_aves": 13,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Zygaena rhadamanthus",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Caprimulgus ruficollis",
+     "vernacular_es": "Chotacabras Pardo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18",
+   "footprint": {
+    "version": 6,
+    "status": "ok",
+    "public_domain": 0,
+    "n_parcels": 19,
+    "n_matched": 19,
+    "foral": 0,
+    "declared_m2": {
+     "expropriation": 0,
+     "easement": 587,
+     "temporary": 5864
+    },
+    "parcels_m2": 251881,
+    "catastro_date": "2026-08-21",
+    "geojson": "datos/footprints/BOE-B-2026-41542.geojson",
+    "natura": []
+   }
+  },
+  "BOE-B-2026-41544": {
+   "identificador": "BOE-B-2026-41544",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+   "titulo": "Corrección de errores del Anuncio del Servicio de Ordenación Industrial, Energética y Minera, sobre admisión definitiva de la solicitud del Permiso de Investigación para recursos de la Sección C) (especialmente grafito), denominado \"Jola\", Nº 10C10347-00, en el término municipal de Valencia de Alcántara (Cáceres), e información pública del Plan de Restauración.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41544",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41544",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41544.pdf",
+   "fuente": "BOE",
+   "categoria": "mineria",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Valencia de Alcántara"
+   ],
+   "provincias": [
+    "València",
+    "Cáceres"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": true,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000070",
+     "nombre": "Sierra de San Pedro",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000407",
+     "nombre": "Nacimiento del Río Gevora",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES0000368",
+     "nombre": "Río Tajo Internacional y Riberos",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES4320002",
+     "nombre": "Cedillo y Río Tajo Internacional",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES4320073",
+     "nombre": "Rivera de Aurela",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES4310022",
+     "nombre": "Río Gevora Alto",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES4320074",
+     "nombre": "Rivera de Membrio",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "PTCON0007",
+     "nombre": "São Mamede",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000424",
+     "nombre": "Colonias de Cernícalo Primilla de San Vicente de Alcántara",
+     "tipo": "ZEPA"
+    }
+   ],
+   "n_especies": 33,
+   "n_aves": 12,
+   "especies_top": [
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Squalius pyrenaicus",
+     "vernacular_es": "Cacho",
+     "categoria_uicn": "VU",
+     "class": null
+    },
+    {
+     "scientificName": "Rana iberica",
+     "vernacular_es": "Rana Patilarga",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Miniopterus schreibersii",
+     "vernacular_es": "Murciélago de Cueva",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    }
+   ],
+   "informe": "informes/informe_20261215_20261218.html",
+   "actualizado": "2026-12-18"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261215_20261218.html",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-18",
+   "generado": "2026-12-18",
+   "n": 11
+  },
   {
    "fichero": "informes/informe_20261214_20261217.html",
    "desde": "2026-12-14",
