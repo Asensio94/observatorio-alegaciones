@@ -1,0 +1,2920 @@
+[
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41500",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Declaración de Impacto Ambiental y Autorización Administrativa Previa del proyecto PFot-ALM-084-EOL Hibridación Eólica Los Belos, de 34 MW de potencia instalada, para su hibridación con el parque fotovoltaico existente Los Belos, de 41,6 MWins y un módulo de almacenamiento por baterías de 26,74 MWins, y su infraestructura de evacuación, en el término municipal de Muel, en la provincia de Zaragoza.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41500",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41500",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41500.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Muel"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": 30,
+   "promotor": "PLANTA SOLAR OPDE 3, SL",
+   "potencia_mw": 34.0,
+   "expediente": "PFot-ALM-084-EOL",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000300",
+    "nombre": "Río Huerva y Las Planas",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 4.5
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 167,
+   "aves_amenazadas_registros": 153,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 14,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 14,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 27,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 13,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 72,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 11,
+   "n_aves": 10
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41228",
+   "fecha": "2026-12-16",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio de la Dependencia de Industria y Energía de la Subdelegación del Gobierno en Cuenca, por el que se somete al trámite de Información Pública la Solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del proyecto de ampliación de la subestación eléctrica Belinchón 400 kV, mediante el equipamiento de dos nuevas posiciones de línea denominadas Montalbanejo 1 y Olmedilla 1, en las calles 5 y 6 respectivamente; que incluye la reconfiguración de las llegadas de línea existentes en las calles 3 y 4; sita en el término municipal de Belinchón (provincia de Cuenca), y cuyo titular es Red Eléctrica de España, Sociedad Anónima Unipersonal. (REE).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41228",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41228",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41228.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 5,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Belinchón"
+   ],
+   "provincias": [
+    "Cuenca"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-01",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES4250009",
+    "nombre": "Yesares del valle del Tajo",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 38,
+   "aves_amenazadas_registros": 20,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 14,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1426284,
+     "scientificName": "Onychogomphus costae",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil pálido",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 13,
+   "n_aves": 9
+  },
+  "municipios_no_resueltos": [],
+  "footprint": "Footprint(status='no_table', version=6, n_rows=0, n_parcels=0, n_matched=0, unmatched=[], foral=0, public_domain=0, declared_m2={}, parcels_m2=0.0, catastro_date=None, geometry=None)"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41544",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+   "titulo": "Corrección de errores del Anuncio del Servicio de Ordenación Industrial, Energética y Minera, sobre admisión definitiva de la solicitud del Permiso de Investigación para recursos de la Sección C) (especialmente grafito), denominado \"Jola\", Nº 10C10347-00, en el término municipal de Valencia de Alcántara (Cáceres), e información pública del Plan de Restauración.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41544",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41544",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41544.pdf",
+   "fuente": "BOE",
+   "categoria": "mineria",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Valencia de Alcántara"
+   ],
+   "provincias": [
+    "València",
+    "Cáceres"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": true
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000070",
+    "nombre": "Sierra de San Pedro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 101.1
+   },
+   {
+    "sitecode": "ES0000407",
+    "nombre": "Nacimiento del Río Gevora",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 82.1
+   },
+   {
+    "sitecode": "ES0000368",
+    "nombre": "Río Tajo Internacional y Riberos",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 18.4
+   },
+   {
+    "sitecode": "ES4320002",
+    "nombre": "Cedillo y Río Tajo Internacional",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 14.1
+   },
+   {
+    "sitecode": "ES4320073",
+    "nombre": "Rivera de Aurela",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 4.4
+   },
+   {
+    "sitecode": "ES4310022",
+    "nombre": "Río Gevora Alto",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 4.0
+   },
+   {
+    "sitecode": "ES4320074",
+    "nombre": "Rivera de Membrio",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.3
+   },
+   {
+    "sitecode": "PTCON0007",
+    "nombre": "São Mamede",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES0000424",
+    "nombre": "Colonias de Cernícalo Primilla de San Vicente de Alcántara",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 547,
+   "aves_amenazadas_registros": 459,
+   "especies": [
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 50,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 8,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 6,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 84,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 19,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2365755,
+     "scientificName": "Squalius pyrenaicus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2426774,
+     "scientificName": "Rana iberica",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Rana Patilarga",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 9796816,
+     "scientificName": "Miniopterus schreibersii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Cueva",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2432667,
+     "scientificName": "Rhinolophus mehelyi",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago Mediano de Herradura",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2435261,
+     "scientificName": "Lynx pardinus",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "Lince iberico",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5218525,
+     "scientificName": "Nyctalus lasiopterus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 133,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 71,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 61,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 22,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 13,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1698591,
+     "scientificName": "Ocnerodes prosternalis",
+     "class": "Insecta",
+     "order": "Orthoptera",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432621,
+     "scientificName": "Rhinolophus euryale",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago Mediterráneo de Herradura",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2360363,
+     "scientificName": "Pseudochondrostoma willkommii",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Boga del Guadiana",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2360380,
+     "scientificName": "Anaecypris hispanica",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Jarabugo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2432427,
+     "scientificName": "Myotis bechsteinii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Bechstein",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 33,
+   "n_aves": 12
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41542",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya en Tarragona, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto de la planta de almacenamiento denominada La Selva de 4,990 MW en el término municipal de La Selva del Camp, en la comarca del Baix Camp, y de las infraestructuras de evacuación correspondientes con una línea soterrada de 25 kV, también en el término municipal de La Selva del Camp (expte. FUE-2024-04233061).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41542",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41542",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41542.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Selva del Camp",
+    "Po Pn"
+   ],
+   "provincias": [
+    "Tarragona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 4.99,
+   "expediente": "FUE-2024-04233061",
+   "fecha_limite": "2027-02-03",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000319",
+    "nombre": "Ría de Ribadesella-Ría de Tinamayor",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES5140008",
+    "nombre": "Muntanyes de Prades",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": null
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 95,
+   "aves_amenazadas_registros": 73,
+   "especies": [
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 2,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 13,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 5,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 30,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7870336,
+     "scientificName": "Zygaena rhadamanthus",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8102790,
+     "scientificName": "Zygaena occitanica",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 19,
+   "n_aves": 13
+  },
+  "municipios_no_resueltos": [],
+  "footprint": "Footprint(status='ok', version=6, n_rows=19, n_parcels=19, n_matched=19, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 0, 'easement': 587, 'temporary': 5864}, parcels_m2=251881, catastro_date='2026-08-21', geometry={'type': 'Polygon', 'coordinates': [[[1.1527266121186859, 41.20739451991397], [1.1524694607042474, 41.20756423400718], [1.1515430948356158, 41.20679689953967], [1.1507522742451046, 41.207396343377845], [1.1510651197075654, 41.20762951827617], [1.1505810814284347, 41.20798230949882], [1.1506580287907322, 41.20806235934793], [1.1499871779462003, 41.208407643261744], [1.1492620904140296, 41.20884059288921], [1.150457945990342, 41.209802356519], [1.150527212171721, 41.20975138516311], [1.150601606367182, 41.209809037806636], [1.1500088129169836, 41.21026907558938], [1.1500296206588776, 41.210322192630464], [1.1505570957914222, 41.20988895067481], [1.1511987528962568, 41.210581013782374], [1.1514650028435829, 41.21052926402551], [1.151282585700228, 41.210369878294244], [1.1515044640344472, 41.21022472644334], [1.1512684449090975, 41.209982338086995], [1.153158675885374, 41.2088364977699], [1.15406948833919, 41.20961549322045], [1.1545773328952211, 41.20926057532637], [1.1554485681623075, 41.20993965439477], [1.1578568700586438, 41.20927977769091], [1.1569058453623098, 41.20854649944768], [1.1560454047743838, 41.20897818383569], [1.1543402965525043, 41.20766312024704], [1.154266755691715, 41.207720768712655], [1.1543814331317788, 41.20763002132755], [1.1549650842054877, 41.20723296337134], [1.1563898887511883, 41.20835458386022], [1.1566512992057554, 41.208606645908375], [1.156916008305542, 41.20848613317747], [1.1572831766471048, 41.20821647336966], [1.1583777522936345, 41.20755672579297], [1.1583777643085489, 41.207517814490444], [1.157009279191109, 41.206360730557996], [1.1572095940518226, 41.20623098954114], [1.1550216810196334, 41.20429235498796], [1.1544544998351567, 41.20460086567296], [1.153701871414815, 41.20512914989256], [1.1534457288687936, 41.20525916031399], [1.1518055539086218, 41.20567970601098], [1.1512716382174744, 41.20595351183809], [1.1528988243138083, 41.207157599190694], [1.1526646357014398, 41.20735056066607], [1.1527266121186859, 41.20739451991397]], [[1.1537310724500731, 41.207323618190735], [1.154242260313378, 41.20773997133845], [1.1542439870860095, 41.207741379781325], [1.1537310724500731, 41.207323618190735]], [[1.152412834963737, 41.20819073405666], [1.1523984904778226, 41.208200365020446], [1.152851574604404, 41.207896159178446], [1.152412834963737, 41.20819073405666]], [[1.152783642784278, 41.20897736029014], [1.152705992019904, 41.20888451653014], [1.1527834296536363, 41.20883471750922], [1.1529136884994968, 41.20895023355307], [1.1528668535761233, 41.20897906022312], [1.1528307656105004, 41.208947056124906], [1.152783642784278, 41.20897736029014]], [[1.1539803134322408, 41.20839640938129], [1.1540168072103898, 41.20837025327737], [1.154170275358149, 41.20849236590452], [1.1541337827492137, 41.2085185225257], [1.1539803134322408, 41.20839640938129]]]})",
+  "natura_footprint": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41390",
+   "fecha": "2026-12-17",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Murcia de información pública en el expediente de autorización para la realización de trabajos en dominio público marítimo-terrestre consistentes en actuaciones de mejora ambiental en el Espacio Natural Protegido de Amoladeras, en el término municipal de Cartagena (Murcia). Referencia AUT02.25.30.0080.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41390",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41390",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41390.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Cartagena"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-19",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000264",
+    "nombre": "La Muela-Cabo Tiñoso",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 103.5
+   },
+   {
+    "sitecode": "ES6200015",
+    "nombre": "La Muela y Cabo Tiñoso",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 74.6
+   },
+   {
+    "sitecode": "ES6200001",
+    "nombre": "Calblanque, Monte de las Cenizas y Peña del Águila",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 25.7
+   },
+   {
+    "sitecode": "ES6200024",
+    "nombre": "Cabezo de Roldán",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 12.0
+   },
+   {
+    "sitecode": "ES6200006",
+    "nombre": "Espacios Abiertos e Islas del Mar Menor",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 9.9
+   },
+   {
+    "sitecode": "ES0000199",
+    "nombre": "Sierra de la Fausilla",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 7.9
+   },
+   {
+    "sitecode": "ES0000260",
+    "nombre": "Mar Menor",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 7.8
+   },
+   {
+    "sitecode": "ES6200025",
+    "nombre": "Sierra de la Fausilla",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 7.7
+   },
+   {
+    "sitecode": "ES6200040",
+    "nombre": "Cabezos del Pericón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 4.7
+   },
+   {
+    "sitecode": "ES6200044",
+    "nombre": "Sierra de los Victorias",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 1.3
+   },
+   {
+    "sitecode": "ES6200030",
+    "nombre": "Mar Menor",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.5
+   },
+   {
+    "sitecode": "ES6200007",
+    "nombre": "Islas e Islotes del Litoral Mediterráneo",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES0000200",
+    "nombre": "Isla Grosa",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES6200048",
+    "nombre": "Valles submarinos del Escarpe de Mazarrón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES6200029",
+    "nombre": "Franja Litoral Sumergida de la Región de Murcia",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": null
+   },
+   {
+    "sitecode": "ES0000256",
+    "nombre": "Islas Hormigas",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES0000271",
+    "nombre": "Isla de las Palomas",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES0000508",
+    "nombre": "Espacio marino de Tabarca-Cabo de Palos",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": null
+   },
+   {
+    "sitecode": "ES0000507",
+    "nombre": "Espacio marino de los Islotes Litorales de Murcia y Almería",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 12394,
+   "aves_amenazadas_registros": 12014,
+   "especies": [
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 400,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 4374731,
+     "scientificName": "Pinna nobilis",
+     "class": "Bivalvia",
+     "order": "Ostreida",
+     "vernacular_es": "Nacra",
+     "registros": 20,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2419005,
+     "scientificName": "Rhinobatos rhinobatos",
+     "class": "Elasmobranchii",
+     "order": "Rhinopristiformes",
+     "vernacular_es": "Guitarra",
+     "registros": 11,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2498302,
+     "scientificName": "Oxyura leucocephala",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Malvasía",
+     "registros": 709,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 21,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 5216232,
+     "scientificName": "Gymnura altavela",
+     "class": "Elasmobranchii",
+     "order": "Myliobatiformes",
+     "vernacular_es": "Manta",
+     "registros": 11,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2258965,
+     "scientificName": "Cladocora caespitosa",
+     "class": "Anthozoa",
+     "order": "Scleractinia",
+     "vernacular_es": "madrépora mediterránea",
+     "registros": 6,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 1846,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7406504,
+     "scientificName": "Ichthyaetus audouinii",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gaviota de Audouin",
+     "registros": 1573,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 1123,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 789,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 676,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 184,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2388507,
+     "scientificName": "Epinephelus marginatus",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Mero de Vientre Amarillo",
+     "registros": 95,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 8894817,
+     "scientificName": "Caretta caretta",
+     "class": "Testudines",
+     "order": null,
+     "vernacular_es": "Caguama",
+     "registros": 80,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481353,
+     "scientificName": "Fratercula arctica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Frailecillo Atlántico",
+     "registros": 74,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5229377,
+     "scientificName": "Puffinus yelkouan",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela Mediterránea",
+     "registros": 26,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2392679,
+     "scientificName": "Dentex dentex",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Dentón",
+     "registros": 24,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498238,
+     "scientificName": "Melanitta fusca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Negreta ala blanca",
+     "registros": 19,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 10,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2419543,
+     "scientificName": "Dasyatis pastinaca",
+     "class": "Elasmobranchii",
+     "order": "Myliobatiformes",
+     "vernacular_es": "Bantenaga",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2293076,
+     "scientificName": "Haliotis tuberculata",
+     "class": "Gastropoda",
+     "order": "Lepetellida",
+     "vernacular_es": "oreja de mar",
+     "registros": 7,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 1365,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 859,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 750,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 382,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 322,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498259,
+     "scientificName": "Aythya nyroca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 228,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 161,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 124,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 92,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 82,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 79,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498390,
+     "scientificName": "Marmaronetta angustirostris",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Cerceta Pardilla",
+     "registros": 53,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 51,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 14,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498352,
+     "scientificName": "Somateria mollissima",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Eider Común",
+     "registros": 13,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 12,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481285,
+     "scientificName": "Thalasseus elegans",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Charrán elegante",
+     "registros": 12,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2399670,
+     "scientificName": "Sciaena umbra",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Corvallo",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 40,
+   "n_aves": 28
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41496",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41496",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41496.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "EXP2021/001011",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000320",
+    "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES1200047",
+    "nombre": "Yacimientos de Icnitas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES1200038",
+    "nombre": "Carbayera de El Tragamón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 1463,
+   "aves_amenazadas_registros": 1158,
+   "especies": [
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 30,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 1356887,
+     "scientificName": "Andrena bicolor",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 1540231,
+     "scientificName": "Cheilosia morio",
+     "class": "Insecta",
+     "order": "Diptera",
+     "vernacular_es": "",
+     "registros": 10,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 5,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 1354798,
+     "scientificName": "Lasioglossum breviventre",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 408,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2482059,
+     "scientificName": "Podiceps auritus",
+     "class": "Aves",
+     "order": "Podicipediformes",
+     "vernacular_es": "",
+     "registros": 59,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 35,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 31,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431886,
+     "scientificName": "Triturus marmoratus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Jaspeado",
+     "registros": 20,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498273,
+     "scientificName": "Clangula hyemalis",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 18,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1422012,
+     "scientificName": "Coenagrion mercuriale",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Agrion de Mercurio",
+     "registros": 7,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2293076,
+     "scientificName": "Haliotis tuberculata",
+     "class": "Gastropoda",
+     "order": "Lepetellida",
+     "vernacular_es": "oreja de mar",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 9796816,
+     "scientificName": "Miniopterus schreibersii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Cueva",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5232451,
+     "scientificName": "Branta ruficollis",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Barmacla cuelliroja",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481353,
+     "scientificName": "Fratercula arctica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Frailecillo Atlántico",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5959143,
+     "scientificName": "Bubo scandiacus",
+     "class": "Aves",
+     "order": "Strigiformes",
+     "vernacular_es": "Búho nival",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 237,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 159,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8049830,
+     "scientificName": "Pararge aegeria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Maculada",
+     "registros": 149,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 52,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 44,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 41,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 36,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 21,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 19,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1340298,
+     "scientificName": "Bombus lucorum",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "Abejorro de cola blanca",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5960884,
+     "scientificName": "Vipera seoanei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Víbora cantábrica",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5744295,
+     "scientificName": "Lampyris noctiluca",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "Luciernaga",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2417940,
+     "scientificName": "Prionace glauca",
+     "class": "Elasmobranchii",
+     "order": "Carcharhiniformes",
+     "vernacular_es": "Azujelo",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1358254,
+     "scientificName": "Andrena similis",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2400863,
+     "scientificName": "Chelon labrosus",
+     "class": null,
+     "order": "Mugiliformes",
+     "vernacular_es": "Corcón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41497",
+   "fecha": "2026-12-18",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41497",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41497.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Gijón"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "EXP2026/000288",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000320",
+    "nombre": "Embalses del centro (San Andrés, la Granda, Trasona y la Furta)",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES1200047",
+    "nombre": "Yacimientos de Icnitas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES1200038",
+    "nombre": "Carbayera de El Tragamón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 1463,
+   "aves_amenazadas_registros": 1158,
+   "especies": [
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 30,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 1356887,
+     "scientificName": "Andrena bicolor",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 1540231,
+     "scientificName": "Cheilosia morio",
+     "class": "Insecta",
+     "order": "Diptera",
+     "vernacular_es": "",
+     "registros": 10,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 5,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 1354798,
+     "scientificName": "Lasioglossum breviventre",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 408,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2482059,
+     "scientificName": "Podiceps auritus",
+     "class": "Aves",
+     "order": "Podicipediformes",
+     "vernacular_es": "",
+     "registros": 59,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 35,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 31,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431886,
+     "scientificName": "Triturus marmoratus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Jaspeado",
+     "registros": 20,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498273,
+     "scientificName": "Clangula hyemalis",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 18,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1422012,
+     "scientificName": "Coenagrion mercuriale",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Agrion de Mercurio",
+     "registros": 7,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2293076,
+     "scientificName": "Haliotis tuberculata",
+     "class": "Gastropoda",
+     "order": "Lepetellida",
+     "vernacular_es": "oreja de mar",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 9796816,
+     "scientificName": "Miniopterus schreibersii",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago de Cueva",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5232451,
+     "scientificName": "Branta ruficollis",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Barmacla cuelliroja",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481353,
+     "scientificName": "Fratercula arctica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Frailecillo Atlántico",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5959143,
+     "scientificName": "Bubo scandiacus",
+     "class": "Aves",
+     "order": "Strigiformes",
+     "vernacular_es": "Búho nival",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 237,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 159,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8049830,
+     "scientificName": "Pararge aegeria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Maculada",
+     "registros": 149,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 52,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 44,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 41,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 36,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 21,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 19,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1340298,
+     "scientificName": "Bombus lucorum",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "Abejorro de cola blanca",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5960884,
+     "scientificName": "Vipera seoanei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Víbora cantábrica",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5744295,
+     "scientificName": "Lampyris noctiluca",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "Luciernaga",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2417940,
+     "scientificName": "Prionace glauca",
+     "class": "Elasmobranchii",
+     "order": "Carcharhiniformes",
+     "vernacular_es": "Azujelo",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1358254,
+     "scientificName": "Andrena similis",
+     "class": "Insecta",
+     "order": "Hymenoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1949938,
+     "scientificName": "Pyrgus malvoides",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Ajedrezada Menor",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2400863,
+     "scientificName": "Chelon labrosus",
+     "class": null,
+     "order": "Mugiliformes",
+     "vernacular_es": "Corcón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 20
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41235",
+   "fecha": "2026-12-16",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca con referencia catastral 002403800NH03C0001UA, ubicada en la playa de Aguieira, en el término municipal de Porto do Son (A Coruña).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41235",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41235",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41235.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Porto do Son"
+   ],
+   "provincias": [
+    "A Coruña"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "CNC12/24/15/0005",
+   "fecha_limite": "2027-01-18",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES1110006",
+    "nombre": "Complexo húmido de Corrubedo",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": null
+   },
+   {
+    "sitecode": "ES1110011",
+    "nombre": "Esteiro do Tambre",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   },
+   {
+    "sitecode": "ES0000554",
+    "nombre": "Corredor migratorio galaico-cantábrico occidental",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 257,
+   "aves_amenazadas_registros": 230,
+   "especies": [
+    {
+     "key": 2419310,
+     "scientificName": "Myliobatis aquila",
+     "class": "Elasmobranchii",
+     "order": "Myliobatiformes",
+     "vernacular_es": "Aguila de mar",
+     "registros": 1,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 1,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 2,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 2,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 54,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498273,
+     "scientificName": "Clangula hyemalis",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 20,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481353,
+     "scientificName": "Fratercula arctica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Frailecillo Atlántico",
+     "registros": 10,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481721,
+     "scientificName": "Tringa flavipes",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Patiamarillo Menor, Chorlo Chico\"",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 8292425,
+     "scientificName": "Calidris subruficollis",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos canelo",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2426774,
+     "scientificName": "Rana iberica",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Rana Patilarga",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431886,
+     "scientificName": "Triturus marmoratus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Jaspeado",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2493114,
+     "scientificName": "Acrocephalus paludicola",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Carricerín Cejudo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498238,
+     "scientificName": "Melanitta fusca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Negreta ala blanca",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 53,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5960884,
+     "scientificName": "Vipera seoanei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Víbora cantábrica",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431938,
+     "scientificName": "Chioglossa lusitanica",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Rabilarga",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2417940,
+     "scientificName": "Prionace glauca",
+     "class": "Elasmobranchii",
+     "order": "Carcharhiniformes",
+     "vernacular_es": "Azujelo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5216024,
+     "scientificName": "Raja clavata",
+     "class": "Elasmobranchii",
+     "order": "Rajiformes",
+     "vernacular_es": "Arraizabala",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5744295,
+     "scientificName": "Lampyris noctiluca",
+     "class": "Insecta",
+     "order": "Coleoptera",
+     "vernacular_es": "Luciernaga",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7988195,
+     "scientificName": "Idaea contiguaria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 37,
+   "n_aves": 23
+  },
+  "municipios_no_resueltos": []
+ }
+]

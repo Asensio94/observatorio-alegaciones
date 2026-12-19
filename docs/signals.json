@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-18T14:14Z",
+ "generated": "2026-12-19T13:28Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -20232,6 +20232,61 @@
     "promoter": null,
     "file": null,
     "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
+   }
+  },
+  {
+   "id": "BOE-A-2026-26649",
+   "kind": "resolution",
+   "date": "2026-12-19",
+   "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de almacenamiento de energía \"BESS El Salt\" y \"BESS Helicón\", y parte de su infraestructura de evacuación, en la provincia de Castellón».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26649",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Onda"
+   ],
+   "provinces": [
+    "Castellón"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "obligado a evaluación de impacto ambiental ordinaria",
+   "value": {
+    "amount": 51.91,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "hidrogeno_baterias",
+    "promoter": "Global Atarazana, SL y Global Zalmuna, SL",
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-A-2026-26650",
+   "kind": "resolution",
+   "date": "2026-12-19",
+   "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Nueva línea subterránea de media tensión 20 KV múltiple circuito de las líneas Raal-Beniel-Aparecida a CS Raiguero, en las provincias de Alicante y Murcia».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26650",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Orihuela",
+    "Santomera"
+   ],
+   "provinces": [
+    "Alicante",
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
    }
   }
  ]
