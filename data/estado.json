@@ -24703,7 +24703,23 @@
     }
    ],
    "informe": "informes/informe_20261110_20261113.html",
-   "actualizado": "2026-11-13"
+   "actualizado": "2026-11-13",
+   "resolucion_posible": {
+    "identificador": "BOE-A-2026-26760",
+    "fecha": "2026-12-21",
+    "tipo": "dia",
+    "tipo_etiqueta": "Declaración de impacto ambiental",
+    "sentido": "desfavorable",
+    "sentido_etiqueta": "desfavorable",
+    "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque eólico Xescabarex, de 75 MW de potencia instalada, y su infraestructura de evacuación, ubicado en la provincia de Lugo».",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26760",
+    "fuente": "BOE",
+    "puntos": 3,
+    "motivos": [
+     "1 municipio(s) en común",
+     "coinciden: lugo"
+    ]
+   }
   },
   "BOE-B-2026-36748": {
    "identificador": "BOE-B-2026-36748",
@@ -34113,8 +34129,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261216_20261219.html",
-   "actualizado": "2026-12-19"
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
   },
   "BOE-B-2026-41497": {
    "identificador": "BOE-B-2026-41497",
@@ -34234,8 +34250,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261216_20261219.html",
-   "actualizado": "2026-12-19"
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
   },
   "BOE-B-2026-41500": {
    "identificador": "BOE-B-2026-41500",
@@ -34341,8 +34357,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261216_20261219.html",
-   "actualizado": "2026-12-19"
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
   },
   "BOE-B-2026-41542": {
    "identificador": "BOE-B-2026-41542",
@@ -34460,8 +34476,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261216_20261219.html",
-   "actualizado": "2026-12-19",
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -34631,11 +34647,312 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261216_20261219.html",
-   "actualizado": "2026-12-19"
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
+  },
+  "BOE-B-2026-41828": {
+   "identificador": "BOE-B-2026-41828",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por el Club Marítimo Linense.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41828",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41828",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41828.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
+  },
+  "BOE-B-2026-41830": {
+   "identificador": "BOE-B-2026-41830",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por Club Deportivo Náutico Saladillo.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41830",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41830",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41830.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
+  },
+  "BOE-B-2026-41831": {
+   "identificador": "BOE-B-2026-41831",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+   "titulo": "Resolución de la Dirección General de Desarrollo Rural, Innovación y Formación Agroalimentaria por la que se somete a Información Pública la relación de bienes y derechos afectados, y se fija fecha para el levantamiento de Actas Previas a la Ocupación de los bienes y derechos necesarios para la realización de las obras relativas al \"Proyecto de Modernización del regadío en la Comunidad de Regantes Collarada 1ª Sección (Huesca)\". N.º de expediente SGRCNIR 21.308.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41831",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41831",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41831.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alcubierre",
+    "Almuniente",
+    "Grañén",
+    "Robres",
+    "Senes de Alcubierre"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-04",
+   "plazo_estimado": true,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES2410076",
+     "nombre": "Sierras de Alcubierre y Sigena",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000295",
+     "nombre": "Sierra de Alcubierre",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES0000291",
+     "nombre": "Serreta de Tramaced",
+     "tipo": "ZEPA"
+    }
+   ],
+   "n_especies": 19,
+   "n_aves": 14,
+   "especies_top": [
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Geronticus eremita",
+     "vernacular_es": "Ibis eremita",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Euchloe bazae",
+     "vernacular_es": "Azufrada Ibérica",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Falco vespertinus",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21",
+   "footprint": {
+    "version": 6,
+    "status": "ok",
+    "public_domain": 0,
+    "n_parcels": 52,
+    "n_matched": 52,
+    "foral": 0,
+    "declared_m2": {
+     "expropriation": 267929,
+     "easement": 17959,
+     "temporary": 205175
+    },
+    "parcels_m2": 3206303,
+    "catastro_date": "2026-08-21",
+    "geojson": "datos/footprints/BOE-B-2026-41831.geojson",
+    "natura": []
+   }
+  },
+  "BOE-B-2026-41844": {
+   "identificador": "BOE-B-2026-41844",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de concesión de aguas públicas, con destino a uso Agropecuario-regadío y un volumen de 552.406 m3/año a captar de la EDAR de Alcalá la Real (Jaén), en el término municipal de Alcalá la Real (Jaén) y Almedinilla (Córdoba). Expediente 7023/2017.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41844",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41844",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41844.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alcalá la Real"
+   ],
+   "provincias": [
+    "Jaén",
+    "Córdoba"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "7023/2017",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 9,
+   "n_aves": 5,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Triturus pygmaeus",
+     "vernacular_es": "Tritón Pigmeo",
+     "categoria_uicn": "NT",
+     "class": "Amphibia"
+    }
+   ],
+   "informe": "informes/informe_20261218_20261221.html",
+   "actualizado": "2026-12-21"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261218_20261221.html",
+   "desde": "2026-12-18",
+   "hasta": "2026-12-21",
+   "generado": "2026-12-21",
+   "n": 9
+  },
   {
    "fichero": "informes/informe_20261216_20261219.html",
    "desde": "2026-12-16",
@@ -46137,6 +46454,180 @@
    "tipo_etiqueta": "Informe de impacto ambiental",
    "sentido": "sin_eia",
    "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-26758": {
+   "identificador": "BOE-A-2026-26758",
+   "fecha": "2026-12-21",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulo de almacenamiento BAT Tagus, y su infraestructura de evacuación, para su hibridación con la planta fotovoltaica existente FV Tagus, en la provincia de Cáceres».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26758",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26758",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26758.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Alcántara"
+   ],
+   "provincias": [
+    "Cáceres"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 25.0,
+   "expediente": "MT05/219/2025",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-26759": {
+   "identificador": "BOE-A-2026-26759",
+   "fecha": "2026-12-21",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Almacenamiento energético \"ALM Vadux Solar\", de 55 MW de potencia instalada de almacenamiento energético, y almacenamiento \"ALM Julben Solar\", de 61,5 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Castellón».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26759",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26759",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26759.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "La Vall d’Uixó"
+   ],
+   "provincias": [
+    "Castellón"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 61.5,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-26760": {
+   "identificador": "BOE-A-2026-26760",
+   "fecha": "2026-12-21",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque eólico Xescabarex, de 75 MW de potencia instalada, y su infraestructura de evacuación, ubicado en la provincia de Lugo».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26760",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26760",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26760.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Castro de Rei",
+    "Castroverde",
+    "Pol",
+    "Lugo"
+   ],
+   "provincias": [
+    "Lugo"
+   ],
+   "plazo_dias": null,
+   "promotor": "Asterope Solar, SLU",
+   "potencia_mw": 75.0,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "desfavorable",
+   "sentido_etiqueta": "desfavorable",
+   "emparejado_con": "BOE-B-2026-36734",
+   "puntos": 3,
+   "motivos": [
+    "1 municipio(s) en común",
+    "coinciden: lugo"
+   ],
+   "firme": false
+  },
+  "BOE-A-2026-26761": {
+   "identificador": "BOE-A-2026-26761",
+   "fecha": "2026-12-21",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del «Proyecto de construcción para la mejora del abastecimiento a localidades con altas demandas estacionales y potencial turístico: Pasarón de la Vera (TM Pasarón, Cáceres)».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26761",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26761",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26761.pdf",
+   "fuente": "BOE",
+   "categoria": "otros",
+   "prioridad": 2,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Pasarón de la Vera"
+   ],
+   "provincias": [
+    "Cáceres"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-B-2026-41862": {
+   "identificador": "BOE-B-2026-41862",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Resolución del Departamento de Territorio, Vivienda y Transición Ecológica, Servicios Territoriales en Les Terres de L'Ebre, por la cual se otorga a la empresa Nedgia Catalunya, SA, la autorización administrativa, la declaración de utilidad pública y la aprobación del proyecto ejecutivo para la adaptación de las infraestructuras existentes y la ejecución de las instalaciones necesarias para la inyección de gas renovable de SPV Bio Salas, SL, en la red RAA-08, en el término municipal de Tortosa, en la comarca del Baix Ebre (exp. FUE-2026-05209306 y exp. DUP FUE-2026-05165388).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41862",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41862",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41862.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 2,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Tortosa"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "la empresa Nedgia Catalunya",
+   "potencia_mw": null,
+   "expediente": "FUE-2026-05209306",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
    "emparejado_con": "",
    "puntos": 0,
    "motivos": [],
