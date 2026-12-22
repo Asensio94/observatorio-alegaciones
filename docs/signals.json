@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-21T17:04Z",
+ "generated": "2026-12-22T15:12Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -20536,6 +20536,365 @@
     "promoter": "la empresa Nedgia Catalunya",
     "file": "FUE-2026-05209306",
     "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-41997",
+   "kind": "notice",
+   "date": "2026-12-22",
+   "title": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por la Sociedad Estiba del Puerto Bahía de Algeciras CPE, SA.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41997",
+   "sites": [
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES0000337"
+    },
+    {
+     "code": "ES6120006"
+    },
+    {
+     "code": "ES6120033"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Algeciras"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-22",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42004",
+   "kind": "notice",
+   "date": "2026-12-22",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a Información Pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del módulo de almacenamiento por baterías \"BAT Núñez de Balboa\" y su infraestructura de evacuación en la provincia de Badajoz. Exp.: PFOT-031-ALM.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42004",
+   "sites": [
+    {
+     "code": "ES4310072"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Hinojosa del Valle",
+    "Usagre"
+   ],
+   "provinces": [
+    "Badajoz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-15",
+   "status": null,
+   "value": {
+    "amount": 761.375,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "hidrogeno_baterias",
+    "promoter": "Proyecto Núñez de Balboa, S.L",
+    "file": "PFOT-031-ALM",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42008",
+   "kind": "notice",
+   "date": "2026-12-22",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública para la instalación de sistemas de medición de la calidad de las aguas y otras funcionalidades en los Embalses de Alange, Zújar y Orellana en los TT.MM. Alange, Castuera y Campanario (Badajoz). Referencia: OBCA 24/25.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42008",
+   "sites": [
+    {
+     "code": "ES4310010"
+    },
+    {
+     "code": "ES0000367"
+    },
+    {
+     "code": "ES0000334"
+    },
+    {
+     "code": "ES0000399"
+    },
+    {
+     "code": "ES0000397"
+    },
+    {
+     "code": "ES0000068"
+    },
+    {
+     "code": "ES4310026"
+    },
+    {
+     "code": "ES4310064"
+    },
+    {
+     "code": "ES4310065"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Alange",
+    "Castuera",
+    "Campanario"
+   ],
+   "provinces": [
+    "Badajoz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-05",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": "Nealis Digital Technologies S.L",
+    "file": "D-0185/2025",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42021",
+   "kind": "notice",
+   "date": "2026-12-22",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de La Puerta de Segura (Jaén). Expediente 4199/2021.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42021",
+   "sites": [
+    {
+     "code": "ES6160008"
+    },
+    {
+     "code": "ES0000035"
+    },
+    {
+     "code": "ES6160014"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "La Puerta de Segura"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-22",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "4199/2021",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42035",
+   "kind": "notice",
+   "date": "2026-12-22",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Andalucía por el que se somete a información pública, la solicitud de Autorización administrativa previa y Autorización administrativa de construcción del módulo por baterías \"BESS Las Quinientas\", para su hibridación con la instalación fotovoltaica y eólica \"Las Quinientas\", en la provincia de Cádiz. Expdte. PFot-032-ALM.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42035",
+   "sites": [
+    {
+     "code": "ES0000027"
+    },
+    {
+     "code": "ES6120014"
+    },
+    {
+     "code": "ES6120021"
+    },
+    {
+     "code": "ES6120011"
+    },
+    {
+     "code": "ES6180014"
+    },
+    {
+     "code": "ES6120027"
+    },
+    {
+     "code": "ES0000049"
+    },
+    {
+     "code": "ES6120025"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Jerez de la Frontera"
+   ],
+   "provinces": [
+    "Cádiz"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-15",
+   "status": null,
+   "value": {
+    "amount": 109.5,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": "BRUC LAS QUINIENTAS, S.L.U",
+    "file": "PEol-FV-252",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42046",
+   "kind": "resolution",
+   "date": "2026-12-22",
+   "title": "Resolución de la Dirección General de Energía por la que se concede la autorización administrativa y se declara, en concreto, la utilidad pública del proyecto denominado \"Línea aérea subterránea media tensión y centro de transformación privado para servicios auxiliares de la subestación SE 66 kV Drago\", en el término municipal de Icod de los Vinos, Isla de Tenerife, promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE24/004.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42046",
+   "sites": [
+    {
+     "code": "ES0000182"
+    },
+    {
+     "code": "ES2410030"
+    },
+    {
+     "code": "ES2410084"
+    },
+    {
+     "code": "ES0000183"
+    },
+    {
+     "code": "ES0000181"
+    },
+    {
+     "code": "ES2430082"
+    },
+    {
+     "code": "ES5130040"
+    },
+    {
+     "code": "ES0000021"
+    },
+    {
+     "code": "ES2410073"
+    },
+    {
+     "code": "ES5130017"
+    },
+    {
+     "code": "ES5130013"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Icod de los Vinos",
+    "Tenerife",
+    "Sociedad Anónima Unipersonal"
+   ],
+   "provinces": [
+    "Santa Cruz de Tenerife"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": "SE24/004",
+    "paired_with": "BOE-B-2026-29329"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42047",
+   "kind": "resolution",
+   "date": "2026-12-22",
+   "title": "Resolución de la Dirección General de Energía por la que se concede autorización administrativa y se declara, en concreto, la utilidad pública del proyecto denominado \"Nueva subestación Drago 66 kV\", en el término municipal de Icod de los Vinos, isla de Tenerife, promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE19/077.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42047",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Icod de los Vinos",
+    "Tenerife",
+    "Sociedad Anónima Unipersonal"
+   ],
+   "provinces": [
+    "Santa Cruz de Tenerife"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+    "file": "SE19/077",
+    "paired_with": "BOE-B-2026-36300"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42048",
+   "kind": "resolution",
+   "date": "2026-12-22",
+   "title": "Resolución de la Dirección General de Energía por la que se concede la autorización administrativa y declaración, en concreto, de utilidad pública, del proyecto denominado \"Reformado de los proyectos de ejecución de las líneas subterráneas de transporte de energía eléctrica a 66 kV, doble circuito Drago-Icod de los Vinos y Drago-Cuesta de la Villa/Los Realejos\", promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE-2019R078079.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42048",
+   "sites": [
+    {
+     "code": "ES0000182"
+    },
+    {
+     "code": "ES2410030"
+    },
+    {
+     "code": "ES2410084"
+    },
+    {
+     "code": "ES0000183"
+    },
+    {
+     "code": "ES0000181"
+    },
+    {
+     "code": "ES2430082"
+    },
+    {
+     "code": "ES5130040"
+    },
+    {
+     "code": "ES0000021"
+    },
+    {
+     "code": "ES2410073"
+    },
+    {
+     "code": "ES5130017"
+    },
+    {
+     "code": "ES5130013"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Icod de los Vinos"
+   ],
+   "provinces": [
+    "Santa Cruz de Tenerife"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE-2019R078079, y se ordena la modificación del planeamiento afectado",
+    "file": "SE-2019R078079",
+    "paired_with": "BOE-B-2026-29329"
    }
   }
  ]
