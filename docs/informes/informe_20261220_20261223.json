@@ -1,0 +1,2796 @@
+[
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42035",
+   "fecha": "2026-12-22",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Andalucía por el que se somete a información pública, la solicitud de Autorización administrativa previa y Autorización administrativa de construcción del módulo por baterías \"BESS Las Quinientas\", para su hibridación con la instalación fotovoltaica y eólica \"Las Quinientas\", en la provincia de Cádiz. Expdte. PFot-032-ALM.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42035",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42035",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42035.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Jerez de la Frontera"
+   ],
+   "provincias": [
+    "Cádiz"
+   ],
+   "plazo_dias": 15,
+   "promotor": "BRUC LAS QUINIENTAS, S.L.U",
+   "potencia_mw": 109.5,
+   "expediente": "PEol-FV-252",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000027",
+    "nombre": "Laguna de Medina",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 3.3
+   },
+   {
+    "sitecode": "ES6120014",
+    "nombre": "Laguna de Las Canteras y El Tejón",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 1.8
+   },
+   {
+    "sitecode": "ES6120021",
+    "nombre": "Río Guadalete",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES6120011",
+    "nombre": "Laguna de Los Tollos",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES6180014",
+    "nombre": "Salado de Lebrija-Las Cabezas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.2
+   },
+   {
+    "sitecode": "ES6120027",
+    "nombre": "Salado de San Pedro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.1
+   },
+   {
+    "sitecode": "ES0000049",
+    "nombre": "Los Alcornocales",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": null
+   },
+   {
+    "sitecode": "ES6120025",
+    "nombre": "Río Iro",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 8776,
+   "aves_amenazadas_registros": 8086,
+   "especies": [
+    {
+     "key": 2498302,
+     "scientificName": "Oxyura leucocephala",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Malvasía",
+     "registros": 805,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 398,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 20,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 8,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 1013,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 764,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 97,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5218525,
+     "scientificName": "Nyctalus lasiopterus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "registros": 67,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 49,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 12,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 11,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 10,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7406504,
+     "scientificName": "Ichthyaetus audouinii",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gaviota de Audouin",
+     "registros": 9,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 3607,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 434,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 402,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498259,
+     "scientificName": "Aythya nyroca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 325,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498390,
+     "scientificName": "Marmaronetta angustirostris",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Cerceta Pardilla",
+     "registros": 189,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 118,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 106,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8049830,
+     "scientificName": "Pararge aegeria",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Maculada",
+     "registros": 84,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 68,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 25,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 4564443,
+     "scientificName": "Geomalacus anguiformis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 7,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 11371927,
+     "scientificName": "Apricaphanius baeticus",
+     "class": null,
+     "order": "Cyprinodontiformes",
+     "vernacular_es": "Salinete",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2394622,
+     "scientificName": "Dicentrarchus labrax",
+     "class": null,
+     "order": "Perciformes",
+     "vernacular_es": "Baieta",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492949,
+     "scientificName": "Sylvia undata",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Curruca Rabilarga",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 39,
+   "n_aves": 26
+  },
+  "municipios_no_resueltos": [],
+  "footprint": "Footprint(status='no_table', version=6, n_rows=0, n_parcels=0, n_matched=0, unmatched=[], foral=0, public_domain=0, declared_m2={}, parcels_m2=0.0, catastro_date=None, geometry=None)"
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42168",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio de la Dependencia del Área Funcional de Industria y Energía de la Subdelegación del Gobierno en Guadalajara por el que se somete a información pública la solicitud de autorización administrativa previa y declaración de impacto ambiental de la planta fotovoltaica Alfiz Solar, de 52,8 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en los términos municipales de Lupiana, Guadalajara, Horche y Centenera, en la provincia de Guadalajara. Expte. PFot-1240.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42168",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42168",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42168.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Lupiana",
+    "Guadalajara",
+    "Horche",
+    "Centenera",
+    "Yebes",
+    "Valderachas",
+    "Anchuelo",
+    "Villalbilla",
+    "Torres de la Alameda",
+    "Loeches",
+    "Mejorada del Campo",
+    "San Fernando de Henares",
+    "Torrejón de Ardoz"
+   ],
+   "provincias": [
+    "Guadalajara"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Alfiz Solar, S.L.U",
+   "potencia_mw": 52.8,
+   "expediente": "PFot-1240",
+   "fecha_limite": "2027-02-08",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 1709,
+   "aves_amenazadas_registros": 1531,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 112,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 24,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 9,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2498302,
+     "scientificName": "Oxyura leucocephala",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Malvasía",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 124,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 107,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 74,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 53,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 1422012,
+     "scientificName": "Coenagrion mercuriale",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Agrion de Mercurio",
+     "registros": 13,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 4535386,
+     "scientificName": "Carcharodus baeticus",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Piquitos del marrubio",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2365755,
+     "scientificName": "Squalius pyrenaicus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 686,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 215,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 153,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 42,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 25,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 15,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 13,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8111395,
+     "scientificName": "Zygaena sarpedon",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498390,
+     "scientificName": "Marmaronetta angustirostris",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Cerceta Pardilla",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 1423891,
+     "scientificName": "Platycnemis acutipennis",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Caballito naranja",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051955,
+     "scientificName": "Gomphus simillimus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil mediterráneo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5739437,
+     "scientificName": "Plecotus austriacus",
+     "class": "Mammalia",
+     "order": "Chiroptera",
+     "vernacular_es": "Murciélago orejudo gris",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8102790,
+     "scientificName": "Zygaena occitanica",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 29,
+   "n_aves": 15
+  },
+  "municipios_no_resueltos": [
+   "Valderachas"
+  ]
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42004",
+   "fecha": "2026-12-22",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a Información Pública la solicitud de Autorización Administrativa Previa y Autorización Administrativa de Construcción del módulo de almacenamiento por baterías \"BAT Núñez de Balboa\" y su infraestructura de evacuación en la provincia de Badajoz. Exp.: PFOT-031-ALM.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42004",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42004",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42004.pdf",
+   "fuente": "BOE",
+   "categoria": "hidrogeno_baterias",
+   "prioridad": 5,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Hinojosa del Valle",
+    "Usagre"
+   ],
+   "provincias": [
+    "Badajoz"
+   ],
+   "plazo_dias": 15,
+   "promotor": "Proyecto Núñez de Balboa, S.L",
+   "potencia_mw": 761.375,
+   "expediente": "PFOT-031-ALM",
+   "fecha_limite": "2027-01-15",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES4310072",
+    "nombre": "Mina Mariquita",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 230,
+   "aves_amenazadas_registros": 208,
+   "especies": [
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 18,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 8,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 5,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 34,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 16,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2365755,
+     "scientificName": "Squalius pyrenaicus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 29,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 28,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 26,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 21,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 17,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 19,
+   "n_aves": 12
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42165",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre sometimiento a Información Pública del proyecto de Trazado: Autovía del nordeste A-2. Tramo: Conexión de la variante de Figueres de la carretera N-II con la autopista AP-7 al norte de Figueres Clave:12-GI-3770.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42165",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42165",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42165.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Girona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-08",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42008",
+   "fecha": "2026-12-22",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública para la instalación de sistemas de medición de la calidad de las aguas y otras funcionalidades en los Embalses de Alange, Zújar y Orellana en los TT.MM. Alange, Castuera y Campanario (Badajoz). Referencia: OBCA 24/25.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42008",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42008",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42008.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alange",
+    "Castuera",
+    "Campanario"
+   ],
+   "provincias": [
+    "Badajoz"
+   ],
+   "plazo_dias": null,
+   "promotor": "Nealis Digital Technologies S.L",
+   "potencia_mw": null,
+   "expediente": "D-0185/2025",
+   "fecha_limite": "2027-02-05",
+   "plazo_estimado": true
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES4310010",
+    "nombre": "La Serena",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 508.3
+   },
+   {
+    "sitecode": "ES0000367",
+    "nombre": "La Serena y Sierras Periféricas",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 507.6
+   },
+   {
+    "sitecode": "ES0000334",
+    "nombre": "Sierras Centrales y Embalse de Alange",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 51.8
+   },
+   {
+    "sitecode": "ES0000399",
+    "nombre": "Embalse del Zujar",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 7.4
+   },
+   {
+    "sitecode": "ES0000397",
+    "nombre": "Embalse de la Serena",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 5.1
+   },
+   {
+    "sitecode": "ES0000068",
+    "nombre": "Embalse de Orellana y Sierra de Pela",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 4.2
+   },
+   {
+    "sitecode": "ES4310026",
+    "nombre": "Río Guadiana Alto - Zujar",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.9
+   },
+   {
+    "sitecode": "ES4310064",
+    "nombre": "Río Ortiga",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.7
+   },
+   {
+    "sitecode": "ES4310065",
+    "nombre": "Río Palomillas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.1
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 4473,
+   "aves_amenazadas_registros": 4392,
+   "especies": [
+    {
+     "key": 5229138,
+     "scientificName": "Vanellus gregarius",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría sociable",
+     "registros": 2,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2474921,
+     "scientificName": "Otis tarda",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Avutarda",
+     "registros": 319,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 223,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 32,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 18,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 611,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 113,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 79,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 21,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481721,
+     "scientificName": "Tringa flavipes",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Patiamarillo Menor, Chorlo Chico\"",
+     "registros": 18,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 10,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2430565,
+     "scientificName": "Pelobates cultripes",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo de Espuelas",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2439683,
+     "scientificName": "Eliomys quercinus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Lirón Careto",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2365755,
+     "scientificName": "Squalius pyrenaicus",
+     "class": null,
+     "order": "Cypriniformes",
+     "vernacular_es": "Cacho",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481062,
+     "scientificName": "Falco vespertinus",
+     "class": "Aves",
+     "order": "Falconiformes",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 957,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 642,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 495,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 296,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 256,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 194,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 76,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 24,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 23,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051947,
+     "scientificName": "Gomphus pulchellus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil de charcas",
+     "registros": 7,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 6,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 8111395,
+     "scientificName": "Zygaena sarpedon",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "",
+     "registros": 4,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 3,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438492,
+     "scientificName": "Arvicola sapidus",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Rata de Agua",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 35,
+   "n_aves": 25
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41997",
+   "fecha": "2026-12-22",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por la Sociedad Estiba del Puerto Bahía de Algeciras CPE, SA.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41997",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41997",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-41997.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Algeciras"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-22",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES0000049",
+    "nombre": "Los Alcornocales",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 23.0
+   },
+   {
+    "sitecode": "ES0000337",
+    "nombre": "Estrecho",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 21.3
+   },
+   {
+    "sitecode": "ES6120006",
+    "nombre": "Marismas del Río Palmones",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 0.8
+   },
+   {
+    "sitecode": "ES6120033",
+    "nombre": "Fondos Marinos Marismas del Río Palmones",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.0
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 6407,
+   "aves_amenazadas_registros": 6285,
+   "especies": [
+    {
+     "key": 5229360,
+     "scientificName": "Puffinus mauretanicus",
+     "class": "Aves",
+     "order": "Procellariiformes",
+     "vernacular_es": "Pardela balear",
+     "registros": 98,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2419310,
+     "scientificName": "Myliobatis aquila",
+     "class": "Elasmobranchii",
+     "order": "Myliobatiformes",
+     "vernacular_es": "Aguila de mar",
+     "registros": 5,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 9487001,
+     "scientificName": "Gyps africanus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre de espalda blanca",
+     "registros": 4,
+     "categoria_uicn": "CR",
+     "categoria_es": "En peligro crítico"
+    },
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 3785,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 5,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 4,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480377,
+     "scientificName": "Terathopius ecaudatus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Águila volatinera",
+     "registros": 4,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 338,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 107,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 91,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 58,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481741,
+     "scientificName": "Calidris ferruginea",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos zarapitín",
+     "registros": 23,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481353,
+     "scientificName": "Fratercula arctica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Frailecillo Atlántico",
+     "registros": 14,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2431776,
+     "scientificName": "Salamandra salamandra",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Salamandra Común",
+     "registros": 8,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2440718,
+     "scientificName": "Balaenoptera physalus",
+     "class": "Mammalia",
+     "order": "Cetacea",
+     "vernacular_es": "Ballena Aleta",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 4564582,
+     "scientificName": "Ganula gadirana",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "",
+     "registros": 6,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2441461,
+     "scientificName": "Testudo graeca",
+     "class": "Testudines",
+     "order": null,
+     "vernacular_es": "Tortuga Mora",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481205,
+     "scientificName": "Rissa tridactyla",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Gallego patinegro",
+     "registros": 4,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2407107,
+     "scientificName": "Balistes capriscus",
+     "class": null,
+     "order": "Tetraodontiformes",
+     "vernacular_es": "Ballesta",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481776,
+     "scientificName": "Arenaria interpres",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Playero Turco",
+     "registros": 388,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 323,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481759,
+     "scientificName": "Calidris alpina",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Correlimos Común",
+     "registros": 317,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 7788295,
+     "scientificName": "Haematopus ostralegus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 224,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481792,
+     "scientificName": "Numenius arquata",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "",
+     "registros": 110,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498259,
+     "scientificName": "Aythya nyroca",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "",
+     "registros": 88,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 68,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 51,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481681,
+     "scientificName": "Limosa lapponica",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colipinta",
+     "registros": 46,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5229165,
+     "scientificName": "Aegypius monachus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Buitre Negro",
+     "registros": 44,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2498352,
+     "scientificName": "Somateria mollissima",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Eider Común",
+     "registros": 35,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 22,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481685,
+     "scientificName": "Limosa limosa",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Aguja Colinegra",
+     "registros": 22,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 4564443,
+     "scientificName": "Geomalacus anguiformis",
+     "class": "Gastropoda",
+     "order": "Stylommatophora",
+     "vernacular_es": "",
+     "registros": 18,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480491,
+     "scientificName": "Circus macrourus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguilucho Papialbo",
+     "registros": 9,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 8,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5219616,
+     "scientificName": "Erinaceus europaeus",
+     "class": "Mammalia",
+     "order": "Erinaceomorpha",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "registros": 7,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5201064,
+     "scientificName": "Hippocampus guttulatus",
+     "class": null,
+     "order": "Syngnathiformes",
+     "vernacular_es": "Caballito de mar",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 40,
+   "n_aves": 28
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41831",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+   "titulo": "Resolución de la Dirección General de Desarrollo Rural, Innovación y Formación Agroalimentaria por la que se somete a Información Pública la relación de bienes y derechos afectados, y se fija fecha para el levantamiento de Actas Previas a la Ocupación de los bienes y derechos necesarios para la realización de las obras relativas al \"Proyecto de Modernización del regadío en la Comunidad de Regantes Collarada 1ª Sección (Huesca)\". N.º de expediente SGRCNIR 21.308.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41831",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41831",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41831.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alcubierre",
+    "Almuniente",
+    "Grañén",
+    "Robres",
+    "Senes de Alcubierre"
+   ],
+   "provincias": [
+    "Huesca"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-04",
+   "plazo_estimado": true
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES2410076",
+    "nombre": "Sierras de Alcubierre y Sigena",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 60.7
+   },
+   {
+    "sitecode": "ES0000295",
+    "nombre": "Sierra de Alcubierre",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 40.2
+   },
+   {
+    "sitecode": "ES0000291",
+    "nombre": "Serreta de Tramaced",
+    "tipo": "ZEPA",
+    "sitetype": "A",
+    "solape_km2": 4.5
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 172,
+   "aves_amenazadas_registros": 162,
+   "especies": [
+    {
+     "key": 2480696,
+     "scientificName": "Neophron percnopterus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Alimoche",
+     "registros": 12,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2480770,
+     "scientificName": "Geronticus eremita",
+     "class": "Aves",
+     "order": "Pelecaniformes",
+     "vernacular_es": "Ibis eremita",
+     "registros": 6,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 4535288,
+     "scientificName": "Euchloe bazae",
+     "class": "Insecta",
+     "order": "Lepidoptera",
+     "vernacular_es": "Azufrada Ibérica",
+     "registros": 3,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 2,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 30,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 16,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2481062,
+     "scientificName": "Falco vespertinus",
+     "class": "Aves",
+     "order": "Falconiformes",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480327,
+     "scientificName": "Pluvialis squatarola",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Chorlito Gris",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 39,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480242,
+     "scientificName": "Vanellus vanellus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "Avefría Europea",
+     "registros": 29,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 22,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2480649,
+     "scientificName": "Gypaetus barbatus",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2481765,
+     "scientificName": "Calidris canutus",
+     "class": "Aves",
+     "order": "Charadriiformes",
+     "vernacular_es": "\"Playero Rojo, Playero Pecho Rufo\"",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5051955,
+     "scientificName": "Gomphus simillimus",
+     "class": "Insecta",
+     "order": "Odonata",
+     "vernacular_es": "Alguacil mediterráneo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 5228228,
+     "scientificName": "Tetrax tetrax",
+     "class": "Aves",
+     "order": "Otidiformes",
+     "vernacular_es": "Sisón",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 9411857,
+     "scientificName": "Caprimulgus ruficollis",
+     "class": "Aves",
+     "order": "Caprimulgiformes",
+     "vernacular_es": "Chotacabras Pardo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 19,
+   "n_aves": 14
+  },
+  "municipios_no_resueltos": [],
+  "footprint": "Footprint(status='ok', version=6, n_rows=52, n_parcels=52, n_matched=52, unmatched=[], foral=0, public_domain=0, declared_m2={'expropriation': 267929, 'easement': 17959, 'temporary': 205175}, parcels_m2=3206303, catastro_date='2026-08-21', geometry={'type': 'MultiPolygon', 'coordinates': [[[[-0.46426735130227703, 41.84767488431311], [-0.464796509364064, 41.847213671785816], [-0.46482582677289613, 41.84713011390246], [-0.46470354507891093, 41.846719264504756], [-0.46478206644319353, 41.846600589583545], [-0.4649618864402401, 41.84643606020407], [-0.46539478912806675, 41.84621894095023], [-0.46622398768708667, 41.846055778387175], [-0.46696230780389525, 41.846000926982505], [-0.4686723820064994, 41.84612285713681], [-0.46870538626248404, 41.8461624905867], [-0.4688515397159887, 41.84619165062712], [-0.4693350096880462, 41.846228157754034], [-0.4699405018728866, 41.846105515917436], [-0.47001720856639656, 41.8461395379348], [-0.4704656272116795, 41.846188326319336], [-0.47062490825803144, 41.846321431666745], [-0.47071907959387954, 41.84634935379248], [-0.47150098918022076, 41.84606857420485], [-0.47205504857262537, 41.84607429349585], [-0.4714369186780719, 41.84671342849703], [-0.47025508280660727, 41.84771622545462], [-0.4702802485492706, 41.847759198009875], [-0.4702322827041061, 41.84782406428458], [-0.4702548888710185, 41.848203892229215], [-0.4700966930773567, 41.84856559600192], [-0.469909047010719, 41.848879909617715], [-0.4696902555064239, 41.84914400373229], [-0.46950813960065335, 41.84922635582665], [-0.46921746421270133, 41.84927290213696], [-0.46891556415635466, 41.84925588853224], [-0.4686041580199565, 41.849324130726565], [-0.4680615491610395, 41.84962277728085], [-0.46761097414105984, 41.84999126636007], [-0.4674663028901615, 41.850070838915826], [-0.46682439040330603, 41.85002875580906], [-0.46680092387401806, 41.85019601827215], [-0.4665364505771562, 41.85028654455459], [-0.46577177199755054, 41.85035486019706], [-0.4652839038682181, 41.85048079766842], [-0.4611436756678207, 41.85210726417386], [-0.46012193430020804, 41.84846572158637], [-0.46013752692971177, 41.84840347546565], [-0.4618525392014341, 41.84777146096406], [-0.4619516700354142, 41.84778662147592], [-0.46199967447011103, 41.84794330526333], [-0.4620603499513259, 41.847935099225225], [-0.46212302786130766, 41.84816829885347], [-0.46273624532474733, 41.8481678963495], [-0.46426735130227703, 41.84767488431311]]], [[[-0.45023628129712606, 41.854775293163165], [-0.4498295301368489, 41.854852983580216], [-0.4496946129780891, 41.8548499859214], [-0.4494043415027026, 41.85465207045928], [-0.4491656076458605, 41.854554206977774], [-0.44921662656447414, 41.85432551011422], [-0.4494403525063539, 41.854194402586884], [-0.4501215068986553, 41.85394711359385], [-0.4508674866945082, 41.853765918132325], [-0.4506524869414265, 41.853465479135195], [-0.4506199221689115, 41.85324424621633], [-0.4513357670086384, 41.8531458675758], [-0.4516563378461398, 41.853066168335914], [-0.45172581773549697, 41.85321234577899], [-0.4525116327704119, 41.85296483532642], [-0.45273614965959885, 41.85293487519069], [-0.45363719514371775, 41.85336517725618], [-0.4539585262912878, 41.853581962972925], [-0.45441337098449147, 41.853703544503624], [-0.4552853837388531, 41.853861121266064], [-0.4558261763291428, 41.854084568266046], [-0.456316578622121, 41.85434553137918], [-0.45640236809430057, 41.854445236735685], [-0.45643122835024663, 41.85454980449192], [-0.4564057045865305, 41.85464668281855], [-0.45629630746203564, 41.85481122803001], [-0.4557851468339573, 41.85516779017613], [-0.4557253921526714, 41.855383598090285], [-0.45572955366150475, 41.855621896606344], [-0.4555660467505526, 41.855671497026016], [-0.45524370919837315, 41.85569226932385], [-0.45492385954001335, 41.85565032470563], [-0.4543802128006674, 41.85549552521288], [-0.45423050414549, 41.855513098538935], [-0.45377656224905627, 41.855447372893465], [-0.4532972042436117, 41.855433225729655], [-0.45292524231839926, 41.85517776001289], [-0.4527667389543674, 41.85511345269629], [-0.4527259741061521, 41.85519963513569], [-0.45255098392551696, 41.855265367153436], [-0.45222462823860593, 41.855272082633434], [-0.4519245424186756, 41.855202740113555], [-0.4516982697641288, 41.855034079407304], [-0.4514363249021175, 41.8549446887004], [-0.45122221405649804, 41.85493993440125], [-0.45102761045720785, 41.8547928693118], [-0.45023628129712606, 41.854775293163165]]], [[[-0.5026544206431144, 41.88117460344686], [-0.5022477388369626, 41.88078696501435], [-0.502250675145614, 41.88075181580242], [-0.5043902121091002, 41.88105502650216], [-0.5065258793601721, 41.88145204496458], [-0.5071493882074137, 41.88172513974381], [-0.5076236462818182, 41.88182937136358], [-0.5077810270550093, 41.88189465955703], [-0.5079350731171648, 41.88199923097344], [-0.5082284631380287, 41.88231999750898], [-0.5077456789275595, 41.882685962093234], [-0.5072044138856562, 41.88300301314828], [-0.5057831710463888, 41.88360119827345], [-0.5049383776566203, 41.884034122132945], [-0.5043083142901059, 41.88452016098427], [-0.5031065722882747, 41.88484669404443], [-0.5022602008725858, 41.885040907062525], [-0.5017189796120808, 41.88484549677691], [-0.5010268618535182, 41.88254860225906], [-0.5012216385202809, 41.88259427025033], [-0.501313142186973, 41.88253466200327], [-0.50268720844777, 41.881384704314975], [-0.5027588376378035, 41.88137734701749], [-0.5027449287509176, 41.881301304669485], [-0.5026544206431144, 41.88117460344686]]], [[[-0.48653065084610847, 41.89126013450499], [-0.4865296012377205, 41.89168924198739], [-0.4862907568418634, 41.89177100321658], [-0.4862383021213546, 41.891857481561566], [-0.48623939586693676, 41.89209688194623], [-0.4861767671888885, 41.89217539235228], [-0.4859487759275259, 41.89225081628042], [-0.48585127632537284, 41.89237034992435], [-0.48570526113982404, 41.89265101207977], [-0.48566592322326496, 41.89296220412671], [-0.48545938457286364, 41.893046657136956], [-0.48451462890023067, 41.891755124248505], [-0.48448832233355077, 41.891657824452835], [-0.48462202485804884, 41.89150036464302], [-0.4848213173086377, 41.89136090845905], [-0.4854985702443849, 41.8911307978064], [-0.485867406589971, 41.89092778484264], [-0.48614641634232086, 41.89083906463821], [-0.48649342310589766, 41.890885034541085], [-0.4865809387300033, 41.89095233392616], [-0.48653065084610847, 41.89126013450499]]], [[[-0.4847222712391982, 41.894162084527146], [-0.48312951280939065, 41.89254580924133], [-0.483254806944117, 41.89234187643837], [-0.4832351033721362, 41.89184945297446], [-0.4831830397801222, 41.89164387768557], [-0.4832358419504433, 41.8915024724879], [-0.4840521732150303, 41.89146931694422], [-0.48414689236855923, 41.8917182446547], [-0.4843450628234892, 41.89184056576701], [-0.4850604241908716, 41.89294524010008], [-0.4851391761223323, 41.893122220300675], [-0.4850994539782479, 41.89335099987152], [-0.485222468391384, 41.89362558305809], [-0.4852642644076858, 41.89401924541621], [-0.48480314489284965, 41.894168359924976], [-0.4847222712391982, 41.894162084527146]]], [[[-0.45735288594783385, 41.89361857535717], [-0.4606085459388392, 41.89366607381866], [-0.46073756478009925, 41.89408454915284], [-0.45732222160150693, 41.89403891996626], [-0.45735288594783385, 41.89361857535717]]], [[[-0.451200457318533, 41.89708228061332], [-0.4517503102020712, 41.8967714512829], [-0.45212636424660757, 41.89651457842098], [-0.4522005787673668, 41.896403382710716], [-0.4524334134227284, 41.895852890350184], [-0.45267372606430883, 41.89562956604194], [-0.45357986335126543, 41.89622550989916], [-0.45193826543579857, 41.897567599276165], [-0.451200457318533, 41.89708228061332]]], [[[-0.47482994995336775, 41.900149521189235], [-0.47513782738375837, 41.90172682352733], [-0.47542647495279966, 41.902575402096545], [-0.4746265580771484, 41.90260742012786], [-0.47210757609630477, 41.90280752483123], [-0.4720046146924661, 41.902557505572695], [-0.4716782602243182, 41.90258849639931], [-0.47021144417216815, 41.90224248366847], [-0.46912684499310053, 41.902135976913726], [-0.46905585060688365, 41.90173320017871], [-0.4702444257263461, 41.90160614064305], [-0.4716725245674859, 41.900984700743926], [-0.4733796674119287, 41.90074799321451], [-0.4730398995389047, 41.899353703665476], [-0.4742474464398415, 41.898991962391335], [-0.47482994995336775, 41.900149521189235]]], [[[-0.4719640423145457, 41.906024038554264], [-0.4699026559914584, 41.90509601788001], [-0.46835403418698207, 41.90499439772995], [-0.4683377645050749, 41.90488767966312], [-0.46949302416367744, 41.90450998082251], [-0.4695409605706785, 41.90424275335678], [-0.47209316857690314, 41.90434477340252], [-0.4721003607574255, 41.904303054586265], [-0.4677850852836593, 41.904099536925216], [-0.4669845348207389, 41.904232353075535], [-0.4662535852241951, 41.90399853649182], [-0.4663691866443264, 41.90369723571063], [-0.46810104804803054, 41.90378275227492], [-0.46875922911619, 41.90378386179975], [-0.4688059796687008, 41.90311981038585], [-0.4736506177582907, 41.90279882949959], [-0.47324984874612286, 41.904119712600085], [-0.47386205402871723, 41.90590617828875], [-0.472696976045676, 41.90664538008135], [-0.47233711935200645, 41.90643742994807], [-0.4719640423145457, 41.906024038554264]]], [[[-0.45211156806643904, 41.91118507639838], [-0.4514003682162267, 41.9106030823402], [-0.4520196280936558, 41.91050237401652], [-0.452619467189335, 41.91111674489258], [-0.45211156806643904, 41.91118507639838]]], [[[-0.45339152225322854, 41.91150609622304], [-0.4531938327422023, 41.91189274238851], [-0.4534324666717091, 41.911988997137264], [-0.453202546208724, 41.91243130005605], [-0.4529659031499459, 41.91231527618013], [-0.45284318826358294, 41.91095753899786], [-0.45339152225322854, 41.91150609622304]]], [[[-0.4705778294935399, 41.916162497334284], [-0.46868895643945385, 41.91544719692828], [-0.4706312741350641, 41.913047211802905], [-0.470896997238259, 41.91269671148439], [-0.47095957828998847, 41.91255922051438], [-0.4726947917808791, 41.91298741527097], [-0.4729175425167673, 41.91403645872612], [-0.4732125309620419, 41.9147462209661], [-0.4705778294935399, 41.916162497334284]]], [[[-0.4500348352936188, 41.914912094662455], [-0.45090643459990404, 41.91455880699131], [-0.4511136358465956, 41.914869157374646], [-0.4503396081743009, 41.91519156312925], [-0.45017415322056564, 41.9151559161699], [-0.4501143884350232, 41.9151125309697], [-0.4500348352936188, 41.914912094662455]]], [[[-0.43296797174224416, 41.84756650799271], [-0.43216998536405, 41.84758810005309], [-0.4318370124302134, 41.847806243782244], [-0.43156172075780297, 41.84786501652397], [-0.4313684032216639, 41.84796731588874], [-0.431133611597312, 41.84802231084687], [-0.43089034183946606, 41.84813276750665], [-0.4304354120701948, 41.84849353251394], [-0.4302292550157243, 41.84860941607807], [-0.4292285129293877, 41.84900433091254], [-0.4288950059445064, 41.849277299894126], [-0.42807369386087823, 41.849751062596056], [-0.4278748595182503, 41.850459153359175], [-0.4270055655611311, 41.84996631126101], [-0.42734890418720967, 41.84985999713983], [-0.4274441724557291, 41.84978810396522], [-0.4277174607017614, 41.84938599612962], [-0.42780363727987547, 41.84931551995762], [-0.4282226364606851, 41.84911246425144], [-0.4287067860139104, 41.84900885063228], [-0.4292313020429854, 41.848817611101104], [-0.4303054080881209, 41.84828699875577], [-0.4306576558056206, 41.84794879207807], [-0.43095230678082513, 41.84774645500253], [-0.4310182274476364, 41.84766732762731], [-0.43103486421736265, 41.847531710907575], [-0.4309150332183551, 41.847308744583636], [-0.4309134610421128, 41.84723369025424], [-0.4312826020022054, 41.84712316407277], [-0.43205106043521074, 41.84620825716062], [-0.4321284639331729, 41.84599258636353], [-0.432629994546229, 41.846067931839855], [-0.43271195906096394, 41.846120558418455], [-0.4327936092439041, 41.84625315482136], [-0.43273255371317554, 41.84653592094449], [-0.4328285141097275, 41.846711250677885], [-0.4330933951865753, 41.84684920560572], [-0.433193911139356, 41.84701923336987], [-0.4334492699966721, 41.84715139088166], [-0.43348606113136207, 41.847228313398524], [-0.4334830689482579, 41.84731803532883], [-0.4334018706209367, 41.847420863780414], [-0.433268327770271, 41.847501362302225], [-0.43296797174224416, 41.84756650799271]]], [[[-0.4302711393269983, 41.848261465333714], [-0.42882343482686597, 41.84893536388973], [-0.4282000674387369, 41.849080527996115], [-0.42777197555286134, 41.849288062920266], [-0.4276774547209403, 41.849365376665645], [-0.42740579571248666, 41.8497658998616], [-0.42732021360564526, 41.84983053521802], [-0.42696536802212864, 41.84994145448569], [-0.42627263337610777, 41.849548571973905], [-0.4244176588082592, 41.848904365161914], [-0.4229420069965706, 41.848626179527066], [-0.4231116900192221, 41.848461939184766], [-0.4231749618705448, 41.84844003439125], [-0.4240485399742443, 41.848441009634996], [-0.42427372144864867, 41.84842742080743], [-0.4244264203820031, 41.84835628303271], [-0.42459390780877065, 41.848378683359094], [-0.42521065850078016, 41.84856039442208], [-0.4254528348086705, 41.84874766019441], [-0.4255952596874835, 41.84892628950441], [-0.4256331290097067, 41.84903917217158], [-0.4257703389871865, 41.84914680792414], [-0.4260047941287479, 41.84918133954529], [-0.42620636295376024, 41.84894585255369], [-0.4263376080882075, 41.848631787997654], [-0.426218677630538, 41.848329675259414], [-0.42625769743512204, 41.848134762064596], [-0.42623737671063777, 41.848034791276504], [-0.4260796585852393, 41.84790697328212], [-0.4263928676614546, 41.84786392815103], [-0.42756507650872694, 41.84750025890186], [-0.42775445919585026, 41.84741210260628], [-0.4279769897666699, 41.84721527162968], [-0.42827131297379933, 41.84703310732058], [-0.42829588200897384, 41.846976200169635], [-0.42818327599926187, 41.846885775099715], [-0.4279962507391154, 41.846867084945195], [-0.4274562874037087, 41.847011322187605], [-0.42713553556669825, 41.847014305063006], [-0.42684402071422345, 41.84696715372038], [-0.4266072916763936, 41.84688439132252], [-0.42722530203792886, 41.84684836169457], [-0.42783913700891013, 41.846558894762296], [-0.42808612830952353, 41.84651498696379], [-0.42844977376082627, 41.846529443192864], [-0.4288368726001558, 41.84664393881371], [-0.429084328095688, 41.846639395037435], [-0.4293747360728728, 41.84640463576179], [-0.42944475193320136, 41.84639467624143], [-0.42966399644139386, 41.84646595950264], [-0.43062237332283926, 41.84697437457463], [-0.4307547180755748, 41.84714331573831], [-0.43086675461499874, 41.84722399918358], [-0.43087029266295174, 41.847322152616705], [-0.43098698671528624, 41.847536222995174], [-0.43097276223922093, 41.84765370178337], [-0.4309148121303225, 41.84772327665891], [-0.4306222679899783, 41.847924134300236], [-0.4302711393269983, 41.848261465333714]]], [[[-0.4344395155844041, 41.851135237421715], [-0.43392826684659463, 41.85135922304859], [-0.43363897864723094, 41.85139130048892], [-0.43342506586615537, 41.85145721372159], [-0.4328470758032202, 41.851557852311245], [-0.4314358681407252, 41.850940177205935], [-0.43160463383130004, 41.85075032698351], [-0.4317504872413425, 41.85065740762649], [-0.4319658299490989, 41.85068816276121], [-0.4316724904759544, 41.85041826698851], [-0.43148558205626275, 41.85030610389084], [-0.4314690947245452, 41.85018838811945], [-0.4314845216051067, 41.850124971592834], [-0.43185830823337235, 41.84976319307164], [-0.4318171776375136, 41.849511818802696], [-0.43191062298873323, 41.84936495202808], [-0.43197858599306077, 41.849328107475024], [-0.4320529299996538, 41.849354536982126], [-0.43214204452317756, 41.84946937456206], [-0.4321646998312194, 41.84958047381898], [-0.43214340047125016, 41.849661230509284], [-0.43218428693810335, 41.8496960073787], [-0.43224166021227617, 41.84969503941239], [-0.4328536861927105, 41.84941765875219], [-0.43304737657432774, 41.84944459538869], [-0.4344395155844041, 41.851135237421715]]], [[[-0.4390166284531843, 41.858311134209906], [-0.4378184137591879, 41.85827619736836], [-0.4378194472155428, 41.858235243635185], [-0.43814556036227403, 41.858017826004755], [-0.43826433242417373, 41.85784909483431], [-0.4385926031634634, 41.8573150768809], [-0.4386886875227889, 41.85689988799818], [-0.43882121228757276, 41.856664189074806], [-0.4390158238070806, 41.85644536544373], [-0.43981072081119926, 41.85579441104212], [-0.44014219097702184, 41.85557206373812], [-0.44043037113700617, 41.855537963980446], [-0.44047556384943337, 41.855552570671506], [-0.44046010565873345, 41.85564714810481], [-0.44024377382276064, 41.85570104220038], [-0.44014346096039064, 41.85578174931673], [-0.43994066636531404, 41.856109183612034], [-0.44170829063384204, 41.85598955147589], [-0.4417160710279951, 41.856141834484674], [-0.44200796037835044, 41.8565978242699], [-0.4420111340053246, 41.85668741360511], [-0.4435114360373869, 41.85879318663535], [-0.4437532160601821, 41.8588626936067], [-0.44402359487486504, 41.85861961191213], [-0.44541660408122463, 41.85933849453354], [-0.44577518484905737, 41.859442747854835], [-0.447138794629308, 41.85999317557847], [-0.44715315247602877, 41.86011975758055], [-0.4481682061107845, 41.86020834283725], [-0.4485368216903207, 41.86030587611812], [-0.4488839725055239, 41.8604160797398], [-0.4491228453019071, 41.860716512061714], [-0.44858096116424817, 41.86116178702112], [-0.4450570315155718, 41.861131309579854], [-0.4446411981715071, 41.8612120212065], [-0.4397071804237087, 41.857130107230375], [-0.4390166284531843, 41.858311134209906]]], [[[-0.43287553095691195, 41.86028411529875], [-0.43284220300851683, 41.858028426661505], [-0.4329328773244251, 41.858002315787886], [-0.43308961780085165, 41.85788757397223], [-0.43447307122881856, 41.856760528231106], [-0.435373300965287, 41.857589105446], [-0.43556128377504083, 41.85771425473023], [-0.43692739528908414, 41.85827431548454], [-0.4372165822010278, 41.85832994504666], [-0.43771588073417533, 41.858345955603184], [-0.4378228038370159, 41.85872424835965], [-0.4378375518400397, 41.8591904522628], [-0.4379139538706944, 41.85952762713471], [-0.4378967579662981, 41.85969574346732], [-0.4377379261846042, 41.85995039667593], [-0.4372300459678902, 41.8601699686852], [-0.4366155622820463, 41.86053080151956], [-0.4359657754173776, 41.86066254314295], [-0.43442803012200054, 41.86061557234953], [-0.4344397844210056, 41.86032170287436], [-0.43287553095691195, 41.86028411529875]]], [[[-0.442632264731461, 41.86965181205706], [-0.44441006070374206, 41.86956136608976], [-0.44451669647111136, 41.86962173831532], [-0.4445621074461826, 41.87031440108268], [-0.4446157385223064, 41.87054686619063], [-0.44469568223358463, 41.87067842082465], [-0.44499683719153044, 41.87100978734086], [-0.4454497829671376, 41.87170485690884], [-0.44536362362468274, 41.87178669386266], [-0.44415231758077856, 41.872128156350215], [-0.44376147342912575, 41.872187716574736], [-0.442632264731461, 41.86965181205706]]], [[[-0.44915188061116346, 41.87063642492848], [-0.44869887050237695, 41.871074668690106], [-0.44843926582685245, 41.87123379532249], [-0.446979338070811, 41.87193720031777], [-0.44541488000871865, 41.86933283153166], [-0.447722701714321, 41.86881221122306], [-0.4488467923440766, 41.86849551931229], [-0.44973894253588204, 41.8699812343095], [-0.44915188061116346, 41.87063642492848]]], [[[-0.4388654546537096, 41.874652624921126], [-0.43809433196396547, 41.87501591256769], [-0.4373074314568437, 41.874998975102635], [-0.43609786383570115, 41.87461343684893], [-0.4357626855335343, 41.872638976662344], [-0.4362318681763241, 41.872591280309244], [-0.43648999285581963, 41.872470063222735], [-0.437238733249463, 41.871442283310095], [-0.4373881716931539, 41.87131494481527], [-0.4388654546537096, 41.874652624921126]]], [[[-0.4275964764955935, 41.88168616028644], [-0.4311667492020126, 41.881730826263805], [-0.4357029595208717, 41.88274150190866], [-0.4353042074839885, 41.883719633674524], [-0.4284176022039084, 41.88290648332641], [-0.42742865994218926, 41.881759849040094], [-0.4274899421183201, 41.88171024957091], [-0.4275964764955935, 41.88168616028644]]], [[[-0.42826534317374265, 41.861143908608256], [-0.42757607713688106, 41.86276104803422], [-0.4271268937914359, 41.86393957525062], [-0.4270501991080225, 41.86400440939757], [-0.4269484101081461, 41.86401005267582], [-0.4261567209302136, 41.863815696410455], [-0.4246901589610595, 41.863221462964376], [-0.4234202354765875, 41.86299618312404], [-0.4239388898032565, 41.86243811361341], [-0.42408377136408915, 41.86234635332648], [-0.42432016952003954, 41.862282673600994], [-0.42482313102735764, 41.86225613482629], [-0.42506800129504546, 41.86215544936976], [-0.42510638841912934, 41.86198249715335], [-0.42506249634329846, 41.86108543313186], [-0.4250997664001408, 41.86074602180549], [-0.42566767026668245, 41.86029874057601], [-0.4258369998122681, 41.8600989154484], [-0.42687504237852886, 41.860637688179445], [-0.4276632506399036, 41.86079476706622], [-0.4278915981011947, 41.86088354914018], [-0.42826534317374265, 41.861143908608256]]], [[[-0.4249186472164385, 41.861779525487364], [-0.4249186714853724, 41.86190794982657], [-0.42476894715383884, 41.86207237000581], [-0.42476718052132434, 41.862116369100114], [-0.42484379636821795, 41.86220652581787], [-0.4241306433773249, 41.862256175759114], [-0.42390237752297505, 41.86241432912973], [-0.4233585363147866, 41.86299957113566], [-0.42327676916809664, 41.8629836863088], [-0.4235801107671761, 41.86221932299542], [-0.424274005356138, 41.86176425007111], [-0.4247214443118445, 41.86132615796733], [-0.42482835322545176, 41.86144194067536], [-0.4249186472164385, 41.861779525487364]]], [[[-0.4244723516227386, 41.86325413010373], [-0.42481159292515963, 41.86335063010381], [-0.42593741723208295, 41.863831581841964], [-0.4252504934895202, 41.86445784256067], [-0.42511776528571105, 41.86429483060459], [-0.4249936774392093, 41.86422270148927], [-0.4247320222841, 41.86419512670392], [-0.42453633658243367, 41.86428286588752], [-0.42441356688282744, 41.86436692755937], [-0.4245209724525252, 41.86471345212713], [-0.42452771855156257, 41.86483347166557], [-0.4241803475826553, 41.86492420054778], [-0.4239717954173528, 41.865065234920195], [-0.4236090294319992, 41.865035298085864], [-0.42316361290073584, 41.86504439116694], [-0.4227596099820943, 41.864646536577624], [-0.4226334188428853, 41.86447840013563], [-0.4225638262570287, 41.86429744039011], [-0.42237903200313537, 41.86399735746131], [-0.42224150873660127, 41.86381890562671], [-0.42259128218046443, 41.863726679425206], [-0.4228032904247883, 41.86359554153683], [-0.42332389680327315, 41.863061114133664], [-0.4244723516227386, 41.86325413010373]]], [[[-0.4233831655066284, 41.87698280981081], [-0.4237967901067646, 41.877838825700174], [-0.423886180946788, 41.87810326283625], [-0.4250571442102667, 41.880688463952644], [-0.423149194226139, 41.880647802340285], [-0.42315295820343374, 41.87865372094228], [-0.4232105065501922, 41.878400237432956], [-0.4230947993063939, 41.87840979740479], [-0.42310255613220615, 41.878084950292084], [-0.4230445363168162, 41.877840579543715], [-0.42299423369016426, 41.87774596929021], [-0.4229182124159163, 41.87775155702936], [-0.4233194197876236, 41.87704577053993], [-0.4233831655066284, 41.87698280981081]]], [[[-0.40409922477620447, 41.880824082053515], [-0.4026887640270656, 41.88087789660958], [-0.4020712893328121, 41.88113309602387], [-0.4017944918926801, 41.881126829884074], [-0.4017150353169038, 41.881077300103], [-0.4013027859372686, 41.8810591358595], [-0.401237354330489, 41.88096687543755], [-0.4012482791790769, 41.8806975782112], [-0.40116409761182226, 41.879801932956056], [-0.4020892901976248, 41.87983018356623], [-0.4032891172283712, 41.879757651593366], [-0.40373259940828143, 41.87984054671041], [-0.4040526691010411, 41.87985535634614], [-0.404409704002866, 41.87979057447718], [-0.404914876232189, 41.87961792364844], [-0.4050334512904777, 41.87960908181858], [-0.40547387908839294, 41.879675325896564], [-0.4054914848044356, 41.8808475635393], [-0.40517896195196373, 41.88098242541921], [-0.40409922477620447, 41.880824082053515]]], [[[-0.40089982646704864, 41.88133477068485], [-0.4003509246267223, 41.881699408072535], [-0.40012178455799496, 41.881754101676606], [-0.3985184623258655, 41.88136040416032], [-0.3983065573236689, 41.88135848240817], [-0.39562988918863434, 41.882043517642714], [-0.3954068153111548, 41.88213859999894], [-0.3953016554079109, 41.88225013706245], [-0.3944680131619313, 41.88074326635935], [-0.3949220615289246, 41.8806787398287], [-0.3966705092757287, 41.880329376364074], [-0.3976928468546041, 41.880072580047], [-0.39846412954002053, 41.879970928053005], [-0.3990234177642674, 41.879860859722555], [-0.40040271917004977, 41.87979621228682], [-0.4011278546196809, 41.87980120230081], [-0.40121210500257953, 41.880698109954906], [-0.40120101948119674, 41.88097136610543], [-0.40128739687821186, 41.881084994372344], [-0.40171189428608717, 41.881104246492164], [-0.4017755968479002, 41.88115296932382], [-0.40132105912571453, 41.88116410735502], [-0.40089982646704864, 41.88133477068485]]], [[[-0.40801948532088533, 41.881650121758135], [-0.4078151242103129, 41.88193242758451], [-0.4076130996274293, 41.88280926108946], [-0.4074791931519901, 41.88366143041888], [-0.4073981920062797, 41.88385232545935], [-0.4072985582162953, 41.88465555195625], [-0.4072944120960382, 41.8853862816682], [-0.4073421376489209, 41.88617239826984], [-0.4060047861600193, 41.88681697144027], [-0.40588226879483785, 41.88663408551873], [-0.40578693351214024, 41.88658059728833], [-0.40253795431761474, 41.886470423400006], [-0.4022822109401826, 41.88635449355952], [-0.4020735639722811, 41.88631356263471], [-0.40127884941469594, 41.88635824581783], [-0.40134186884494644, 41.88577618526253], [-0.4013350511515035, 41.885284672904845], [-0.4013737624538324, 41.88526933896888], [-0.40133259061273013, 41.88525336696485], [-0.4012611787535674, 41.88431911077754], [-0.40531606366911543, 41.884328036243375], [-0.40547043844443803, 41.88428650169808], [-0.4055154852382194, 41.88415333316822], [-0.40556856769656446, 41.88206581451452], [-0.4055260982123325, 41.87972495781334], [-0.407749094231537, 41.880124279357084], [-0.40799370957763, 41.88019617730417], [-0.40827572059842393, 41.88034448272931], [-0.40801948532088533, 41.881650121758135]]], [[[-0.42253616947481054, 41.90161790825524], [-0.42151528583964, 41.901670803774664], [-0.4218114806834408, 41.898768666942374], [-0.42250831533528066, 41.89836185651996], [-0.42268875425448255, 41.89831124363802], [-0.42287409458684744, 41.89830658020842], [-0.42253616947481054, 41.90161790825524]]], [[[-0.4169298325002991, 41.905327070821734], [-0.4182790891389432, 41.90527036076518], [-0.41838600999080183, 41.90532148762113], [-0.4186830147149953, 41.905705246826805], [-0.41891068041110285, 41.90590426291191], [-0.4197669675860739, 41.90639543304332], [-0.4180556864565126, 41.90646913744139], [-0.4169298325002991, 41.905327070821734]]], [[[-0.40948589308148503, 41.91625234569818], [-0.40828543708864284, 41.91779123862709], [-0.40677149041287153, 41.919411317958755], [-0.40643170381887717, 41.91969683561696], [-0.4056030118332679, 41.920836868297975], [-0.4034594696422018, 41.92297063894845], [-0.403434980110189, 41.923042221113384], [-0.40132582943195805, 41.9229454655945], [-0.4007481161118548, 41.922882484267525], [-0.39977166047655976, 41.92264025134499], [-0.3994449910000042, 41.922518655153794], [-0.3985839375671173, 41.922095849902846], [-0.39824115597876464, 41.92197901831948], [-0.39794319374634285, 41.92194028703066], [-0.3962696328903659, 41.92202451970378], [-0.39578570480052866, 41.92208413875422], [-0.3953181529184769, 41.92227750304749], [-0.3932036320498273, 41.92346757717502], [-0.39296558041153534, 41.9235684325744], [-0.39257008700758456, 41.92361761916317], [-0.392059911004231, 41.92353973818236], [-0.39154893250529504, 41.923324768825765], [-0.3914410224484175, 41.92325630343246], [-0.3912767532259352, 41.92307074241085], [-0.39118675133985187, 41.922864715461806], [-0.3906951795415055, 41.92096790936868], [-0.390542908799953, 41.9206420399584], [-0.39015951279501576, 41.92019104698092], [-0.39101333360487345, 41.919603482722785], [-0.39098050157074893, 41.919574728264934], [-0.3910153952662588, 41.919549945221554], [-0.3910457891139786, 41.91957639279005], [-0.3942497116986937, 41.917387156916845], [-0.3941909134502647, 41.91735646285571], [-0.3942452563196659, 41.91731888196801], [-0.39464344209674634, 41.91752709521449], [-0.39497329139944276, 41.91776837397549], [-0.395122205638519, 41.91811505493492], [-0.3958267255320233, 41.918711378366545], [-0.3962839853501521, 41.918553796848244], [-0.3967290690516315, 41.91846429115187], [-0.3966445639771013, 41.91844301156093], [-0.3971449914436496, 41.918268723068614], [-0.39873532767681363, 41.91928300274091], [-0.3987689733969996, 41.91925917966331], [-0.397173522097573, 41.91825207911705], [-0.39793847699708945, 41.91783565061327], [-0.3995722409812542, 41.91740717694732], [-0.40264933854388973, 41.916237580899], [-0.40441411976702896, 41.915508147697416], [-0.40518981261981285, 41.915525060224475], [-0.4056485196608855, 41.915497247225645], [-0.4065211296633889, 41.91516655677398], [-0.40672288007851826, 41.915165802896475], [-0.4068170916908403, 41.915197470957345], [-0.4069437722556527, 41.91531758909561], [-0.4070397491276052, 41.91559443460545], [-0.4072101096552415, 41.91568104725252], [-0.40891544189712853, 41.91616553325859], [-0.40914565936786756, 41.916212248051984], [-0.4092242545476313, 41.91615673667778], [-0.4092713614290969, 41.91616959780624], [-0.4092367913898633, 41.9162044802691], [-0.40948589308148503, 41.91625234569818]], [[-0.39466206429103406, 41.91794948847129], [-0.3947926291815666, 41.91785740217794], [-0.3947505103603598, 41.91782408950532], [-0.39487625816626, 41.91773540014862], [-0.3948032748848906, 41.917677675911456], [-0.3946773191645223, 41.9177665117654], [-0.39462686524577045, 41.9177268205801], [-0.39449665108665977, 41.91781865978641], [-0.39466206429103406, 41.91794948847129]], [[-0.39428719584267125, 41.918293715567614], [-0.3943118163424364, 41.9183096078865], [-0.3943338827330672, 41.918290538494944], [-0.3943092622346772, 41.91827464618081], [-0.39428719584267125, 41.918293715567614]]], [[[-0.41032187184106755, 41.92272250085185], [-0.40801614733695896, 41.921792539336494], [-0.40769086527883286, 41.921728544904084], [-0.4072782091098495, 41.92170498814668], [-0.40692793434082414, 41.92174597017053], [-0.40595063505448, 41.922074647569424], [-0.40386303938566964, 41.922942040547724], [-0.40365509889217327, 41.92300559961774], [-0.40345455222581905, 41.92302645358782], [-0.4056539988485593, 41.920861165939165], [-0.4064846140243387, 41.91971829450436], [-0.40732245322278515, 41.91894983403642], [-0.40721095424566267, 41.91911250753073], [-0.4070464968837343, 41.91926080922445], [-0.40687788784421125, 41.91954445943247], [-0.40571210377627315, 41.92094785447165], [-0.40490577452592874, 41.921699337408526], [-0.40494611221717336, 41.921709705730485], [-0.40529985856086503, 41.92136017997995], [-0.4053383821142953, 41.92138257489592], [-0.40573125111103664, 41.921016911457265], [-0.4069497578757673, 41.919538428610416], [-0.4071125713181348, 41.91928472667731], [-0.4073872280206254, 41.919002751683294], [-0.4086438746474513, 41.920027099510854], [-0.40826536846127864, 41.920273524487044], [-0.4083141927117431, 41.92031551350736], [-0.4082230384125909, 41.92037524567495], [-0.41010808537085686, 41.92190753311383], [-0.41021583270904016, 41.92182251870976], [-0.41045770522917624, 41.92186913600981], [-0.41032187184106755, 41.92272250085185]]]]})",
+  "natura_footprint": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42021",
+   "fecha": "2026-12-22",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de La Puerta de Segura (Jaén). Expediente 4199/2021.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42021",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42021",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42021.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Puerta de Segura"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "4199/2021",
+   "fecha_limite": "2027-01-22",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES6160008",
+    "nombre": "Cuencas del Rumblar, Guadalén y Guadalmena",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 16.2
+   },
+   {
+    "sitecode": "ES0000035",
+    "nombre": "Sierras de Cazorla, Segura y Las Villas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 1.5
+   },
+   {
+    "sitecode": "ES6160014",
+    "nombre": "Río Guadalimar",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.5
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 13,
+   "aves_amenazadas_registros": 7,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2435261,
+     "scientificName": "Lynx pardinus",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "Lince iberico",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 9,
+   "n_aves": 5
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42185",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de La Puerta de Segura (Jaén). Expediente 4091/2021.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42185",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42185",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42185.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Puerta de Segura"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "4091/2021",
+   "fecha_limite": "2027-01-25",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [
+   {
+    "sitecode": "ES6160008",
+    "nombre": "Cuencas del Rumblar, Guadalén y Guadalmena",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 16.2
+   },
+   {
+    "sitecode": "ES0000035",
+    "nombre": "Sierras de Cazorla, Segura y Las Villas",
+    "tipo": "LIC/ZEC",
+    "sitetype": "C",
+    "solape_km2": 1.5
+   },
+   {
+    "sitecode": "ES6160014",
+    "nombre": "Río Guadalimar",
+    "tipo": "LIC/ZEC",
+    "sitetype": "B",
+    "solape_km2": 0.5
+   }
+  ],
+  "especies": {
+   "total_registros_amenazadas": 13,
+   "aves_amenazadas_registros": 7,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2435261,
+     "scientificName": "Lynx pardinus",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "Lince iberico",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2498255,
+     "scientificName": "Aythya ferina",
+     "class": "Aves",
+     "order": "Anseriformes",
+     "vernacular_es": "Porrón Europeo",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2433753,
+     "scientificName": "Lutra lutra",
+     "class": "Mammalia",
+     "order": "Carnivora",
+     "vernacular_es": "",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 2,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2438668,
+     "scientificName": "Microtus cabrerae",
+     "class": "Mammalia",
+     "order": "Rodentia",
+     "vernacular_es": "Topillo De Cabrera",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 9,
+   "n_aves": 5
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41844",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de concesión de aguas públicas, con destino a uso Agropecuario-regadío y un volumen de 552.406 m3/año a captar de la EDAR de Alcalá la Real (Jaén), en el término municipal de Alcalá la Real (Jaén) y Almedinilla (Córdoba). Expediente 7023/2017.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41844",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41844",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41844.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alcalá la Real"
+   ],
+   "provincias": [
+    "Jaén",
+    "Córdoba"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "7023/2017",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {
+   "total_registros_amenazadas": 36,
+   "aves_amenazadas_registros": 22,
+   "especies": [
+    {
+     "key": 2436940,
+     "scientificName": "Oryctolagus cuniculus",
+     "class": "Mammalia",
+     "order": "Lagomorpha",
+     "vernacular_es": "Conejo",
+     "registros": 11,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2426613,
+     "scientificName": "Alytes dickhilleni",
+     "class": "Amphibia",
+     "order": "Anura",
+     "vernacular_es": "Sapo Partero Bético",
+     "registros": 1,
+     "categoria_uicn": "EN",
+     "categoria_es": "En peligro"
+    },
+    {
+     "key": 2495708,
+     "scientificName": "Streptopelia turtur",
+     "class": "Aves",
+     "order": "Columbiformes",
+     "vernacular_es": "",
+     "registros": 3,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 7341500,
+     "scientificName": "Lanius meridionalis",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón real",
+     "registros": 2,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2480510,
+     "scientificName": "Aquila adalberti",
+     "class": "Aves",
+     "order": "Accipitriformes",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 5960896,
+     "scientificName": "Vipera latastei",
+     "class": "Squamata",
+     "order": null,
+     "vernacular_es": "Vibora hocicuda",
+     "registros": 1,
+     "categoria_uicn": "VU",
+     "categoria_es": "Vulnerable"
+    },
+    {
+     "key": 2474051,
+     "scientificName": "Alectoris rufa",
+     "class": "Aves",
+     "order": "Galliformes",
+     "vernacular_es": "Perdiz Roja",
+     "registros": 11,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2492867,
+     "scientificName": "Lanius senator",
+     "class": "Aves",
+     "order": "Passeriformes",
+     "vernacular_es": "Alcaudón Común",
+     "registros": 5,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    },
+    {
+     "key": 2431889,
+     "scientificName": "Triturus pygmaeus",
+     "class": "Amphibia",
+     "order": "Caudata",
+     "vernacular_es": "Tritón Pigmeo",
+     "registros": 1,
+     "categoria_uicn": "NT",
+     "categoria_es": "Casi amenazada"
+    }
+   ],
+   "n_especies": 9,
+   "n_aves": 5
+  },
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41828",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por el Club Marítimo Linense.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41828",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41828",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41828.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-41830",
+   "fecha": "2026-12-21",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Algeciras por la que se somete a información pública la solicitud de concesión demanial formulada por Club Deportivo Náutico Saladillo.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41830",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41830",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41830.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-21",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": []
+ },
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-42167",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Málaga por el que se somete a trámite de información pública una solicitud de concesión administrativa.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42167",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42167",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42167.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Málaga"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-25",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": []
+ }
+]

@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-22T15:12Z",
+ "generated": "2026-12-23T15:02Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -20895,6 +20895,159 @@
     "promoter": "Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE-2019R078079, y se ordena la modificación del planeamiento afectado",
     "file": "SE-2019R078079",
     "paired_with": "BOE-B-2026-29329"
+   }
+  },
+  {
+   "id": "BOE-A-2026-27030",
+   "kind": "resolution",
+   "date": "2026-12-23",
+   "title": "Resolución de 18 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Iberenova Promociones, SAU, autorización administrativa previa y autorización administrativa de construcción de las modificaciones de la instalación fotovoltaica «FV Cofrentes I», de 145,024 MW de potencia instalada, y su infraestructura de evacuación, en Ayora, Zarra, Jarafuel, Jalance y Cofrentes (Valencia).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27030",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Ayora",
+    "Zarra",
+    "Cofrentes",
+    "Jarafuel",
+    "Jalance"
+   ],
+   "provinces": [
+    "València"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 154.665,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Iberenova Promociones",
+    "file": "SGIISE/PFot-235",
+    "paired_with": "BOE-B-2026-39470"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42165",
+   "kind": "notice",
+   "date": "2026-12-23",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre sometimiento a Información Pública del proyecto de Trazado: Autovía del nordeste A-2. Tramo: Conexión de la variante de Figueres de la carretera N-II con la autopista AP-7 al norte de Figueres Clave:12-GI-3770.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42165",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Girona"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-08",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42167",
+   "kind": "notice",
+   "date": "2026-12-23",
+   "title": "Anuncio de la Autoridad Portuaria de Málaga por el que se somete a trámite de información pública una solicitud de concesión administrativa.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42167",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Málaga"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-25",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42168",
+   "kind": "notice",
+   "date": "2026-12-23",
+   "title": "Anuncio de la Dependencia del Área Funcional de Industria y Energía de la Subdelegación del Gobierno en Guadalajara por el que se somete a información pública la solicitud de autorización administrativa previa y declaración de impacto ambiental de la planta fotovoltaica Alfiz Solar, de 52,8 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en los términos municipales de Lupiana, Guadalajara, Horche y Centenera, en la provincia de Guadalajara. Expte. PFot-1240.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42168",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Lupiana",
+    "Guadalajara",
+    "Horche",
+    "Centenera",
+    "Yebes",
+    "Valderachas",
+    "Anchuelo",
+    "Villalbilla",
+    "Torres de la Alameda",
+    "Loeches",
+    "Mejorada del Campo",
+    "San Fernando de Henares",
+    "Torrejón de Ardoz"
+   ],
+   "provinces": [
+    "Guadalajara"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-08",
+   "status": null,
+   "value": {
+    "amount": 52.8,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Alfiz Solar, S.L.U",
+    "file": "PFot-1240",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42185",
+   "kind": "notice",
+   "date": "2026-12-23",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de La Puerta de Segura (Jaén). Expediente 4091/2021.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42185",
+   "sites": [
+    {
+     "code": "ES6160008"
+    },
+    {
+     "code": "ES0000035"
+    },
+    {
+     "code": "ES6160014"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "La Puerta de Segura"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-25",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "4091/2021",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
    }
   }
  ]

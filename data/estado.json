@@ -29839,7 +29839,25 @@
     }
    ],
    "informe": "informes/informe_20261127_20261130.html",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-11-30",
+   "resolucion": {
+    "identificador": "BOE-A-2026-27030",
+    "fecha": "2026-12-23",
+    "tipo": "autorizacion",
+    "tipo_etiqueta": "Autorización administrativa",
+    "sentido": "favorable",
+    "sentido_etiqueta": "favorable",
+    "titulo": "Resolución de 18 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Iberenova Promociones, SAU, autorización administrativa previa y autorización administrativa de construcción de las modificaciones de la instalación fotovoltaica «FV Cofrentes I», de 145,024 MW de potencia instalada, y su infraestructura de evacuación, en Ayora, Zarra, Jarafuel, Jalance y Cofrentes (Valencia).",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27030",
+    "fuente": "BOE",
+    "puntos": 9,
+    "motivos": [
+     "mismo promotor (IBERENOVA PROMOCIONES, S.A.U)",
+     "4 municipio(s) en común",
+     "misma categoría (fotovoltaica)",
+     "coinciden: ayora, cofrentes, jalance, jarafuel"
+    ]
+   }
   },
   "BOE-B-2026-39593": {
    "identificador": "BOE-B-2026-39593",
@@ -34677,8 +34695,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-41830": {
    "identificador": "BOE-B-2026-41830",
@@ -34707,8 +34725,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-41831": {
    "identificador": "BOE-B-2026-41831",
@@ -34834,8 +34852,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22",
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23",
    "footprint": {
     "version": 6,
     "status": "ok",
@@ -34941,8 +34959,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-41997": {
    "identificador": "BOE-B-2026-41997",
@@ -35067,8 +35085,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-42004": {
    "identificador": "BOE-B-2026-42004",
@@ -35181,8 +35199,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-42008": {
    "identificador": "BOE-B-2026-42008",
@@ -35336,8 +35354,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-42021": {
    "identificador": "BOE-B-2026-42021",
@@ -35441,8 +35459,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22"
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   },
   "BOE-B-2026-42035": {
    "identificador": "BOE-B-2026-42035",
@@ -35589,8 +35607,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261219_20261222.html",
-   "actualizado": "2026-12-22",
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -35604,9 +35622,306 @@
     "geojson": null,
     "natura": []
    }
+  },
+  "BOE-B-2026-42165": {
+   "identificador": "BOE-B-2026-42165",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre sometimiento a Información Pública del proyecto de Trazado: Autovía del nordeste A-2. Tramo: Conexión de la variante de Figueres de la carretera N-II con la autopista AP-7 al norte de Figueres Clave:12-GI-3770.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42165",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42165",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42165.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Girona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-08",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
+  },
+  "BOE-B-2026-42167": {
+   "identificador": "BOE-B-2026-42167",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Málaga por el que se somete a trámite de información pública una solicitud de concesión administrativa.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42167",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42167",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42167.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Málaga"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-25",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
+  },
+  "BOE-B-2026-42168": {
+   "identificador": "BOE-B-2026-42168",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio de la Dependencia del Área Funcional de Industria y Energía de la Subdelegación del Gobierno en Guadalajara por el que se somete a información pública la solicitud de autorización administrativa previa y declaración de impacto ambiental de la planta fotovoltaica Alfiz Solar, de 52,8 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en los términos municipales de Lupiana, Guadalajara, Horche y Centenera, en la provincia de Guadalajara. Expte. PFot-1240.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42168",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42168",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42168.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Lupiana",
+    "Guadalajara",
+    "Horche",
+    "Centenera",
+    "Yebes",
+    "Valderachas",
+    "Anchuelo",
+    "Villalbilla",
+    "Torres de la Alameda",
+    "Loeches",
+    "Mejorada del Campo",
+    "San Fernando de Henares",
+    "Torrejón de Ardoz"
+   ],
+   "provincias": [
+    "Guadalajara"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Alfiz Solar, S.L.U",
+   "potencia_mw": 52.8,
+   "expediente": "PFot-1240",
+   "fecha_limite": "2027-02-08",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Valderachas"
+   ],
+   "natura": [],
+   "n_especies": 29,
+   "n_aves": 15,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Geronticus eremita",
+     "vernacular_es": "Ibis eremita",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Coenagrion mercuriale",
+     "vernacular_es": "Agrion de Mercurio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Carcharodus baeticus",
+     "vernacular_es": "Piquitos del marrubio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
+  },
+  "BOE-B-2026-42185": {
+   "identificador": "BOE-B-2026-42185",
+   "fecha": "2026-12-23",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de La Puerta de Segura (Jaén). Expediente 4091/2021.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42185",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42185",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42185.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "La Puerta de Segura"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "4091/2021",
+   "fecha_limite": "2027-01-25",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES6160008",
+     "nombre": "Cuencas del Rumblar, Guadalén y Guadalmena",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000035",
+     "nombre": "Sierras de Cazorla, Segura y Las Villas",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES6160014",
+     "nombre": "Río Guadalimar",
+     "tipo": "LIC/ZEC"
+    }
+   ],
+   "n_especies": 9,
+   "n_aves": 5,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lynx pardinus",
+     "vernacular_es": "Lince iberico",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lutra lutra",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Microtus cabrerae",
+     "vernacular_es": "Topillo De Cabrera",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261220_20261223.html",
+   "actualizado": "2026-12-23"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261220_20261223.html",
+   "desde": "2026-12-20",
+   "hasta": "2026-12-23",
+   "generado": "2026-12-23",
+   "n": 13
+  },
   {
    "fichero": "informes/informe_20261219_20261222.html",
    "desde": "2026-12-19",
@@ -47418,6 +47733,49 @@
     "coinciden: doble"
    ],
    "firme": false
+  },
+  "BOE-A-2026-27030": {
+   "identificador": "BOE-A-2026-27030",
+   "fecha": "2026-12-23",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 18 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Iberenova Promociones, SAU, autorización administrativa previa y autorización administrativa de construcción de las modificaciones de la instalación fotovoltaica «FV Cofrentes I», de 145,024 MW de potencia instalada, y su infraestructura de evacuación, en Ayora, Zarra, Jarafuel, Jalance y Cofrentes (Valencia).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27030",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27030",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-27030.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Ayora",
+    "Zarra",
+    "Cofrentes",
+    "Jarafuel",
+    "Jalance"
+   ],
+   "provincias": [
+    "València"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Iberenova Promociones",
+   "potencia_mw": 154.665,
+   "expediente": "SGIISE/PFot-235",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "BOE-B-2026-39470",
+   "puntos": 9,
+   "motivos": [
+    "mismo promotor (IBERENOVA PROMOCIONES, S.A.U)",
+    "4 municipio(s) en común",
+    "misma categoría (fotovoltaica)",
+    "coinciden: ayora, cofrentes, jalance, jarafuel"
+   ],
+   "firme": true
   }
  }
 }
