@@ -35916,6 +35916,13 @@
  },
  "informes": [
   {
+   "fichero": "informes/informe_20261221_20261224.html",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-24",
+   "generado": "2026-12-24",
+   "n": 0
+  },
+  {
    "fichero": "informes/informe_20261220_20261223.html",
    "desde": "2026-12-20",
    "hasta": "2026-12-23",
