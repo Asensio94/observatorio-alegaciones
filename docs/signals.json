@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-24T15:27Z",
+ "generated": "2026-12-25T15:56Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -21048,6 +21048,169 @@
     "promoter": null,
     "file": "4091/2021",
     "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-A-2026-27137",
+   "kind": "resolution",
+   "date": "2026-12-24",
+   "title": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque solar fotovoltaico de autoconsumo Viscofan, para su hibridación con la planta existente de cogeneración Viscofan, y para una parte de su infraestructura de evacuación, en el término municipal de Cáseda (Navarra)».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27137",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Cáseda"
+   ],
+   "provinces": [
+    "Navarra"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": {
+    "amount": 45.045,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Viscofan España, SLU",
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-42312",
+   "kind": "notice",
+   "date": "2026-12-24",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre resolución del Ministerio de Transportes y Movilidad Sostenible de aprobación del Expediente de información pública y definitiva del anteproyecto: Adecuación, reforma y conservación de la Autovía A-2. Tramo: Igualada a Martorell (del p.k. 550 al p.k. 562,5), de clave A0-B-0025.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42312",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Barcelona"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-09",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42324",
+   "kind": "notice",
+   "date": "2026-12-24",
+   "title": "Anuncio del Área Funcional de Industria y Energía de la Delegación del Gobierno en Madrid, por el que se somete a información pública la solicitud de la Autorización Administrativa Previa para las modificaciones del proyecto, así como la Autorización Administrativa de Construcción para las modificaciones del proyecto y Declaración de Utilidad Pública de la instalación FV Rececho Solar de 58,06 MWp / 57,5 MW instalados y de su infraestructura de evacuación en 30 kV, en los términos municipales de Campo Real y Arganda del Rey (Madrid). Exp.: PFOT-186.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42324",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Campo Real",
+    "Arganda del Rey",
+    "Polígono"
+   ],
+   "provinces": [
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-09",
+   "status": null,
+   "value": {
+    "amount": 57.5,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "Rececho Solar SLU",
+    "file": "PFOT-186",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42362",
+   "kind": "notice",
+   "date": "2026-12-24",
+   "title": "Corrección de erratas de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, del Anuncio por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà III, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Montoliu de Segarra y Talavera, en la comarca de la Segarra, y Llorac, en la comarca de la Conca de Barberà (exp. FUE-2020-01814439) (DOGC núm. 9814, de 14.12.2026).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42362",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Montoliu de Segarra",
+    "Talavera",
+    "TI Clase CT"
+   ],
+   "provinces": [
+    "Lleida"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-09",
+   "status": null,
+   "value": {
+    "amount": 45.0,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "FUE-2020-01814439",
+    "department": "COMUNIDAD AUTÓNOMA DE CATALUÑA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42363",
+   "kind": "resolution",
+   "date": "2026-12-24",
+   "title": "Resolución de la Dirección General de Energía, del Departament de Territori, Habitatge i Transició Ecològica de la Generalitat de Catalunya por la cual se otorga a Abio Espluga Senior SL, la autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada Agrovoltaica Espluga I de 2,220 MW de potencia instalada sobre terreno en suelo no urbanizable, y su infraestructura de evacuación con línea soterrada en 25 kV, en el término municipal de l'Espluga de Francolí, en la comarca de la Conca de Barberà (expte. FUE-2025-04315518; ref. 03252).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42363",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [
+    "Barcelona"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": {
+    "amount": 2.22,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "fotovoltaica",
+    "promoter": "la solicitud de declaración de utilidad pública del proyecto y al mismo tiempo la denegación de la participación pública en el proyecto",
+    "file": "FUE-2025-04315518",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-42364",
+   "kind": "notice",
+   "date": "2026-12-24",
+   "title": "Anuncio de la Delegación Territorial de Economía, Hacienda, Fondos Europeos, diálogo social y de Industria, Energía y Minas en Sevilla, por la que se somete a trámite de audiencia a los interesados e Información Pública el Procedimiento de Autorización Administrativa Previa y de Construcción y Declaración, en concreto, de Utilidad Pública del Proyecto de Alta Tensión Denominado Proyecto de Ejecución de la Sustitución de un tramo de la LAMT la-30 y la-56 15 kv \"LASCRUCES\" de s.e. \"BOLLULLM\" por LAMT la-110, entre el Apoyo A227171 S50983 hasta el Apoyo A227224 S32600, en el T.M. de BOLLULLOS DE LA MITACIÓN (SEVILLA). SFD0345_1 Expediente: 296865 R.A.T.: 114792.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42364",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Bollullos de la Mitación",
+    "Paraje"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-09",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": "Edistribución Redes Digitales S.LU",
+    "file": "296865",
+    "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
    }
   }
  ]

@@ -35085,8 +35085,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42004": {
    "identificador": "BOE-B-2026-42004",
@@ -35199,8 +35199,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42008": {
    "identificador": "BOE-B-2026-42008",
@@ -35354,8 +35354,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42021": {
    "identificador": "BOE-B-2026-42021",
@@ -35459,8 +35459,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42035": {
    "identificador": "BOE-B-2026-42035",
@@ -35607,8 +35607,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23",
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25",
    "footprint": {
     "version": 6,
     "status": "no_table",
@@ -35652,8 +35652,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42167": {
    "identificador": "BOE-B-2026-42167",
@@ -35684,8 +35684,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42168": {
    "identificador": "BOE-B-2026-42168",
@@ -35805,8 +35805,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   },
   "BOE-B-2026-42185": {
    "identificador": "BOE-B-2026-42185",
@@ -35910,11 +35910,380 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261220_20261223.html",
-   "actualizado": "2026-12-23"
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
+  },
+  "BOE-B-2026-42312": {
+   "identificador": "BOE-B-2026-42312",
+   "fecha": "2026-12-24",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Cataluña sobre resolución del Ministerio de Transportes y Movilidad Sostenible de aprobación del Expediente de información pública y definitiva del anteproyecto: Adecuación, reforma y conservación de la Autovía A-2. Tramo: Igualada a Martorell (del p.k. 550 al p.k. 562,5), de clave A0-B-0025.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42312",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42312",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42312.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Barcelona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-09",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
+  },
+  "BOE-B-2026-42324": {
+   "identificador": "BOE-B-2026-42324",
+   "fecha": "2026-12-24",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área Funcional de Industria y Energía de la Delegación del Gobierno en Madrid, por el que se somete a información pública la solicitud de la Autorización Administrativa Previa para las modificaciones del proyecto, así como la Autorización Administrativa de Construcción para las modificaciones del proyecto y Declaración de Utilidad Pública de la instalación FV Rececho Solar de 58,06 MWp / 57,5 MW instalados y de su infraestructura de evacuación en 30 kV, en los términos municipales de Campo Real y Arganda del Rey (Madrid). Exp.: PFOT-186.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42324",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42324",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42324.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Campo Real",
+    "Arganda del Rey",
+    "Polígono"
+   ],
+   "provincias": [
+    "Madrid"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Rececho Solar SLU",
+   "potencia_mw": 57.5,
+   "expediente": "PFOT-186",
+   "fecha_limite": "2027-02-09",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 25,
+   "n_aves": 18,
+   "especies_top": [
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Coenagrion mercuriale",
+     "vernacular_es": "Agrion de Mercurio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Saga pedo",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Carcharodus baeticus",
+     "vernacular_es": "Piquitos del marrubio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    }
+   ],
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
+  },
+  "BOE-B-2026-42362": {
+   "identificador": "BOE-B-2026-42362",
+   "fecha": "2026-12-24",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Corrección de erratas de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica en Lleida, del Anuncio por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto del parque eólico denominado PE Conca de Barberà III, de 45 MW, sobre terreno en suelo no urbanizable, en los términos municipales de Montoliu de Segarra y Talavera, en la comarca de la Segarra, y Llorac, en la comarca de la Conca de Barberà (exp. FUE-2020-01814439) (DOGC núm. 9814, de 14.12.2026).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42362",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42362",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42362.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Montoliu de Segarra",
+    "Talavera",
+    "TI Clase CT"
+   ],
+   "provincias": [
+    "Lleida"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 45.0,
+   "expediente": "FUE-2020-01814439",
+   "fecha_limite": "2027-02-09",
+   "plazo_estimado": true,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "TI Clase CT"
+   ],
+   "natura": [],
+   "n_especies": 13,
+   "n_aves": 4,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Cerambyx cerdo",
+     "vernacular_es": "Gran capricornio de las encinas",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pyrgus malvoides",
+     "vernacular_es": "Ajedrezada Menor",
+     "categoria_uicn": "NT",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Caprimulgus ruficollis",
+     "vernacular_es": "Chotacabras Pardo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Barbastella barbastellus",
+     "vernacular_es": "Barbastela",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Arvicola sapidus",
+     "vernacular_es": "Rata de Agua",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
+  },
+  "BOE-B-2026-42364": {
+   "identificador": "BOE-B-2026-42364",
+   "fecha": "2026-12-24",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda, Fondos Europeos, diálogo social y de Industria, Energía y Minas en Sevilla, por la que se somete a trámite de audiencia a los interesados e Información Pública el Procedimiento de Autorización Administrativa Previa y de Construcción y Declaración, en concreto, de Utilidad Pública del Proyecto de Alta Tensión Denominado Proyecto de Ejecución de la Sustitución de un tramo de la LAMT la-30 y la-56 15 kv \"LASCRUCES\" de s.e. \"BOLLULLM\" por LAMT la-110, entre el Apoyo A227171 S50983 hasta el Apoyo A227224 S32600, en el T.M. de BOLLULLOS DE LA MITACIÓN (SEVILLA). SFD0345_1 Expediente: 296865 R.A.T.: 114792.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42364",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42364",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42364.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Bollullos de la Mitación",
+    "Paraje"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Edistribución Redes Digitales S.LU",
+   "potencia_mw": null,
+   "expediente": "296865",
+   "fecha_limite": "2027-02-09",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Paraje"
+   ],
+   "natura": [],
+   "n_especies": 24,
+   "n_aves": 13,
+   "especies_top": [
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Acipenser sturio",
+     "vernacular_es": "",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Triops baeticus",
+     "vernacular_es": "Tortuguita",
+     "categoria_uicn": "EN",
+     "class": "Branchiopoda"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lynx pardinus",
+     "vernacular_es": "Lince iberico",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261222_20261225.html",
+   "actualizado": "2026-12-25"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261222_20261225.html",
+   "desde": "2026-12-22",
+   "hasta": "2026-12-25",
+   "generado": "2026-12-25",
+   "n": 13
+  },
   {
    "fichero": "informes/informe_20261221_20261224.html",
    "desde": "2026-12-21",
@@ -47783,6 +48152,72 @@
     "coinciden: ayora, cofrentes, jalance, jarafuel"
    ],
    "firme": true
+  },
+  "BOE-A-2026-27137": {
+   "identificador": "BOE-A-2026-27137",
+   "fecha": "2026-12-24",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque solar fotovoltaico de autoconsumo Viscofan, para su hibridación con la planta existente de cogeneración Viscofan, y para una parte de su infraestructura de evacuación, en el término municipal de Cáseda (Navarra)».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27137",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27137",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27137.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Cáseda"
+   ],
+   "provincias": [
+    "Navarra"
+   ],
+   "plazo_dias": null,
+   "promotor": "Viscofan España, SLU",
+   "potencia_mw": 45.045,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "condicionada",
+   "sentido_etiqueta": "formulada con condiciones",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-B-2026-42363": {
+   "identificador": "BOE-B-2026-42363",
+   "fecha": "2026-12-24",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titulo": "Resolución de la Dirección General de Energía, del Departament de Territori, Habitatge i Transició Ecològica de la Generalitat de Catalunya por la cual se otorga a Abio Espluga Senior SL, la autorización administrativa previa, autorización administrativa de construcción y declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada Agrovoltaica Espluga I de 2,220 MW de potencia instalada sobre terreno en suelo no urbanizable, y su infraestructura de evacuación con línea soterrada en 25 kV, en el término municipal de l'Espluga de Francolí, en la comarca de la Conca de Barberà (expte. FUE-2025-04315518; ref. 03252).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42363",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42363",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42363.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Barcelona"
+   ],
+   "plazo_dias": 30,
+   "promotor": "la solicitud de declaración de utilidad pública del proyecto y al mismo tiempo la denegación de la participación pública en el proyecto",
+   "potencia_mw": 2.22,
+   "expediente": "FUE-2025-04315518",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
   }
  }
 }
