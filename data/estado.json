@@ -36274,9 +36274,903 @@
    ],
    "informe": "informes/informe_20261223_20261226.html",
    "actualizado": "2026-12-26"
+  },
+  "BOE-B-2026-42744": {
+   "identificador": "BOE-B-2026-42744",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Estudio Puntual de Delimitación de Tramo Urbano y establecimiento de nueva línea límite de edificación en el tramo de la A-6 a la altura del p.k. 17+650 colindante con la parcela de referencia catastral 7122130VK2862S0001SI y dirección postal C/ Faro nº4, en el término municipal de Las Rozas (Madrid).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42744",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42744",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42744.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Las Rozas"
+   ],
+   "provincias": [
+    "Madrid"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-10",
+   "plazo_estimado": true,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 19,
+   "n_aves": 11,
+   "especies_top": [
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aegypius monachus",
+     "vernacular_es": "Buitre Negro",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Caprimulgus ruficollis",
+     "vernacular_es": "Chotacabras Pardo",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42750": {
+   "identificador": "BOE-B-2026-42750",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Demarcación de Carreteras del Estado en Andalucía Occidental por el que se somete a información pública a efecto de expropiaciones del \"Documento técnico para información complementaria de expropiaciones del enlace entre la Autovía SE-40 y la carretera A-8058 del Proyecto de Construcción 14-SE-5130.B Autovía de circunvalación metropolitana de Sevilla SE-40. Tramo: Enlace del Copero ¿ Palomares y Coria del Río (Enlace A-8058)\".",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42750",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42750",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42750.pdf",
+   "fuente": "BOE",
+   "categoria": "transporte",
+   "prioridad": 4,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Sevilla",
+    "Coria del",
+    "Palomares"
+   ],
+   "provincias": [
+    "Sevilla"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-10",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Coria del"
+   ],
+   "natura": [],
+   "n_especies": 35,
+   "n_aves": 18,
+   "especies_top": [
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Triops baeticus",
+     "vernacular_es": "Tortuguita",
+     "categoria_uicn": "EN",
+     "class": "Branchiopoda"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pseudemys alabamensis",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Unio delphinus",
+     "vernacular_es": "Náyade delfín",
+     "categoria_uicn": "EN",
+     "class": "Bivalvia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Nyctalus lasiopterus",
+     "vernacular_es": "Murciélago nóctulo grande",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42751": {
+   "identificador": "BOE-B-2026-42751",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Baleares de información pública de la solicitud de Repsol Butano S.A. para el otorgamiento en concesión de una parcela en la zona del muelle de Muelles Comerciales del puerto de Alcúdia.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42751",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42751",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42751.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Alcúdia"
+   ],
+   "provincias": [],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [
+    {
+     "sitecode": "ES0000079",
+     "nombre": "La Victòria",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000226",
+     "nombre": "L'Albufereta",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5310015",
+     "nombre": "Puig de Sant Martí",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000541",
+     "nombre": "Maristany",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES5310125",
+     "nombre": "Albufera de Mallorca",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000038",
+     "nombre": "S'Albufera de Mallorca",
+     "tipo": "ZEPA"
+    },
+    {
+     "sitecode": "ES5310039",
+     "nombre": "Cova de sa Bassa Blanca",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES5310005",
+     "nombre": "Badies de Pollença i Alcúdia",
+     "tipo": "LIC/ZEC"
+    },
+    {
+     "sitecode": "ES0000520",
+     "nombre": "Espacio marino del norte de Mallorca",
+     "tipo": "ZEPA"
+    }
+   ],
+   "n_especies": 32,
+   "n_aves": 22,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Falco vespertinus",
+     "vernacular_es": "Cernícalo Patirrojo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Caretta caretta",
+     "vernacular_es": "Caguama",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Testudo hermanni",
+     "vernacular_es": "Tortuga Mediterranea",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Tramuntanicola culminalis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Haliotis tuberculata",
+     "vernacular_es": "oreja de mar",
+     "categoria_uicn": "VU",
+     "class": "Gastropoda"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42752": {
+   "identificador": "BOE-B-2026-42752",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a Información Pública la solicitud de autorización administrativa previa y autorización administrativa de construcción de los módulos por baterías \"BESS Cáceres 2020 y \"BESS Cáceres 2021\", en la provincia de Cáceres. Exp.: PFOT-ALM-174 AC.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42752",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42752",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42752.pdf",
+   "fuente": "BOE",
+   "categoria": "hidrogeno_baterias",
+   "prioridad": 5,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Cáceres"
+   ],
+   "provincias": [
+    "Cáceres"
+   ],
+   "plazo_dias": 15,
+   "promotor": "Alter Enersun Cáceres Uno, S.L.U",
+   "potencia_mw": 47.3,
+   "expediente": "PFOT-ALM-174",
+   "fecha_limite": "2027-01-20",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 40,
+   "n_aves": 24,
+   "especies_top": [
+    {
+     "scientificName": "Vanellus gregarius",
+     "vernacular_es": "Avefría sociable",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Otis tarda",
+     "vernacular_es": "Avutarda",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aquila adalberti",
+     "vernacular_es": "Aguila Imperial Ibérica",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pelobates cultripes",
+     "vernacular_es": "Sapo de Espuelas",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42755": {
+   "identificador": "BOE-B-2026-42755",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el río Guadalimar, con destino a uso riego en los términos municipales de Benatae, Siles y Torres de Albánchez (Jaén). Expediente 4072/2021.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42755",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42755",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42755.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Benatae",
+    "Siles",
+    "Torres de Albánchez"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "4072/2021",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 29,
+   "n_aves": 6,
+   "especies_top": [
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Thorectes baraudi",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Coracinotus notarioi",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Vipera latastei",
+     "vernacular_es": "Vibora hocicuda",
+     "categoria_uicn": "VU",
+     "class": "Squamata"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Deronectes depressicollis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Omocestus femoralis",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Coenagrion mercuriale",
+     "vernacular_es": "Agrion de Mercurio",
+     "categoria_uicn": "VU",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lynx pardinus",
+     "vernacular_es": "Lince iberico",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42762": {
+   "identificador": "BOE-B-2026-42762",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de Puente de Génave (Jaén). Expediente 4080/2021.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42762",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42762",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42762.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Puente de Génave"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "4080/2021",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 8,
+   "n_aves": 3,
+   "especies_top": [
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Lynx pardinus",
+     "vernacular_es": "Lince iberico",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lutra lutra",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42768": {
+   "identificador": "BOE-B-2026-42768",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CANARIAS",
+   "titulo": "Anuncio de información pública de la Dirección General de Energía relativo a la solicitud de autorización administrativa, Evaluación de Impacto Ambiental ordinaria y Declaración de Utilidad Pública de la instalación denominada \"PARQUE EÓLICO CORRALEJO II\", de 7,3 MW, en el término municipal de La Oliva, en la isla de Fuerteventura.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42768",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42768",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42768.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 6,
+   "tramite_ambiental": true,
+   "municipios": [
+    "La Oliva",
+    "Fuerteventura",
+    "Ocupación temporal"
+   ],
+   "provincias": [
+    "Las Palmas"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": 14.6,
+   "expediente": "ER260019",
+   "fecha_limite": "2027-02-10",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [
+    "Fuerteventura",
+    "Ocupación temporal"
+   ],
+   "natura": [],
+   "n_especies": 35,
+   "n_aves": 19,
+   "especies_top": [
+    {
+     "scientificName": "Squatina squatina",
+     "vernacular_es": "Angel",
+     "categoria_uicn": "CR",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Squatina armata",
+     "vernacular_es": "Angelote",
+     "categoria_uicn": "CR",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Anguilla anguilla",
+     "vernacular_es": "Anguila",
+     "categoria_uicn": "CR",
+     "class": null
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Crocidura canariensis",
+     "vernacular_es": "Musaraña Canaria",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Purpuraria erna",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Pieris cheiranthi",
+     "vernacular_es": "Mariposa Capuchina",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Gymnura altavela",
+     "vernacular_es": "Manta",
+     "categoria_uicn": "EN",
+     "class": "Elasmobranchii"
+    },
+    {
+     "scientificName": "Chlamydotis undulata",
+     "vernacular_es": "Avutarda Hubara",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
+  },
+  "BOE-B-2026-42770": {
+   "identificador": "BOE-B-2026-42770",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+   "titulo": "Anuncio del Servicio de Ordenación Industrial, Energética y Minera, por el que se somete a información pública la admisión definitiva, el proyecto de explotación, el estudio de impacto ambiental y el plan de restauración de la solicitud de Concesión de Explotación Directa denominada \"La Tallisca\", n.º 10C10334-00, en el término municipal de Casas de Don Antonio (Cáceres).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42770",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42770",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42770.pdf",
+   "fuente": "BOE",
+   "categoria": "mineria",
+   "prioridad": 5,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Casas de Don Antonio"
+   ],
+   "provincias": [
+    "Cáceres"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-27",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 19,
+   "n_aves": 14,
+   "especies_top": [
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Eliomys quercinus",
+     "vernacular_es": "Lirón Careto",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Vanellus vanellus",
+     "vernacular_es": "Avefría Europea",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris alpina",
+     "vernacular_es": "Correlimos Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aegypius monachus",
+     "vernacular_es": "Buitre Negro",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261225_20261228.html",
+   "actualizado": "2026-12-28"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261225_20261228.html",
+   "desde": "2026-12-25",
+   "hasta": "2026-12-28",
+   "generado": "2026-12-28",
+   "n": 8
+  },
   {
    "fichero": "informes/informe_20261223_20261226.html",
    "desde": "2026-12-23",
@@ -48215,6 +49109,78 @@
    "promotor": "la solicitud de declaración de utilidad pública del proyecto y al mismo tiempo la denegación de la participación pública en el proyecto",
    "potencia_mw": 2.22,
    "expediente": "FUE-2025-04315518",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2026-27405": {
+   "identificador": "BOE-A-2026-27405",
+   "fecha": "2026-12-28",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Actuaciones de ampliación y mejora de plataforma y electrificación en la línea convencional Murcia mercancías-Águilas, tramo Pulpí-Águilas».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27405",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27405.pdf",
+   "fuente": "BOE",
+   "categoria": "otros",
+   "prioridad": 2,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Pulpí",
+    "Cuevas de Almanzora",
+    "Águilas",
+    "Superficie"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "dia",
+   "tipo_etiqueta": "Declaración de impacto ambiental",
+   "sentido": "condicionada",
+   "sentido_etiqueta": "formulada con condiciones",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-B-2026-42769": {
+   "identificador": "BOE-B-2026-42769",
+   "fecha": "2026-12-28",
+   "seccion": "5B",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CANARIAS",
+   "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Energía del Gobierno de Canarias, por la que se rectifican errores materiales de la Resolución n.º 1769/2026, de 7 de diciembre de 2026, relativa a la modificación de la autorización administrativa y declaración, en concreto, de utilidad pública de las instalaciones eléctricas de la Subestación Arinaga y sus líneas de media tensión, en el término municipal de Agüimes (Las Palmas). Expedientes MT202400026 y MT202400030.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42769",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42769",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-B-2026-42769.pdf",
+   "fuente": "BOE",
+   "categoria": "red_electrica",
+   "prioridad": 2,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Agüimes",
+    "Gran Canaria"
+   ],
+   "provincias": [
+    "Las Palmas"
+   ],
+   "plazo_dias": 30,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "MT202400026",
    "fecha_limite": "",
    "plazo_estimado": false,
    "tipo": "autorizacion",

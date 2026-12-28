@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-26T15:18Z",
+ "generated": "2026-12-28T19:07Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -21211,6 +21211,298 @@
     "promoter": "Edistribución Redes Digitales S.LU",
     "file": "296865",
     "department": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA"
+   }
+  },
+  {
+   "id": "BOE-A-2026-27405",
+   "kind": "resolution",
+   "date": "2026-12-28",
+   "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Actuaciones de ampliación y mejora de plataforma y electrificación en la línea convencional Murcia mercancías-Águilas, tramo Pulpí-Águilas».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Pulpí",
+    "Cuevas de Almanzora",
+    "Águilas",
+    "Superficie"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "formulada con condiciones",
+   "value": null,
+   "details": {
+    "category": "otros",
+    "promoter": null,
+    "file": null,
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-42744",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Estudio Puntual de Delimitación de Tramo Urbano y establecimiento de nueva línea límite de edificación en el tramo de la A-6 a la altura del p.k. 17+650 colindante con la parcela de referencia catastral 7122130VK2862S0001SI y dirección postal C/ Faro nº4, en el término municipal de Las Rozas (Madrid).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42744",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Las Rozas"
+   ],
+   "provinces": [
+    "Madrid"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-10",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42750",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Andalucía Occidental por el que se somete a información pública a efecto de expropiaciones del \"Documento técnico para información complementaria de expropiaciones del enlace entre la Autovía SE-40 y la carretera A-8058 del Proyecto de Construcción 14-SE-5130.B Autovía de circunvalación metropolitana de Sevilla SE-40. Tramo: Enlace del Copero ¿ Palomares y Coria del Río (Enlace A-8058)\".",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42750",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Sevilla",
+    "Coria del",
+    "Palomares"
+   ],
+   "provinces": [
+    "Sevilla"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-10",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "transporte",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42751",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de la Autoridad Portuaria de Baleares de información pública de la solicitud de Repsol Butano S.A. para el otorgamiento en concesión de una parcela en la zona del muelle de Muelles Comerciales del puerto de Alcúdia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42751",
+   "sites": [
+    {
+     "code": "ES0000079"
+    },
+    {
+     "code": "ES0000226"
+    },
+    {
+     "code": "ES5310015"
+    },
+    {
+     "code": "ES0000541"
+    },
+    {
+     "code": "ES5310125"
+    },
+    {
+     "code": "ES0000038"
+    },
+    {
+     "code": "ES5310039"
+    },
+    {
+     "code": "ES5310005"
+    },
+    {
+     "code": "ES0000520"
+    }
+   ],
+   "municipalities": [],
+   "municipality_names": [
+    "Alcúdia"
+   ],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42752",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a Información Pública la solicitud de autorización administrativa previa y autorización administrativa de construcción de los módulos por baterías \"BESS Cáceres 2020 y \"BESS Cáceres 2021\", en la provincia de Cáceres. Exp.: PFOT-ALM-174 AC.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42752",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Cáceres"
+   ],
+   "provinces": [
+    "Cáceres"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-20",
+   "status": null,
+   "value": {
+    "amount": 47.3,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "hidrogeno_baterias",
+    "promoter": "Alter Enersun Cáceres Uno, S.L.U",
+    "file": "PFOT-ALM-174",
+    "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42755",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el río Guadalimar, con destino a uso riego en los términos municipales de Benatae, Siles y Torres de Albánchez (Jaén). Expediente 4072/2021.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42755",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Benatae",
+    "Siles",
+    "Torres de Albánchez"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "4072/2021",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42762",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de Puente de Génave (Jaén). Expediente 4080/2021.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42762",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Puente de Génave"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "4080/2021",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42768",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio de información pública de la Dirección General de Energía relativo a la solicitud de autorización administrativa, Evaluación de Impacto Ambiental ordinaria y Declaración de Utilidad Pública de la instalación denominada \"PARQUE EÓLICO CORRALEJO II\", de 7,3 MW, en el término municipal de La Oliva, en la isla de Fuerteventura.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42768",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "La Oliva",
+    "Fuerteventura",
+    "Ocupación temporal"
+   ],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-02-10",
+   "status": null,
+   "value": {
+    "amount": 14.6,
+    "unit": "MW"
+   },
+   "details": {
+    "category": "eolica",
+    "promoter": null,
+    "file": "ER260019",
+    "department": "COMUNIDAD AUTÓNOMA DE CANARIAS"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42769",
+   "kind": "resolution",
+   "date": "2026-12-28",
+   "title": "Resolución de 17 de diciembre de 2026, de la Dirección General de Energía del Gobierno de Canarias, por la que se rectifican errores materiales de la Resolución n.º 1769/2026, de 7 de diciembre de 2026, relativa a la modificación de la autorización administrativa y declaración, en concreto, de utilidad pública de las instalaciones eléctricas de la Subestación Arinaga y sus líneas de media tensión, en el término municipal de Agüimes (Las Palmas). Expedientes MT202400026 y MT202400030.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42769",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Agüimes",
+    "Gran Canaria"
+   ],
+   "provinces": [
+    "Las Palmas"
+   ],
+   "precision": "municipio",
+   "deadline": null,
+   "status": "favorable",
+   "value": null,
+   "details": {
+    "category": "red_electrica",
+    "promoter": null,
+    "file": "MT202400026",
+    "paired_with": null
+   }
+  },
+  {
+   "id": "BOE-B-2026-42770",
+   "kind": "notice",
+   "date": "2026-12-28",
+   "title": "Anuncio del Servicio de Ordenación Industrial, Energética y Minera, por el que se somete a información pública la admisión definitiva, el proyecto de explotación, el estudio de impacto ambiental y el plan de restauración de la solicitud de Concesión de Explotación Directa denominada \"La Tallisca\", n.º 10C10334-00, en el término municipal de Casas de Don Antonio (Cáceres).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42770",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Casas de Don Antonio"
+   ],
+   "provinces": [
+    "Cáceres"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-27",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "mineria",
+    "promoter": null,
+    "file": null,
+    "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
    }
   }
  ]
