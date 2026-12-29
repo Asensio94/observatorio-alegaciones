@@ -1,7 +1,7 @@
 {
  "source": "observatorio-alegaciones",
  "version": 1,
- "generated": "2026-12-28T19:07Z",
+ "generated": "2026-12-29T17:01Z",
  "coverage": {
   "label": "Toda España, desde el 27 de julio de 2026",
   "sites": null,
@@ -21503,6 +21503,107 @@
     "promoter": null,
     "file": null,
     "department": "COMUNIDAD AUTÓNOMA DE EXTREMADURA"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42916",
+   "kind": "notice",
+   "date": "2026-12-29",
+   "title": "Anuncio de la Demarcación de Costas en Murcia de información pública de la solicitud de autorización de ocupación del dominio público marítimo-terrestre en Puerto de Mazarrón, término municipal de Mazarrón (Murcia), por periodo superior a un año. Referencia: AUT01/26/30/0131.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42916",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Mazarrón"
+   ],
+   "provinces": [
+    "Murcia"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42917",
+   "kind": "notice",
+   "date": "2026-12-29",
+   "title": "Resolución de la Dirección General de la Costa y el Mar por la que se acuerda y se anuncia la apertura del período de consulta a las administraciones públicas afectadas y a las personas interesadas, y audiencia e información pública de los documentos titulados \"Proyecto de Real Decreto ¿ / 2027 por el que se aprueban los planes de ordenación del espacio marítimo de segundo ciclo de las cinco demarcaciones marinas españolas\" y \"Estudio Ambiental Estratégico de los POEM de segundo ciclo\".",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [],
+   "provinces": [],
+   "precision": "municipio",
+   "deadline": "2027-03-04",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42927",
+   "kind": "notice",
+   "date": "2026-12-29",
+   "title": "Anuncio de la Demarcación de Costas en Cantabria de información pública sobre procedimiento de autorización para explotación de puntales destinados a la recogida de algas de arribazón en ensenadas de los términos municipales de Santander, Santa Cruz de Bezana, Santillana del Mar, Alfoz de Lloredo, San Vicente de la Barquera y Val de San Vicente (AUT10/26/39/0003).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42927",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Santander",
+    "Santa Cruz de Bezana",
+    "Santillana del Mar",
+    "Alfoz de Lloredo",
+    "San Vicente de la Barquera",
+    "Val de San Vicente"
+   ],
+   "provinces": [
+    "Cantabria"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "puertos_costas",
+    "promoter": null,
+    "file": null,
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
+   }
+  },
+  {
+   "id": "BOE-B-2026-42931",
+   "kind": "notice",
+   "date": "2026-12-29",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de transferencia de titularidad y modificación de características de concesión de aguas superficiales, con destino a uso Agropecuarios – Regadíos, mediante una toma, en el término municipal de Villanueva del Arzobispo (Jaén). Expediente 2490/2007-JA.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42931",
+   "sites": [],
+   "municipalities": [],
+   "municipality_names": [
+    "Villanueva del Arzobispo"
+   ],
+   "provinces": [
+    "Jaén"
+   ],
+   "precision": "municipio",
+   "deadline": "2027-01-28",
+   "status": null,
+   "value": null,
+   "details": {
+    "category": "hidraulica",
+    "promoter": null,
+    "file": "2490/2007-JA",
+    "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO"
    }
   }
  ]

@@ -36379,8 +36379,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42750": {
    "identificador": "BOE-B-2026-42750",
@@ -36490,8 +36490,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42751": {
    "identificador": "BOE-B-2026-42751",
@@ -36641,8 +36641,8 @@
      "class": "Gastropoda"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42752": {
    "identificador": "BOE-B-2026-42752",
@@ -36748,8 +36748,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42755": {
    "identificador": "BOE-B-2026-42755",
@@ -36857,8 +36857,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42762": {
    "identificador": "BOE-B-2026-42762",
@@ -36940,8 +36940,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42768": {
    "identificador": "BOE-B-2026-42768",
@@ -37052,8 +37052,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   },
   "BOE-B-2026-42770": {
    "identificador": "BOE-B-2026-42770",
@@ -37159,11 +37159,374 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261225_20261228.html",
-   "actualizado": "2026-12-28"
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
+  },
+  "BOE-B-2026-42916": {
+   "identificador": "BOE-B-2026-42916",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Murcia de información pública de la solicitud de autorización de ocupación del dominio público marítimo-terrestre en Puerto de Mazarrón, término municipal de Mazarrón (Murcia), por periodo superior a un año. Referencia: AUT01/26/30/0131.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42916",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42916",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42916.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Mazarrón"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 30,
+   "n_aves": 18,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oxyura leucocephala",
+     "vernacular_es": "Malvasía",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Dericorys carthagonovae",
+     "vernacular_es": "",
+     "categoria_uicn": "EN",
+     "class": "Insecta"
+    },
+    {
+     "scientificName": "Lanius meridionalis",
+     "vernacular_es": "Alcaudón real",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Puffinus yelkouan",
+     "vernacular_es": "Pardela Mediterránea",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Testudo graeca",
+     "vernacular_es": "Tortuga Mora",
+     "categoria_uicn": "VU",
+     "class": "Testudines"
+    },
+    {
+     "scientificName": "Haliotis tuberculata",
+     "vernacular_es": "oreja de mar",
+     "categoria_uicn": "VU",
+     "class": "Gastropoda"
+    },
+    {
+     "scientificName": "Myotis capaccinii",
+     "vernacular_es": "Murciélago Ratonero Patudo",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    }
+   ],
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
+  },
+  "BOE-B-2026-42917": {
+   "identificador": "BOE-B-2026-42917",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de la Dirección General de la Costa y el Mar por la que se acuerda y se anuncia la apertura del período de consulta a las administraciones públicas afectadas y a las personas interesadas, y audiencia e información pública de los documentos titulados \"Proyecto de Real Decreto ¿ / 2027 por el que se aprueban los planes de ordenación del espacio marítimo de segundo ciclo de las cinco demarcaciones marinas españolas\" y \"Estudio Ambiental Estratégico de los POEM de segundo ciclo\".",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42917",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42917.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 45,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-03-04",
+   "plazo_estimado": false,
+   "geolocalizado": false,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "especies_top": [],
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
+  },
+  "BOE-B-2026-42927": {
+   "identificador": "BOE-B-2026-42927",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Cantabria de información pública sobre procedimiento de autorización para explotación de puntales destinados a la recogida de algas de arribazón en ensenadas de los términos municipales de Santander, Santa Cruz de Bezana, Santillana del Mar, Alfoz de Lloredo, San Vicente de la Barquera y Val de San Vicente (AUT10/26/39/0003).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42927",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42927",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42927.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Santander",
+    "Santa Cruz de Bezana",
+    "Santillana del Mar",
+    "Alfoz de Lloredo",
+    "San Vicente de la Barquera",
+    "Val de San Vicente"
+   ],
+   "provincias": [
+    "Cantabria"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 40,
+   "n_aves": 24,
+   "especies_top": [
+    {
+     "scientificName": "Puffinus mauretanicus",
+     "vernacular_es": "Pardela balear",
+     "categoria_uicn": "CR",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Oryctolagus cuniculus",
+     "vernacular_es": "Conejo",
+     "categoria_uicn": "EN",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Aythya ferina",
+     "vernacular_es": "Porrón Europeo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Pluvialis squatarola",
+     "vernacular_es": "Chorlito Gris",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Calidris ferruginea",
+     "vernacular_es": "Correlimos zarapitín",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Rissa tridactyla",
+     "vernacular_es": "Gallego patinegro",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Miniopterus schreibersii",
+     "vernacular_es": "Murciélago de Cueva",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Trachurus trachurus",
+     "vernacular_es": "Chicharro",
+     "categoria_uicn": "VU",
+     "class": null
+    },
+    {
+     "scientificName": "Calidris subruficollis",
+     "vernacular_es": "Correlimos canelo",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Tringa flavipes",
+     "vernacular_es": "\"Patiamarillo Menor, Chorlo Chico\"",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
+  },
+  "BOE-B-2026-42931": {
+   "identificador": "BOE-B-2026-42931",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de una solicitud de transferencia de titularidad y modificación de características de concesión de aguas superficiales, con destino a uso Agropecuarios – Regadíos, mediante una toma, en el término municipal de Villanueva del Arzobispo (Jaén). Expediente 2490/2007-JA.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42931",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42931",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42931.pdf",
+   "fuente": "BOE",
+   "categoria": "hidraulica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Villanueva del Arzobispo"
+   ],
+   "provincias": [
+    "Jaén"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "2490/2007-JA",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "geolocalizado": true,
+   "municipios_no_resueltos": [],
+   "natura": [],
+   "n_especies": 12,
+   "n_aves": 5,
+   "especies_top": [
+    {
+     "scientificName": "Neophron percnopterus",
+     "vernacular_es": "Alimoche",
+     "categoria_uicn": "EN",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Alytes dickhilleni",
+     "vernacular_es": "Sapo Partero Bético",
+     "categoria_uicn": "EN",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Austropotamobius pallipes",
+     "vernacular_es": "Cangrejo de Río Europeo",
+     "categoria_uicn": "EN",
+     "class": "Malacostraca"
+    },
+    {
+     "scientificName": "Salamandra salamandra",
+     "vernacular_es": "Salamandra Común",
+     "categoria_uicn": "VU",
+     "class": "Amphibia"
+    },
+    {
+     "scientificName": "Streptopelia turtur",
+     "vernacular_es": "",
+     "categoria_uicn": "VU",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lynx pardinus",
+     "vernacular_es": "Lince iberico",
+     "categoria_uicn": "VU",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Lutra lutra",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Alectoris rufa",
+     "vernacular_es": "Perdiz Roja",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Lanius senator",
+     "vernacular_es": "Alcaudón Común",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    },
+    {
+     "scientificName": "Erinaceus europaeus",
+     "vernacular_es": "Erizo Europeo Occidental",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Arvicola sapidus",
+     "vernacular_es": "Rata de Agua",
+     "categoria_uicn": "NT",
+     "class": "Mammalia"
+    },
+    {
+     "scientificName": "Gypaetus barbatus",
+     "vernacular_es": "",
+     "categoria_uicn": "NT",
+     "class": "Aves"
+    }
+   ],
+   "informe": "informes/informe_20261226_20261229.html",
+   "actualizado": "2026-12-29"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261226_20261229.html",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-29",
+   "generado": "2026-12-29",
+   "n": 12
+  },
   {
    "fichero": "informes/informe_20261225_20261228.html",
    "desde": "2026-12-25",

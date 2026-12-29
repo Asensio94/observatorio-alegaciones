@@ -4584,6 +4584,139 @@
    "n_especies": 0,
    "n_aves": 0,
    "geolocalizado": false
+  },
+  "BOE-B-2026-42916": {
+   "identificador": "BOE-B-2026-42916",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Murcia de información pública de la solicitud de autorización de ocupación del dominio público marítimo-terrestre en Puerto de Mazarrón, término municipal de Mazarrón (Murcia), por periodo superior a un año. Referencia: AUT01/26/30/0131.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42916",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42916",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42916.pdf",
+   "fuente": "BOE",
+   "categoria": "dpmt",
+   "prioridad": 5,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Mazarrón"
+   ],
+   "provincias": [
+    "Murcia"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "senales": [
+    {
+     "clave": "municipio_costero",
+     "etiqueta": "Frente costero",
+     "puntos": 2,
+     "apoyo": "El municipio tiene frente marítimo, así que la actuación puede caer en la zona de influencia de los 500 metros del artículo 30 de la Ley 22/1988 y en el ámbito del Plan de Ordenación del Litoral. Merece localizar la parcela antes que nada: la distancia a la ribera del mar decide qué régimen se aplica."
+    }
+   ],
+   "puntos": 2,
+   "natura": [],
+   "natura_nombres": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "geolocalizado": false
+  },
+  "BOE-B-2026-42917": {
+   "identificador": "BOE-B-2026-42917",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de la Dirección General de la Costa y el Mar por la que se acuerda y se anuncia la apertura del período de consulta a las administraciones públicas afectadas y a las personas interesadas, y audiencia e información pública de los documentos titulados \"Proyecto de Real Decreto ¿ / 2027 por el que se aprueban los planes de ordenación del espacio marítimo de segundo ciclo de las cinco demarcaciones marinas españolas\" y \"Estudio Ambiental Estratégico de los POEM de segundo ciclo\".",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42917",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42917.pdf",
+   "fuente": "BOE",
+   "categoria": "eae",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [],
+   "plazo_dias": 45,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-03-04",
+   "plazo_estimado": false,
+   "senales": [
+    {
+     "clave": "playa_duna",
+     "etiqueta": "Afecta a playa, duna o acantilado",
+     "puntos": 3,
+     "apoyo": "En la playa y la zona marítimo-terrestre solo se permiten las instalaciones que por su naturaleza no puedan ubicarse fuera (artículo 32 de la Ley 22/1988), y los paseos marítimos no pueden ocupar la playa (artículo 44.5). Los sistemas dunares y los acantilados suelen ser además hábitat de interés comunitario."
+    },
+    {
+     "clave": "municipio_costero",
+     "etiqueta": "Frente costero",
+     "puntos": 2,
+     "apoyo": "El municipio tiene frente marítimo, así que la actuación puede caer en la zona de influencia de los 500 metros del artículo 30 de la Ley 22/1988 y en el ámbito del Plan de Ordenación del Litoral. Merece localizar la parcela antes que nada: la distancia a la ribera del mar decide qué régimen se aplica."
+    }
+   ],
+   "puntos": 5,
+   "natura": [],
+   "natura_nombres": [],
+   "n_especies": 0,
+   "n_aves": 0,
+   "geolocalizado": false
+  },
+  "BOE-B-2026-42927": {
+   "identificador": "BOE-B-2026-42927",
+   "fecha": "2026-12-29",
+   "seccion": "5B",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Anuncio de la Demarcación de Costas en Cantabria de información pública sobre procedimiento de autorización para explotación de puntales destinados a la recogida de algas de arribazón en ensenadas de los términos municipales de Santander, Santa Cruz de Bezana, Santillana del Mar, Alfoz de Lloredo, San Vicente de la Barquera y Val de San Vicente (AUT10/26/39/0003).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42927",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42927",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42927.pdf",
+   "fuente": "BOE",
+   "categoria": "costas_otro",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Santander",
+    "Santa Cruz de Bezana",
+    "Santillana del Mar",
+    "Alfoz de Lloredo",
+    "San Vicente de la Barquera",
+    "Val de San Vicente"
+   ],
+   "provincias": [
+    "Cantabria"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-01-28",
+   "plazo_estimado": false,
+   "senales": [
+    {
+     "clave": "playa_duna",
+     "etiqueta": "Afecta a playa, duna o acantilado",
+     "puntos": 3,
+     "apoyo": "En la playa y la zona marítimo-terrestre solo se permiten las instalaciones que por su naturaleza no puedan ubicarse fuera (artículo 32 de la Ley 22/1988), y los paseos marítimos no pueden ocupar la playa (artículo 44.5). Los sistemas dunares y los acantilados suelen ser además hábitat de interés comunitario."
+    },
+    {
+     "clave": "municipio_costero",
+     "etiqueta": "Frente costero",
+     "puntos": 2,
+     "apoyo": "El municipio tiene frente marítimo, así que la actuación puede caer en la zona de influencia de los 500 metros del artículo 30 de la Ley 22/1988 y en el ámbito del Plan de Ordenación del Litoral. Merece localizar la parcela antes que nada: la distancia a la ribera del mar decide qué régimen se aplica."
+    }
+   ],
+   "puntos": 5,
+   "natura": [],
+   "natura_nombres": [],
+   "n_especies": 40,
+   "n_aves": 24,
+   "geolocalizado": true
   }
  }
 }
