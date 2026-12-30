@@ -36379,8 +36379,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42750": {
    "identificador": "BOE-B-2026-42750",
@@ -36490,8 +36490,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42751": {
    "identificador": "BOE-B-2026-42751",
@@ -36641,8 +36641,8 @@
      "class": "Gastropoda"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42752": {
    "identificador": "BOE-B-2026-42752",
@@ -36748,8 +36748,8 @@
      "class": "Amphibia"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42755": {
    "identificador": "BOE-B-2026-42755",
@@ -36857,8 +36857,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42762": {
    "identificador": "BOE-B-2026-42762",
@@ -36940,8 +36940,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42768": {
    "identificador": "BOE-B-2026-42768",
@@ -37052,8 +37052,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42770": {
    "identificador": "BOE-B-2026-42770",
@@ -37159,8 +37159,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42916": {
    "identificador": "BOE-B-2026-42916",
@@ -37266,8 +37266,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42917": {
    "identificador": "BOE-B-2026-42917",
@@ -37296,8 +37296,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42927": {
    "identificador": "BOE-B-2026-42927",
@@ -37408,8 +37408,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   },
   "BOE-B-2026-42931": {
    "identificador": "BOE-B-2026-42931",
@@ -37515,11 +37515,18 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261226_20261229.html",
-   "actualizado": "2026-12-29"
+   "informe": "informes/informe_20261227_20261230.html",
+   "actualizado": "2026-12-30"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261227_20261230.html",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-30",
+   "generado": "2026-12-30",
+   "n": 12
+  },
   {
    "fichero": "informes/informe_20261226_20261229.html",
    "desde": "2026-12-26",
