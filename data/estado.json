@@ -37266,8 +37266,8 @@
      "class": "Mammalia"
     }
    ],
-   "informe": "informes/informe_20261228_20261231.html",
-   "actualizado": "2026-12-31"
+   "informe": "informes/informe_20261229_20270101.html",
+   "actualizado": "2027-01-01"
   },
   "BOE-B-2026-42917": {
    "identificador": "BOE-B-2026-42917",
@@ -37296,8 +37296,8 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261228_20261231.html",
-   "actualizado": "2026-12-31"
+   "informe": "informes/informe_20261229_20270101.html",
+   "actualizado": "2027-01-01"
   },
   "BOE-B-2026-42927": {
    "identificador": "BOE-B-2026-42927",
@@ -37408,8 +37408,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261228_20261231.html",
-   "actualizado": "2026-12-31"
+   "informe": "informes/informe_20261229_20270101.html",
+   "actualizado": "2027-01-01"
   },
   "BOE-B-2026-42931": {
    "identificador": "BOE-B-2026-42931",
@@ -37515,8 +37515,8 @@
      "class": "Aves"
     }
    ],
-   "informe": "informes/informe_20261228_20261231.html",
-   "actualizado": "2026-12-31"
+   "informe": "informes/informe_20261229_20270101.html",
+   "actualizado": "2027-01-01"
   },
   "BOE-B-2026-43013": {
    "identificador": "BOE-B-2026-43013",
@@ -37547,11 +37547,18 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261228_20261231.html",
-   "actualizado": "2026-12-31"
+   "informe": "informes/informe_20261229_20270101.html",
+   "actualizado": "2027-01-01"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261229_20270101.html",
+   "desde": "2026-12-29",
+   "hasta": "2027-01-01",
+   "generado": "2027-01-01",
+   "n": 5
+  },
   {
    "fichero": "informes/informe_20261228_20261231.html",
    "desde": "2026-12-28",
@@ -49596,6 +49603,178 @@
    "tipo_etiqueta": "Autorización administrativa",
    "sentido": "favorable",
    "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2027-79": {
+   "identificador": "BOE-A-2027-79",
+   "fecha": "2027-01-01",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Instalación de almacenamiento con baterías Aguasvivas, de 41,39 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en la provincia de Zaragoza».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-79",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-79",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-79.pdf",
+   "fuente": "BOE",
+   "categoria": "hidrogeno_baterias",
+   "prioridad": 3,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Moneva"
+   ],
+   "provincias": [
+    "Zaragoza"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 41.39,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2027-80": {
+   "identificador": "BOE-A-2027-80",
+   "fecha": "2027-01-01",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 15 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Sistema de almacenamiento energético BESS \"Las Capillas\", hibridado con el parque fotovoltaico \"Las Capillas\", en la provincia de Zamora».",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-80",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-80",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-80.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Cubillos",
+    "Molacillos"
+   ],
+   "provincias": [
+    "Zamora"
+   ],
+   "plazo_dias": null,
+   "promotor": "",
+   "potencia_mw": 26.74,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "iia",
+   "tipo_etiqueta": "Informe de impacto ambiental",
+   "sentido": "sin_eia",
+   "sentido_etiqueta": "sin efectos significativos, no se somete a evaluación ordinaria",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2027-81": {
+   "identificador": "BOE-A-2027-81",
+   "fecha": "2027-01-01",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Recova Solar, SLU, autorización administrativa previa de modificaciones, autorización administrativa de construcción de las modificaciones y declaración de utilidad pública de las modificaciones para la instalación fotovoltaica Recova Solar Ampliación, de 50,40 MW de potencia instalada, y su infraestructura de evacuación, en Colmenar de Oreja (Madrid).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-81",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-81",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-81.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [
+    "Colmenar de Oreja",
+    "Ref"
+   ],
+   "provincias": [
+    "Madrid"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Recova Solar",
+   "potencia_mw": 50.4,
+   "expediente": "",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "favorable",
+   "sentido_etiqueta": "favorable",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2027-82": {
+   "identificador": "BOE-A-2027-82",
+   "fecha": "2027-01-01",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Enel Green Power España, SL, de autorización administrativa previa y autorización administrativa de construcción de la instalación de almacenamiento por baterías «Moeche Storage», de 10,5 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con el parque eólico «Moeche», de 50,4 MW de potencia instalada, en Moeche (A Coruña).",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-82",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-82.pdf",
+   "fuente": "BOE",
+   "categoria": "eolica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [
+    "Moeche",
+    "San Sadurniño",
+    "As Somozas"
+   ],
+   "provincias": [
+    "A Coruña"
+   ],
+   "plazo_dias": 30,
+   "promotor": "Enel Green Power España",
+   "potencia_mw": 50.4,
+   "expediente": "SGIISE/PEol-ALM-008",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
+   "emparejado_con": "",
+   "puntos": 0,
+   "motivos": [],
+   "firme": false
+  },
+  "BOE-A-2027-83": {
+   "identificador": "BOE-A-2027-83",
+   "fecha": "2027-01-01",
+   "seccion": "3",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Iberdrola Renovables Andalucía, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación híbrida fotovoltaica «FV HIB Ferreira 2», de 38,74 MW de potencia instalada, así como su infraestructura de evacuación, en la provincia de Granada.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-83",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-83.pdf",
+   "fuente": "BOE",
+   "categoria": "fotovoltaica",
+   "prioridad": 4,
+   "tramite_ambiental": true,
+   "municipios": [],
+   "provincias": [
+    "Granada"
+   ],
+   "plazo_dias": 10,
+   "promotor": "",
+   "potencia_mw": 50.0,
+   "expediente": "PEol-FV-150",
+   "fecha_limite": "",
+   "plazo_estimado": false,
+   "tipo": "autorizacion",
+   "tipo_etiqueta": "Autorización administrativa",
+   "sentido": "denegada",
+   "sentido_etiqueta": "denegada",
    "emparejado_con": "",
    "puntos": 0,
    "motivos": [],
