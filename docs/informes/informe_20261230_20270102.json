@@ -1,0 +1,32 @@
+[
+ {
+  "anuncio": {
+   "identificador": "BOE-B-2026-43013",
+   "fecha": "2026-12-31",
+   "seccion": "5B",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titulo": "Anuncio de la Autoridad Portuaria de Castellón por el que se somete a información pública la solicitud de modificación sustancial de la concesión administrativa del titular Masol Iberia Biofuel, S.L.",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43013",
+   "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-43013",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-43013.pdf",
+   "fuente": "BOE",
+   "categoria": "puertos_costas",
+   "prioridad": 3,
+   "tramite_ambiental": false,
+   "municipios": [],
+   "provincias": [
+    "Castellón"
+   ],
+   "plazo_dias": 20,
+   "promotor": "",
+   "potencia_mw": null,
+   "expediente": "",
+   "fecha_limite": "2027-02-01",
+   "plazo_estimado": false
+  },
+  "geom": null,
+  "natura": [],
+  "especies": {},
+  "municipios_no_resueltos": []
+ }
+]

@@ -37547,11 +37547,18 @@
    "n_especies": 0,
    "n_aves": 0,
    "especies_top": [],
-   "informe": "informes/informe_20261229_20270101.html",
-   "actualizado": "2027-01-01"
+   "informe": "informes/informe_20261230_20270102.html",
+   "actualizado": "2027-01-02"
   }
  },
  "informes": [
+  {
+   "fichero": "informes/informe_20261230_20270102.html",
+   "desde": "2026-12-30",
+   "hasta": "2027-01-02",
+   "generado": "2027-01-02",
+   "n": 1
+  },
   {
    "fichero": "informes/informe_20261229_20270101.html",
    "desde": "2026-12-29",
